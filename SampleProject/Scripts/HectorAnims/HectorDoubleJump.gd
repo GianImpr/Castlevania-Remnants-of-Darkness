@@ -40,6 +40,9 @@ func Physics_Update(delta: float):
 			player.position.y = collision_position.y - Global.player.hurtbox.shape.get_rect().size.y -42
 			#get_tree().create_tween().tween_property(player, "global_position", player.position-abs(collision_position-player.position), 0.05)
 	
+	if not animation.is_playing():
+		animation.play("falling")
+	
 	can_move_with_momentum(player.velocity.y < 200)
 	can_turn()
 	updateFacingPosition()

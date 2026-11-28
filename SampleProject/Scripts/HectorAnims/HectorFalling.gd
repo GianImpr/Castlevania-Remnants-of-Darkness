@@ -9,7 +9,7 @@ const HARD_LAND_SPEED_THRESHOLD: float = 1000
 static var hyper_leap: bool
 
 func enter():
-	animation.play("jump", -1, 1.3)
+	animation.play("jump")
 	animation.seek(FALL_STARTING_ANIM_TIME)
 	cur_falling_speed = 0
 	if hyper_leap:
@@ -21,7 +21,8 @@ func exit():
 	trail_timer.stop()
 	
 func Update(delta: float):
-	pass
+	if not animation.is_playing():
+		animation.play("falling")
 	
 func Physics_Update(delta: float):
 	can_move_with_momentum(true, true)
