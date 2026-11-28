@@ -20,7 +20,6 @@ func enter():
 
 
 func exit():
-	animation.stop()
 	player.sprite.rotation_degrees = 0
 	player.sprite.physics_interpolation_mode = PhysicsInterpolationMode.PHYSICS_INTERPOLATION_MODE_INHERIT
 	

@@ -14,6 +14,14 @@ var weapon: WeaponSprite
 @export var hector_hands: Sprite2D
 @export var aura: Sprite2D
 
+func _ready() -> void:
+	pass
+	#frame_changed.connect(func(): \
+	#if visible:
+		#print("frame changed, backtrace:")
+		#for line in Engine.capture_script_backtraces(true):
+			#print("  ", line))
+
 func _process(delta: float) -> void:
 	# Apply glow according to the buff/debuff
 	if not enable_glow and not get_parent().hit_effect_applied:
@@ -66,6 +74,8 @@ func _physics_process(delta: float) -> void:
 		
 	if get_parent().aura.flip_h != flip_h:
 		get_parent().aura.flip_h = flip_h
+		
+	
 
 	
 func editShaderParams(influence: float, speed: float, enabled: bool, color: Color = Color(1,1,1), mix_colors: bool = false) -> void:
