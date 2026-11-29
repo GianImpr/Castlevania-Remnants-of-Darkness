@@ -1,4 +1,4 @@
-[gd_scene load_steps=26 format=3 uid="uid://dvtteviefcy4t"]
+[gd_scene format=3 uid="uid://dvtteviefcy4t"]
 
 [ext_resource type="Script" uid="uid://nyb506qef0re" path="res://SampleProject/Objects/ArcticShield/arctic_shield.gd" id="1_n456d"]
 [ext_resource type="Texture2D" uid="uid://bw0f7vlsy565c" path="res://assets/sprites/PowerUps/FrostShield.png" id="1_ppey5"]
@@ -248,7 +248,7 @@ stream = ExtResource("11_dn2uq")
 script = ExtResource("6_18lq5")
 sound_effects = Array[ExtResource("7_5biwb")]([SubResource("Resource_g6rs7"), SubResource("Resource_dd0fe"), SubResource("Resource_xqvfm"), SubResource("Resource_3tbbl")])
 
-[node name="ArcticShield" type="Node2D" node_paths=PackedStringArray("animation", "sound", "hitbox", "sprite")]
+[node name="ArcticShield" type="Node2D" unique_id=183627804 node_paths=PackedStringArray("animation", "sound", "hitbox", "sprite")]
 script = ExtResource("1_n456d")
 power = 25
 multiplier = 1.75
@@ -261,27 +261,25 @@ hit_collision_scene = ExtResource("3_vvsm1")
 hitbox = NodePath("Area2D/CollisionShape2D")
 sprite = NodePath("Sprite2D")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1946963270]
 material = SubResource("ShaderMaterial_ymfpg")
 texture = ExtResource("1_ppey5")
 vframes = 4
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1319106398]
 root_node = NodePath("../Sprite2D")
-libraries = {
-&"": SubResource("AnimationLibrary_7crtj")
-}
+libraries/ = SubResource("AnimationLibrary_7crtj")
 
-[node name="Area2D" type="Area2D" parent="."]
+[node name="Area2D" type="Area2D" parent="." unique_id=570517558]
 collision_layer = 32
 collision_mask = 4
 monitoring = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=86145809]
 position = Vector2(0.5, 0)
 shape = SubResource("RectangleShape2D_7uyui")
 
-[node name="CPUParticles2D" type="CPUParticles2D" parent="."]
+[node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=262716236]
 position = Vector2(0, 8)
 emitting = false
 amount = 40
@@ -298,7 +296,7 @@ initial_velocity_max = 100.0
 scale_amount_curve = SubResource("Curve_ism6b")
 color = Color(0, 0.476, 1.6, 1)
 
-[node name="PolyphonicAudio" type="AudioStreamPlayer2D" parent="."]
+[node name="PolyphonicAudio" type="AudioStreamPlayer2D" parent="." unique_id=889960937]
 script = ExtResource("5_tjuh1")
 audio_library = SubResource("Resource_0fkmi")
 

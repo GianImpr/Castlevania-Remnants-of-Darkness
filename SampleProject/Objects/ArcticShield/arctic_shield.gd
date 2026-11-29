@@ -11,6 +11,8 @@ extends Node2D
 @export var sprite: Sprite2D
 
 var activated: bool = true
+var ready_to_shoot: bool = true
+const COOLDOWN_DURATION: float = 0.2
 
 func _ready():
 	visible = false
@@ -48,19 +50,21 @@ func _on_area_2d_body_entered(body: Node2D) -> void:
 		if body.stats.effect_on_destroy:
 			create_effects(body)
 		body.destroy()
-		animation.play("contact")
-		sound.play_sound_effect_from_library("create_icicle")
-		Global.player.stats.Stats["MP"] -= cost
-		var icicle = icicle_scene.instantiate()
-		if sprite.flip_h:
-			icicle.position *= -1
-			icicle.scale.x *= -1
-			icicle.direction = -1
-		icicle.power = power + multiplier*Global.player.stats.Stats["INT"]
-		if Global.player.stats.findItem(Skill.Skills.CYAN_ORB, Global.player.stats.skill_inventory):
-			icicle.power *= 1.2
-		call_deferred("add_child", icicle)
-		return
+		if ready_to_shoot:
+			animation.play("contact")
+			sound.play_sound_effect_from_library("create_icicle")
+			Global.player.stats.Stats["MP"] -= cost
+			var icicle = icicle_scene.instantiate()
+			if sprite.flip_h:
+				icicle.position *= -1
+				icicle.scale.x *= -1
+				icicle.direction = -1
+			icicle.power = power + multiplier*Global.player.stats.Stats["INT"]
+			if Global.player.stats.findItem(Skill.Skills.CYAN_ORB, Global.player.stats.skill_inventory):
+				icicle.power *= 1.2
+			call_deferred("add_child", icicle)
+			ready_to_shoot = false
+			get_tree().create_timer(COOLDOWN_DURATION, false).timeout.connect(func(): ready_to_shoot = true)
 		
 func create_hit_effect(body: Node2D):
 	var body_size: Vector2

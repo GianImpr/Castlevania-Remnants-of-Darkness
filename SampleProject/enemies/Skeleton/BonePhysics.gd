@@ -29,5 +29,6 @@ func apply_damage(body, damage):
 	stats.apply_damage(body, damage)
 	
 func destroy():
+	set_collision_layer_value(3, false)
 	set_deferred("sleeping", true)
 	animation.play("destroy", -1, 1.5)
