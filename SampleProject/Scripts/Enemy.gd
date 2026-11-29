@@ -15,6 +15,7 @@ var direction := 1
 @export var visibility_notifier: VisibleOnScreenNotifier2D
 @export var idle_states: Array[String] = ["idle", "dying"]
 const ENEMY_POISON_VFX_SCENE: PackedScene = preload("res://SampleProject/extra_scenes/effects/enemy_poison.tscn")
+const GOLD_EXPLOSION_SCENE: PackedScene = preload("res://SampleProject/extra_scenes/effects/gold_explosion.tscn")
 var is_hurt: bool = false
 var stay_idle: bool = false
 var poisoned: bool = false
@@ -138,3 +139,7 @@ func applyPoison() -> void:
 		bubbles_offset = Vector2(hurtbox.position.x, hurtbox.position.y-hurtbox_shape.size.y/2)
 	poison_bubbles.position = bubbles_offset
 	add_child(poison_bubbles)
+
+func triggerGoldExplosion() -> void:
+	var gold_explosion: GoldExplosion = GOLD_EXPLOSION_SCENE.instantiate()
+	add_child(gold_explosion)

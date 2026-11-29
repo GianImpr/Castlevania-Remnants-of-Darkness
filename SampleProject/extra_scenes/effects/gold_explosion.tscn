@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://kdhlahtoderv"]
+
+[ext_resource type="Script" uid="uid://ff32cya4bf35" path="res://SampleProject/Scripts/Powers/gold_explosion.gd" id="1_uxmip"]
+[ext_resource type="Texture2D" uid="uid://juoabc8ao3vk" path="res://assets/sprites/Items/Pickups/Boosters/HPUpParticles.png" id="1_xwo4n"]
+[ext_resource type="PackedScene" uid="uid://rum44mjshdlr" path="res://SampleProject/extra_scenes/items/money.tscn" id="2_nfg8q"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="4_i3y7b"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="5_k57pb"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="6_acjkl"]
+[ext_resource type="AudioStream" uid="uid://blcfscd3uct2u" path="res://assets/sounds/Menu/GoldConsuming.ogg" id="7_r1osv"]
+[ext_resource type="AudioStream" uid="uid://bkp7rl87344rg" path="res://assets/sounds/Menu/GoldFinished.ogg" id="8_acjkl"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_uxmip"]
+particles_animation = true
+particles_anim_h_frames = 5
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="Gradient" id="Gradient_nfg8q"]
+interpolation_mode = 1
+offsets = PackedFloat32Array(0, 0.11574074, 0.2175926, 0.5324074, 0.8703704)
+colors = PackedColorArray(0.94, 0, 0, 1, 0, 0.1333332, 1, 1, 1, 0.38333333, 0, 1, 1, 0.95, 0, 1, 0.16666675, 1, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_i3y7b"]
+gradient = SubResource("Gradient_nfg8q")
+
+[sub_resource type="Gradient" id="Gradient_acjkl"]
+offsets = PackedFloat32Array(0, 0.3287037)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_acjkl"]
+gradient = SubResource("Gradient_acjkl")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_6tdfs"]
+particle_flag_disable_z = true
+emission_shape = 3
+emission_box_extents = Vector3(85, 60, 0)
+direction = Vector3(0, -1, 0)
+initial_velocity_min = 200.0
+initial_velocity_max = 360.0
+angular_velocity_min = 79.999985
+angular_velocity_max = 79.999985
+radial_velocity_min = 79.99998
+radial_velocity_max = 79.99998
+gravity = Vector3(0, 0, 0)
+color_ramp = SubResource("GradientTexture1D_acjkl")
+color_initial_ramp = SubResource("GradientTexture1D_i3y7b")
+anim_speed_min = 3.0
+anim_speed_max = 3.0
+
+[sub_resource type="Resource" id="Resource_gpg26"]
+script = ExtResource("6_acjkl")
+Tag = "gold"
+stream = ExtResource("7_r1osv")
+metadata/_custom_type_script = "uid://o0uxsdxy5fxd"
+
+[sub_resource type="Resource" id="Resource_cfufo"]
+script = ExtResource("6_acjkl")
+Tag = "gold_finish"
+stream = ExtResource("8_acjkl")
+metadata/_custom_type_script = "uid://o0uxsdxy5fxd"
+
+[sub_resource type="Resource" id="Resource_r1osv"]
+script = ExtResource("5_k57pb")
+sound_effects = Array[ExtResource("6_acjkl")]([SubResource("Resource_gpg26"), SubResource("Resource_cfufo")])
+metadata/_custom_type_script = "uid://c8movixc3pc7b"
+
+[node name="GoldExplosion" type="Node2D" unique_id=1434085028 node_paths=PackedStringArray("particles", "gold_timer", "sound")]
+modulate = Color(2.454227, 2.454227, 2.454227, 1)
+z_index = 10
+script = ExtResource("1_uxmip")
+particles = NodePath("Sparkles")
+gold_scene = ExtResource("2_nfg8q")
+gold_timer = NodePath("Timer")
+sound = NodePath("PolyphonicAudio")
+
+[node name="Sparkles" type="GPUParticles2D" parent="." unique_id=1143077934]
+self_modulate = Color(1, 1, 1, 0.64705884)
+material = SubResource("CanvasItemMaterial_uxmip")
+scale = Vector2(0.5, 0.5)
+amount = 100
+texture = ExtResource("1_xwo4n")
+fixed_fps = 0
+draw_order = 0
+process_material = SubResource("ParticleProcessMaterial_6tdfs")
+
+[node name="Timer" type="Timer" parent="." unique_id=911340927]
+wait_time = 0.05
+
+[node name="PolyphonicAudio" type="AudioStreamPlayer2D" parent="." unique_id=434194027]
+volume_db = -2.0
+bus = &"SFX"
+script = ExtResource("4_i3y7b")
+audio_library = SubResource("Resource_r1osv")
+metadata/_custom_type_script = "uid://b6rmc6evqalxh"

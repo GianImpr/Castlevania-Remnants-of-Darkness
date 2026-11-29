@@ -118,6 +118,10 @@ func _on_body_entered(body: Node2D, physical_based_sound: bool = true) -> void:
 			Global.enemy_box.playBoxAnimation()
 		damage = applyDamage(body, damage, physical_based_sound)
 		if kills(body, damage):
+			if Global.player.stats.itemEquipped(Artifact.Artifacts.LITTLE_HAMMER, "artifact") and Global.player.stats.Stats["LCK"] > randi_range(0, 99):
+				if body is Enemy:
+					body.triggerGoldExplosion()
+
 			player.addExp(body.stats.EXP, body.stats.LV)
 			updateKillCount(body.stats.enemy_name)
 		else:
@@ -201,11 +205,6 @@ func createHitEffect(body: Node2D) -> void:
 	if body is not Enemy and body is not Zombie:
 		return
 	
-	if Global.player.stats.itemEquipped(Artifact.Artifacts.LITTLE_HAMMER, "artifact") and Global.player.stats.Stats["LCK"] > randi_range(0, 99):
-		var coin = coin_scene.instantiate()
-		coin.global_position = hit_effect.position
-		MetSys.get_current_room_instance().call_deferred("add_child", coin)
-
 	if Global.player.stats.itemEquipped(Artifact.Artifacts.HEART_BROOCH, "artifact") and Global.player.stats.Stats["LCK"] > randi_range(0, 199):
 		var heart = heart_scene.instantiate()
 		heart.fly_high = true
