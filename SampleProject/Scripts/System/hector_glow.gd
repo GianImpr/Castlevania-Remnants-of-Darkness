@@ -15,12 +15,11 @@ var weapon: WeaponSprite
 @export var aura: Sprite2D
 
 func _ready() -> void:
-	pass
-	#frame_changed.connect(func(): \
-	#if visible:
-		#print("frame changed, backtrace:")
-		#for line in Engine.capture_script_backtraces(true):
-			#print("  ", line))
+	frame_changed.connect(func(): \
+	if visible:
+		print("frame changed, backtrace:")
+		for line in Engine.capture_script_backtraces(true):
+			print("  ", line))
 
 func _process(delta: float) -> void:
 	# Apply glow according to the buff/debuff

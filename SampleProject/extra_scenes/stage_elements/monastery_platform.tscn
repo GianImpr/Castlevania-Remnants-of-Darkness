@@ -123,8 +123,10 @@ script = ExtResource("4_5y7rh")
 sound_effects = Array[ExtResource("5_tjjr8")]([SubResource("Resource_aghvp")])
 
 [node name="MovingPlatform" type="Node2D" unique_id=474761867]
+physics_interpolation_mode = 2
 
 [node name="Platform" type="AnimatableBody2D" parent="." unique_id=1627151008 node_paths=PackedStringArray("animation", "sound")]
+physics_interpolation_mode = 2
 scale = Vector2(2, 2)
 script = ExtResource("1_mrkvk")
 animation = NodePath("AnimationPlayer")
@@ -136,6 +138,7 @@ texture = ExtResource("1_11sag")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Platform" unique_id=707941172]
 root_node = NodePath("../Sprite2D")
+callback_mode_process = 0
 libraries/ = SubResource("AnimationLibrary_kx7g1")
 autoplay = &"idle"
 

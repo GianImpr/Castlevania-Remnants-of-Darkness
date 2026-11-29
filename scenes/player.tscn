@@ -1917,6 +1917,102 @@ tracks/47/keys = {
 "update": 0,
 "values": [Vector2(0, 0)]
 }
+tracks/48/type = "value"
+tracks/48/imported = false
+tracks/48/enabled = true
+tracks/48/path = NodePath("ForgeParticlesLeft:emitting")
+tracks/48/interp = 1
+tracks/48/loop_wrap = true
+tracks/48/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/49/type = "value"
+tracks/49/imported = false
+tracks/49/enabled = true
+tracks/49/path = NodePath("ForgeParticlesRight:emitting")
+tracks/49/interp = 1
+tracks/49/loop_wrap = true
+tracks/49/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/50/type = "value"
+tracks/50/imported = false
+tracks/50/enabled = true
+tracks/50/path = NodePath("ForgeParticlesLeft:position")
+tracks/50/interp = 1
+tracks/50/loop_wrap = true
+tracks/50/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-18.5, -12.5)]
+}
+tracks/51/type = "value"
+tracks/51/imported = false
+tracks/51/enabled = true
+tracks/51/path = NodePath("ForgeParticlesRight:position")
+tracks/51/interp = 1
+tracks/51/loop_wrap = true
+tracks/51/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(16.5, -12.5)]
+}
+tracks/52/type = "value"
+tracks/52/imported = false
+tracks/52/enabled = true
+tracks/52/path = NodePath("ForgeParticlesLeft:process_material:initial_velocity")
+tracks/52/interp = 1
+tracks/52/loop_wrap = true
+tracks/52/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 200)]
+}
+tracks/53/type = "value"
+tracks/53/imported = false
+tracks/53/enabled = true
+tracks/53/path = NodePath("ForgeParticlesRight:amount_ratio")
+tracks/53/interp = 1
+tracks/53/loop_wrap = true
+tracks/53/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.0]
+}
+tracks/54/type = "value"
+tracks/54/imported = false
+tracks/54/enabled = true
+tracks/54/path = NodePath("ForgeParticlesRight:process_material:spread")
+tracks/54/interp = 1
+tracks/54/loop_wrap = true
+tracks/54/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [50.0]
+}
+tracks/55/type = "value"
+tracks/55/imported = false
+tracks/55/enabled = true
+tracks/55/path = NodePath("ForgeParticlesLeft:process_material:spread")
+tracks/55/interp = 1
+tracks/55/loop_wrap = true
+tracks/55/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [50.0]
+}
 
 [sub_resource type="Animation" id="Animation_lhfeg"]
 resource_name = "air_attack"
@@ -2930,7 +3026,7 @@ tracks/3/keys = {
 
 [sub_resource type="Animation" id="Animation_p6pc0"]
 resource_name = "double_jump"
-length = 0.82
+length = 0.9299999999999999
 step = 0.01
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -2939,10 +3035,10 @@ tracks/0/path = NodePath("Sprite2D:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.5, 0.54, 0.58, 0.63, 0.7000001, 0.72, 0.75),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0, 0.02, 0.04, 0.07, 0.11, 0.61, 0.65000004, 0.69, 0.74, 0.8100001, 0.83000004, 0.86),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "update": 1,
-"values": [124, 133, 134, 135, 64, 65, 66, 67]
+"values": [64, 135, 134, 133, 124, 133, 134, 135, 64, 65, 66, 67]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -2951,7 +3047,7 @@ tracks/1/path = NodePath("Sprite2D:rotation")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0, 0.5),
+"times": PackedFloat32Array(0.11, 0.61),
 "transitions": PackedFloat32Array(0.39229217, 1),
 "update": 0,
 "values": [0.0, 6.283185307179586]
@@ -2963,7 +3059,7 @@ tracks/2/path = NodePath("HurtboxArea/Hurtbox:shape:size")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
-"times": PackedFloat32Array(0, 0.6, 0.7),
+"times": PackedFloat32Array(0.11, 0.71000004, 0.81),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
 "values": [Vector2(13, 26), Vector2(13, 26), Vector2(13, 41)]
@@ -2975,7 +3071,7 @@ tracks/3/path = NodePath("HurtboxArea/Hurtbox:position")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
-"times": PackedFloat32Array(0, 0.6, 0.7),
+"times": PackedFloat32Array(0.11, 0.71000004, 0.81),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
 "values": [Vector2(0.5, 0), Vector2(0.5, 0), Vector2(0.5, 6)]
@@ -2983,7 +3079,7 @@ tracks/3/keys = {
 
 [sub_resource type="Animation" id="Animation_br2wr"]
 resource_name = "double_jump_reverse"
-length = 0.82
+length = 0.9299999999999999
 step = 0.01
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -2992,10 +3088,10 @@ tracks/0/path = NodePath("Sprite2D:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.5, 0.54, 0.58, 0.63, 0.7000001, 0.72, 0.75),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0, 0.02, 0.04, 0.07, 0.11, 0.61, 0.65000004, 0.69, 0.74, 0.8100001, 0.83000004, 0.86),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "update": 1,
-"values": [124, 133, 134, 135, 64, 65, 66, 67]
+"values": [64, 135, 134, 133, 124, 133, 134, 135, 64, 65, 66, 67]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -3004,7 +3100,7 @@ tracks/1/path = NodePath("Sprite2D:rotation")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0, 0.5),
+"times": PackedFloat32Array(0.11, 0.61),
 "transitions": PackedFloat32Array(0.39229217, 1),
 "update": 0,
 "values": [0.0, -6.283185307179586]
@@ -3016,7 +3112,7 @@ tracks/2/path = NodePath("HurtboxArea/Hurtbox:shape:size")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
-"times": PackedFloat32Array(0, 0.6, 0.7),
+"times": PackedFloat32Array(0.11, 0.71000004, 0.81),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
 "values": [Vector2(13, 26), Vector2(13, 26), Vector2(13, 41)]
@@ -3028,7 +3124,7 @@ tracks/3/path = NodePath("HurtboxArea/Hurtbox:position")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
-"times": PackedFloat32Array(0, 0.6, 0.7),
+"times": PackedFloat32Array(0.11, 0.71000004, 0.81),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
 "values": [Vector2(0.5, 0), Vector2(0.5, 0), Vector2(0.5, 6)]
@@ -3086,7 +3182,7 @@ tracks/0/keys = {
 
 [sub_resource type="Animation" id="Animation_swia0"]
 resource_name = "forge_id"
-length = 3.72
+length = 7.72
 step = 0.01
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -3095,10 +3191,106 @@ tracks/0/path = NodePath("Sprite2D:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.07, 0.17, 0.26999998, 0.31, 0.35, 0.39, 0.42999998, 0.5, 0.9, 1, 1.1, 1.1999999, 1.27, 1.3399999, 1.41, 1.4499999, 1.4699999, 1.51, 1.55, 1.5899999, 1.63, 1.67, 1.7099999, 1.75, 1.79, 1.8299999, 1.87, 1.91, 1.9499999, 1.99, 2.03, 2.07, 2.1100001, 2.15, 2.19, 2.23, 2.27, 2.31, 2.35, 2.3899999, 2.4299998, 2.47, 2.51, 2.55, 2.5900002, 2.63, 2.67, 2.71, 2.75, 2.79, 2.83, 2.87, 2.9099998, 2.95, 2.99, 3.06, 3.11, 3.1599998, 3.21, 3.28, 3.48, 3.55, 3.6, 3.6499999),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0, 0.07, 0.17, 0.26999998, 0.31, 0.35, 0.39, 0.42999998, 0.5, 3.02, 3.12, 3.2199998, 3.3199997, 3.3899999, 3.4599998, 3.5299997, 3.5699997, 3.5899997, 3.6299999, 3.6699998, 3.7099998, 3.75, 3.79, 3.83, 3.87, 3.9099998, 3.9499998, 3.9899998, 4.0299997, 4.0699997, 4.11, 4.15, 4.19, 4.23, 4.27, 4.31, 4.35, 4.39, 4.43, 4.47, 4.5099998, 4.5499997, 4.5899997, 4.6299996, 4.6699996, 4.71, 4.75, 4.79, 4.83, 4.87, 4.91, 4.95, 4.99, 5.0299997, 5.07, 5.11, 5.15, 5.19, 5.23, 5.27, 5.3100004, 5.3500004, 5.39, 5.43, 5.47, 5.5099998, 5.55, 5.59, 5.6299996, 5.6699996, 5.7099996, 5.7499995, 5.79, 5.83, 5.87, 5.91, 5.95, 5.99, 6.03, 6.07, 6.1099997, 6.1499996, 6.1899996, 6.2299995, 6.27, 6.31, 6.5, 6.55, 6.6, 6.65, 6.7200003, 6.92, 6.99, 7.04, 7.09),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "update": 1,
-"values": [580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 600, 601, 602, 603, 604, 605, 600, 601, 602, 603, 604, 605, 600, 601, 602, 603, 604, 605, 600, 601, 602, 603, 604, 605, 600, 601, 602, 603, 604, 605, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615]
+"values": [580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 600, 601, 602, 603, 604, 605, 600, 601, 602, 603, 604, 605, 600, 601, 602, 603, 604, 605, 600, 601, 602, 603, 604, 605, 600, 601, 602, 603, 604, 605, 600, 601, 602, 603, 604, 605, 606, 601, 602, 603, 604, 605, 606, 601, 602, 603, 604, 605, 606, 601, 602, 603, 604, 605, 606, 601, 602, 603, 604, 605, 606, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("ForgeParticlesLeft:emitting")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.23, 6.31),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("ForgeParticlesRight:emitting")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.23, 6.31),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("ForgeParticlesLeft:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.26999998, 0.5, 3.46, 3.5299997, 3.6699998),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1.5, 7), Vector2(-18.5, -12.5), Vector2(-18.5, -12.5), Vector2(-4, 4), Vector2(17.5, -2.5)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("ForgeParticlesRight:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0.26999998, 0.5, 3.46, 3.5299997, 3.6699998),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(4, 6.5), Vector2(16.5, -12.5), Vector2(16.5, -12.5), Vector2(10.5, 5), Vector2(15.5, -1.5)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("ForgeParticlesLeft:process_material:initial_velocity")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0.22999999, 3.61),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [Vector2(1, 1), Vector2(1, 200)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("ForgeParticlesRight:amount_ratio")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 3.61),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [0.2, 1.0]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("ForgeParticlesRight:process_material:spread")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(3.61),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [50.0]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("ForgeParticlesLeft:process_material:spread")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0.22999999),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [15.0]
 }
 
 [sub_resource type="Animation" id="Animation_qlkcq"]
@@ -6483,6 +6675,36 @@ _limits = [-2.0, 2.0, 0.0, 1.0]
 _data = [Vector2(0, 2), 0.0, 0.0, 0, 0, Vector2(0.5, 0.0049916506), 0.0, 0.0, 0, 0, Vector2(1, -2), 0.0, 0.0, 0, 0]
 point_count = 3
 
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_ptqto"]
+blend_mode = 1
+particles_animation = true
+particles_anim_h_frames = 7
+particles_anim_v_frames = 7
+particles_anim_loop = false
+
+[sub_resource type="Gradient" id="Gradient_stxmr"]
+colors = PackedColorArray(0.517083, 0.00047177763, 0.5852997, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_v6mqa"]
+gradient = SubResource("Gradient_stxmr")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_tw6rl"]
+particle_flag_disable_z = true
+emission_shape_scale = Vector3(4, 4, 1)
+emission_shape = 1
+emission_sphere_radius = 1.0
+spread = 50.0
+initial_velocity_min = 1.0
+initial_velocity_max = 200.0
+gravity = Vector3(0, -15, 0)
+scale_min = 2.0
+scale_max = 2.0
+color_ramp = SubResource("GradientTexture1D_v6mqa")
+anim_speed_max = 1.0
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_682xl"]
+load_path = "res://.godot/imported/floaty_64.png-98c8a1b060829ec7186cfcbd5b433f7e.ctex"
+
 [node name="Player" type="CharacterBody2D" unique_id=935233281 node_paths=PackedStringArray("sprite", "aura", "state_machine", "damage_popup", "stats", "hurtbox", "hurtbox_area", "sound", "guard_recovery", "coyote_timer", "perfect_guard_timer", "mercy_invincibility_duration", "mercy_invincibility_hit_threshold_reset", "focus_gain_duration", "reset_guard_presses_timer", "confidence_ring_timer", "time_heal_timer", "time_heal_particles", "goddess_shield_particles", "charge_sprite", "charge_anim", "charge_particles", "blood", "heal_effect", "heal_mp_effect", "special_item_get_particles", "tap_up", "effects", "special_attack_animation", "raycast", "relic_sounds")]
 scale = Vector2(2, 2)
 collision_layer = 524290
@@ -7709,6 +7931,22 @@ color_ramp = SubResource("Gradient_c0ija")
 anim_speed_min = 1.0
 anim_speed_max = 1.0
 anim_speed_curve = SubResource("Curve_r0x2e")
+
+[node name="ForgeParticlesLeft" type="GPUParticles2D" parent="." unique_id=735272938]
+material = SubResource("CanvasItemMaterial_ptqto")
+position = Vector2(-18.5, -12.5)
+emitting = false
+amount = 20
+texture = ExtResource("167_ltqbs")
+process_material = SubResource("ParticleProcessMaterial_tw6rl")
+
+[node name="ForgeParticlesRight" type="GPUParticles2D" parent="." unique_id=283838335]
+material = SubResource("CanvasItemMaterial_ptqto")
+position = Vector2(16.5, -12.5)
+emitting = false
+amount = 100
+texture = SubResource("CompressedTexture2D_682xl")
+process_material = SubResource("ParticleProcessMaterial_tw6rl")
 
 [connection signal="body_entered" from="Sprite2D/FistHitbox" to="Sprite2D/FistHitbox" method="_on_body_entered"]
 [connection signal="body_entered" from="Sprite2D/SlideHitbox" to="Sprite2D/SlideHitbox" method="_on_body_entered"]

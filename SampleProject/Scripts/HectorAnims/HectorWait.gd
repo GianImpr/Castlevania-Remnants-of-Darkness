@@ -24,7 +24,8 @@ func enter():
 		if animation.current_animation == "run" or animation.current_animation == "run_start":
 			animation.play("run_end", -1, 1.5)
 			await animation.animation_finished
-			animation.play(ANIM_NAME, BLEND, ANIM_SPEED)
+			if player.state_machine.current_state is HectorWait:
+				animation.play(ANIM_NAME, BLEND, ANIM_SPEED)
 		elif not animation.is_playing() or animation.current_animation == "pose":
 			animation.play(ANIM_NAME, BLEND, ANIM_SPEED)
 	else:
