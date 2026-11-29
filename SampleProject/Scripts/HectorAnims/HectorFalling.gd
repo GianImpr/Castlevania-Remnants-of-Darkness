@@ -4,13 +4,13 @@ class_name HectorFalling
 @export var trail_timer: Timer
 static var cur_falling_speed: float
 var can_perfect_guard: bool = true
-const FALL_STARTING_ANIM_TIME: float = 0.5
+const FALL_STARTING_ANIM_TIME: float = 0.53
 const HARD_LAND_SPEED_THRESHOLD: float = 1000
 static var hyper_leap: bool
 
 func enter():
 	animation.play("jump")
-	animation.seek(FALL_STARTING_ANIM_TIME)
+	animation.advance(FALL_STARTING_ANIM_TIME)
 	cur_falling_speed = 0
 	if hyper_leap:
 		trail_timer.start()
