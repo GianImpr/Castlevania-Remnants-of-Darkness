@@ -135,7 +135,7 @@ tracks/9/keys = {
 [sub_resource type="Animation" id="Animation_fe1b5"]
 resource_name = "swing"
 length = 0.65
-step = 0.0666667
+step = 0.01
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -155,7 +155,7 @@ tracks/1/path = NodePath(".:self_modulate")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0, 0.55, 0.65),
+"times": PackedFloat32Array(0, 0.38, 0.5),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
@@ -167,7 +167,7 @@ tracks/2/path = NodePath("PlayerHitbox/CollisionShape2D:disabled")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
-"times": PackedFloat32Array(0, 0.133333, 0.65),
+"times": PackedFloat32Array(0, 0.133333, 0.4),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 1,
 "values": [true, false, true]
@@ -312,7 +312,7 @@ tracks/13/keys = {
 [sub_resource type="Animation" id="Animation_mqj7x"]
 resource_name = "swing_air"
 length = 0.65
-step = 0.0666667
+step = 0.01
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -332,7 +332,7 @@ tracks/1/path = NodePath(".:self_modulate")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0, 0.55, 0.65),
+"times": PackedFloat32Array(0, 0.38, 0.5),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
@@ -344,7 +344,7 @@ tracks/2/path = NodePath("PlayerHitbox/CollisionShape2D:disabled")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
-"times": PackedFloat32Array(0, 0.133333, 0.65),
+"times": PackedFloat32Array(0, 0.133333, 0.4),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 1,
 "values": [true, false, true]
@@ -371,7 +371,7 @@ tracks/4/keys = {
 "times": PackedFloat32Array(0, 0.1, 0.25),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 1,
-"values": [Vector2(19, 0), Vector2(19, 0), Vector2(19, 0)]
+"values": [Vector2(19, 0), Vector2(19, -1), Vector2(19, -1)]
 }
 tracks/5/type = "value"
 tracks/5/imported = false
@@ -489,7 +489,7 @@ tracks/13/keys = {
 [sub_resource type="Animation" id="Animation_klgca"]
 resource_name = "swing_crouch"
 length = 0.65
-step = 0.0666667
+step = 0.01
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -509,7 +509,7 @@ tracks/1/path = NodePath(".:self_modulate")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0, 0.55, 0.65),
+"times": PackedFloat32Array(0, 0.38, 0.5),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
@@ -521,7 +521,7 @@ tracks/2/path = NodePath("PlayerHitbox/CollisionShape2D:disabled")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
-"times": PackedFloat32Array(0, 0.133333, 0.65),
+"times": PackedFloat32Array(0, 0.133333, 0.4),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 1,
 "values": [true, false, true]
@@ -545,10 +545,10 @@ tracks/4/path = NodePath(".:offset")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
-"times": PackedFloat32Array(0, 0.1, 0.25),
-"transitions": PackedFloat32Array(1, 1, 1),
+"times": PackedFloat32Array(0, 0.1, 0.25, 0.39999998),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
 "update": 1,
-"values": [Vector2(19, 12), Vector2(19, 12), Vector2(19, 12)]
+"values": [Vector2(19, 12), Vector2(19, 12), Vector2(19, 12), Vector2(19, 14)]
 }
 tracks/5/type = "value"
 tracks/5/imported = false
