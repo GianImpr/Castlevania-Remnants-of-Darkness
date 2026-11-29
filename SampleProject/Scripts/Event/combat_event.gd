@@ -21,9 +21,10 @@ func _process(delta: float) -> void:
 		spawn.enemy = armor_lord
 		spawn.enemy_type = "ARMOR_LORD"
 		spawn.spawn_instantly = false
+		spawn.automatic_offset = true
 		spawn.respawn_cooldown = 3
 		spawn.offset.y = 113
-		spawn.global_position = Vector2(450, 430)
+		spawn.global_position = Vector2(450, 448)
 		spawn.spawn_range = Vector2(700, 0)
 		spawn.condition = spawn.Conditions.SUMMONED_IN_TOTAL
 		spawn.respawn = true

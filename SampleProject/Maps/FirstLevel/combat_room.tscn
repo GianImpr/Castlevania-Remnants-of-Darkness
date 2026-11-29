@@ -266,10 +266,11 @@ door1 = NodePath("../CombatDoor")
 door2 = NodePath("../CombatDoor2")
 
 [node name="SpawnEnemy" parent="CombatEvent" unique_id=1855250756 instance=ExtResource("6_luxi4")]
-position = Vector2(480, 438)
+position = Vector2(480, 447)
 enemy = ExtResource("7_ogh4b")
 enemy_type = "SKELETON"
 offset = Vector2(15, 33)
+automatic_offset = true
 spawn_range = Vector2(400, 0)
 respawn = true
 respawn_cooldown = 3.0
@@ -278,10 +279,11 @@ enemy_count = 8
 max_at_once = 1
 
 [node name="SpawnEnemy6" parent="CombatEvent" unique_id=1376498265 instance=ExtResource("6_luxi4")]
-position = Vector2(480, 288)
+position = Vector2(480, 316)
 enemy = ExtResource("7_ogh4b")
 enemy_type = "SKELETON"
 offset = Vector2(15, 33)
+automatic_offset = true
 spawn_range = Vector2(200, 0)
 respawn = true
 respawn_cooldown = 5.0
@@ -290,10 +292,11 @@ enemy_count = 5
 max_at_once = 1
 
 [node name="SpawnEnemy7" parent="CombatEvent" unique_id=1609036441 instance=ExtResource("6_luxi4")]
-position = Vector2(77, 197)
+position = Vector2(77, 223)
 enemy = ExtResource("10_sq3r5")
 enemy_type = "SLINGER"
 offset = Vector2(15, 33)
+automatic_offset = true
 respawn = true
 respawn_cooldown = 4.0
 condition = 3
@@ -301,10 +304,11 @@ enemy_count = 5
 max_at_once = 1
 
 [node name="SpawnEnemy8" parent="CombatEvent" unique_id=171307293 instance=ExtResource("6_luxi4")]
-position = Vector2(884, 195)
+position = Vector2(884, 222)
 enemy = ExtResource("10_sq3r5")
 enemy_type = "SLINGER"
 offset = Vector2(15, 33)
+automatic_offset = true
 respawn = true
 respawn_cooldown = 3.0
 condition = 3
@@ -312,10 +316,11 @@ enemy_count = 3
 max_at_once = 1
 
 [node name="SpawnEnemy3" parent="CombatEvent" unique_id=2133175285 instance=ExtResource("6_luxi4")]
-position = Vector2(480, 438)
+position = Vector2(480, 446)
 enemy = ExtResource("8_kg6ei")
 enemy_type = "AXE_ARMOR"
 offset = Vector2(15, 40)
+automatic_offset = true
 spawn_range = Vector2(400, 0)
 respawn = true
 respawn_cooldown = 15.0
@@ -324,10 +329,11 @@ enemy_count = 4
 max_at_once = 1
 
 [node name="SpawnEnemy4" parent="CombatEvent" unique_id=1473996173 instance=ExtResource("6_luxi4")]
-position = Vector2(480, 438)
+position = Vector2(480, 445)
 enemy = ExtResource("9_1pwnx")
 enemy_type = "BONE_SCIMITAR"
 offset = Vector2(15, 48)
+automatic_offset = true
 spawn_range = Vector2(400, 0)
 respawn = true
 respawn_cooldown = 6.0
@@ -336,10 +342,11 @@ enemy_count = 6
 max_at_once = 1
 
 [node name="SpawnEnemy5" parent="CombatEvent" unique_id=754026991 instance=ExtResource("6_luxi4")]
-position = Vector2(480, 438)
+position = Vector2(480, 446)
 enemy = ExtResource("9_1pwnx")
 enemy_type = "BONE_SCIMITAR"
 offset = Vector2(15, 50)
+automatic_offset = true
 spawn_range = Vector2(400, 0)
 respawn = true
 respawn_cooldown = 10.0
