@@ -16,7 +16,7 @@
 [ext_resource type="PackedScene" uid="uid://crov6smdsbwb4" path="res://SampleProject/familiars/Faerie/faerie.tscn" id="8_ns1be"]
 [ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="9_ewq5u"]
 [ext_resource type="PackedScene" uid="uid://b1s5cb6jv4cm" path="res://SampleProject/extra_scenes/HUD/hint_box_trigger.tscn" id="9_hrdd7"]
-[ext_resource type="AudioStream" uid="uid://ccbtqu8n0yk0n" path="res://assets/sounds/Effects/Miscellaneous/InnocentForge.MP3" id="10_21tnh"]
+[ext_resource type="AudioStream" uid="uid://0utyn3o7q6ty" path="res://assets/sounds/InnocentDevils/SpawnID.wav" id="14_xjwf2"]
 [ext_resource type="PackedScene" uid="uid://q43vbthycopx" path="res://SampleProject/extra_scenes/HUD/tutorial_screen_trigger.tscn" id="18_rcncv"]
 [ext_resource type="PackedScene" uid="uid://df43umeqy115k" path="res://SampleProject/extra_scenes/stage_elements/dialogue_box_trigger.tscn" id="19_w2f5c"]
 
@@ -935,7 +935,7 @@ region = Rect2(0, 48, 32, 48)
 margin = Rect2(0, 7, 0, 0)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_n88jm"]
-size = Vector2(79, 20)
+size = Vector2(31.74971, 31.33435)
 
 [sub_resource type="Gradient" id="Gradient_7ing1"]
 colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 0)
@@ -1070,7 +1070,7 @@ tracks/8/keys = {
 
 [sub_resource type="Animation" id="Animation_5lpdp"]
 resource_name = "forging"
-length = 7.5
+length = 8.9
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -1078,7 +1078,7 @@ tracks/0/path = NodePath("../CPUParticles2D:lifetime")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 4.5),
+"times": PackedFloat32Array(0, 5.866667),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
 "values": [0.4, 1.0]
@@ -1090,7 +1090,7 @@ tracks/1/path = NodePath(".:energy")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0, 4.5, 4.56667),
+"times": PackedFloat32Array(0, 5.866667, 5.9333367),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
 "values": [5.0, 20.0, 0.0]
@@ -1102,7 +1102,7 @@ tracks/2/path = NodePath("../Forging:emitting")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
-"times": PackedFloat32Array(4.5),
+"times": PackedFloat32Array(5.866667),
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
@@ -1114,7 +1114,7 @@ tracks/3/path = NodePath("../CPUParticles2D:one_shot")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
-"times": PackedFloat32Array(0, 4.5),
+"times": PackedFloat32Array(0, 5.866667),
 "transitions": PackedFloat32Array(1, 1),
 "update": 1,
 "values": [false, true]
@@ -1126,7 +1126,7 @@ tracks/4/path = NodePath("../PolyphonicAudio")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
-"times": PackedFloat32Array(0),
+"times": PackedFloat32Array(5.9),
 "transitions": PackedFloat32Array(1),
 "values": [{
 "args": ["forge"],
@@ -1140,7 +1140,7 @@ tracks/5/path = NodePath("../Fairy:visible")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
-"times": PackedFloat32Array(0, 5.03333),
+"times": PackedFloat32Array(0, 6.866667),
 "transitions": PackedFloat32Array(1, 1),
 "update": 1,
 "values": [true, false]
@@ -1164,7 +1164,7 @@ tracks/7/path = NodePath("../Fairy")
 tracks/7/interp = 1
 tracks/7/loop_wrap = true
 tracks/7/keys = {
-"times": PackedFloat32Array(5.03333, 7.5000005),
+"times": PackedFloat32Array(6.866667, 8.9),
 "transitions": PackedFloat32Array(1, 1),
 "values": [{
 "args": [],
@@ -1288,13 +1288,14 @@ gradient = SubResource("Gradient_6v02t")
 
 [sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_xp4id"]
 emission_shape = 1
-emission_sphere_radius = 50.0
+emission_sphere_radius = 80.0
 direction = Vector3(0, 0, 0)
 initial_velocity_min = 40.0
 initial_velocity_max = 70.0
 orbit_velocity_min = 9.49949e-08
 orbit_velocity_max = 1.0
 gravity = Vector3(0, -50, 0)
+color = Color(0.9623918, 0.7316509, 1, 1)
 color_ramp = SubResource("GradientTexture1D_xjwf2")
 anim_speed_min = 1.0
 anim_speed_max = 1.0
@@ -1302,7 +1303,7 @@ anim_speed_max = 1.0
 [sub_resource type="Resource" id="Resource_nxqkd"]
 script = ExtResource("9_ewq5u")
 Tag = "forge"
-stream = ExtResource("10_21tnh")
+stream = ExtResource("14_xjwf2")
 
 [sub_resource type="Resource" id="Resource_1ikbu"]
 script = ExtResource("8_g7ffl")
@@ -1352,17 +1353,17 @@ animation = NodePath("../AnimationPlayer")
 forging_particles = NodePath("../Forging")
 
 [node name="ForgeTrigger" type="Area2D" parent="Background/Fairy" unique_id=521590884]
-position = Vector2(-216.5, -198.5)
+position = Vector2(-219.50002, -196.33333)
 scale = Vector2(0.499999, 0.499999)
 collision_layer = 0
 collision_mask = 2050
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Background/Fairy/ForgeTrigger" unique_id=1482260763]
-position = Vector2(300, 448)
+position = Vector2(342.54224, 454.66763)
 shape = SubResource("RectangleShape2D_n88jm")
 
 [node name="HintBoxTrigger" parent="Background/Fairy" unique_id=315936785 instance=ExtResource("9_hrdd7")]
-position = Vector2(-66.833336, -150.33334)
+position = Vector2(-47.500004, -151)
 scale = Vector2(1, 0.4)
 flag_id = 10
 text = "HINT_10"
@@ -1415,7 +1416,7 @@ z_index = 20
 material = SubResource("CanvasItemMaterial_pjks5")
 position = Vector2(609.333, 545.333)
 emitting = false
-amount = 350
+amount = 500
 texture = SubResource("CompressedTexture2D_3m2a2")
 lifetime = 3.0
 one_shot = true

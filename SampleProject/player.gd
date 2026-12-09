@@ -162,6 +162,9 @@ func _input(event: InputEvent) -> void:
 		if (event as InputEventKey).keycode == KEY_0:
 			print(InputHelper.serialize_inputs_for_actions())
 			
+		if event.is_action_pressed("restart"):
+			get_tree().reload_current_scene()
+			
 	
 func _process(delta: float) -> void:
 	#If harmed, become invulnerable for a while
@@ -708,3 +711,15 @@ func powerUpOutlineEffect() -> void:
 	for i in range(0, OUTLINES_ON_POWER_UP):
 		await get_tree().create_timer(OUTLINE_INTERVAL_SECONDS).timeout
 		createOutline(OUTLINE_ON_POWER_UP_COLOR, false)
+
+func forceTurn(new_direction: int) -> void:
+	direction = new_direction
+	if direction == 1:
+		sprite.flip_h = false
+		sprite.hector_hands.flip_h = false
+	elif direction == -1:
+		sprite.flip_h = true
+		sprite.hector_hands.flip_h = true
+
+func shakeCamera(strength: float = Global.camera.DEFAULT_RANDOM_STRENGTH) -> void:
+	Global.camera.apply_shake(strength)

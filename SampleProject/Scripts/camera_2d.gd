@@ -12,8 +12,8 @@ signal camera_moved_back
 func _ready() -> void:
 	Global.camera = self
 	
-func apply_shake():
-	shake_strength = random_strength
+func apply_shake(strength: float = DEFAULT_RANDOM_STRENGTH):
+	shake_strength = strength
 
 func _process(delta: float) -> void:
 	if shake_strength > 0.1:

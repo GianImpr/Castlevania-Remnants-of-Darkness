@@ -22,6 +22,8 @@ func _process(delta: float) -> void:
 		if Global.player.innocent_devil:
 			Global.player.innocent_devil.dismiss()
 		Global.player.freeze()
+		Global.player.forceTurn(1)
+		Global.player.state_machine.animation.play("forge_id")
 		await animation.animation_finished
 		queue_free()
 

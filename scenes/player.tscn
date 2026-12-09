@@ -159,7 +159,10 @@
 [ext_resource type="Script" uid="uid://b8wqvvxjwq6oh" path="res://SampleProject/Scripts/HectorAnims/HectorOpeningDoor.gd" id="114_cgcp8"]
 [ext_resource type="PackedScene" uid="uid://jda48nrn12d2" path="res://SampleProject/Weapons/short_sword.tscn" id="115_5uixd"]
 [ext_resource type="Script" uid="uid://c5vneiixbxi0f" path="res://SampleProject/Scripts/HectorAnims/HectorSitDown.gd" id="115_efwyv"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="115_swia0"]
 [ext_resource type="Script" uid="uid://b4fwgrwiusdhn" path="res://SampleProject/Scripts/HectorAnims/HectorStandUp.gd" id="116_3em4l"]
+[ext_resource type="AudioStream" uid="uid://cnhwl3xfkt2t3" path="res://assets/sounds/HectorMovement/Step1.wav" id="118_onbmp"]
+[ext_resource type="AudioStream" uid="uid://kock1d2jk8py" path="res://assets/sounds/HectorMovement/Step2.wav" id="119_406d8"]
 [ext_resource type="Script" uid="uid://177r2o2kbw6v" path="res://SampleProject/Scripts/HectorAnims/HectorGuard.gd" id="119_m7var"]
 [ext_resource type="Script" uid="uid://bk1ahmconmkly" path="res://SampleProject/Scripts/HectorAnims/HectorGuardDown.gd" id="120_4lii7"]
 [ext_resource type="Script" uid="uid://djsyfeijyf8li" path="res://SampleProject/Scripts/HectorAnims/HectorDamageKnockback.gd" id="121_4sdvf"]
@@ -253,6 +256,7 @@
 [ext_resource type="AudioStream" uid="uid://csjqpj5clyk1e" path="res://assets/sounds/Voice/Hector/HeavyAttack1.wav" id="224_cev0d"]
 [ext_resource type="Texture2D" uid="uid://7a7gx1dlhids" path="res://assets/sprites/Weapons/Swords/AdaBoomerangSwing.png" id="225_cwl8n"]
 [ext_resource type="PackedScene" uid="uid://brn6khjn47oaf" path="res://SampleProject/Powers/Greatswords/shredder.tscn" id="233_8ddhv"]
+[ext_resource type="AudioStream" uid="uid://cua0lw4drsuw4" path="res://assets/sounds/Voice/Hector/CoD_fairy_devil_forge.wav" id="241_onbmp"]
 [ext_resource type="Texture2D" uid="uid://dgo4vl0sgkiy8" path="res://assets/sprites/Effects/Wind.png" id="242_446j8"]
 [ext_resource type="Texture2D" uid="uid://c6un2pf6f5ilo" path="res://assets/sprites/Weapons/Spears/StretchedCircle.png" id="243_nrd1h"]
 [ext_resource type="Shader" uid="uid://ccbusj4pboktl" path="res://SampleProject/Shaders/flash.gdshader" id="244_il6c1"]
@@ -1291,6 +1295,23 @@ size = Vector2(15, 45)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_god42"]
 size = Vector2(13, 45)
 
+[sub_resource type="Resource" id="Resource_1yt45"]
+script = ExtResource("17_eidx6")
+Tag = "step_1"
+stream = ExtResource("118_onbmp")
+metadata/_custom_type_script = "uid://o0uxsdxy5fxd"
+
+[sub_resource type="Resource" id="Resource_8iei4"]
+script = ExtResource("17_eidx6")
+Tag = "step_2"
+stream = ExtResource("119_406d8")
+metadata/_custom_type_script = "uid://o0uxsdxy5fxd"
+
+[sub_resource type="Resource" id="Resource_j3pel"]
+script = ExtResource("140_3d8p5")
+sound_effects = Array[ExtResource("17_eidx6")]([SubResource("Resource_1yt45"), SubResource("Resource_8iei4")])
+metadata/_custom_type_script = "uid://c8movixc3pc7b"
+
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_a8u0y"]
 shader = ExtResource("88_t7gcy")
 shader_parameter/influence = 0.1999999955296
@@ -2023,7 +2044,7 @@ tracks/56/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [true]
+"values": [false]
 }
 
 [sub_resource type="Animation" id="Animation_lhfeg"]
@@ -3230,7 +3251,7 @@ tracks/0/keys = {
 
 [sub_resource type="Animation" id="Animation_swia0"]
 resource_name = "forge_id"
-length = 7.72
+length = 6.87
 step = 0.01
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -3239,10 +3260,10 @@ tracks/0/path = NodePath("Sprite2D:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.07, 0.17, 0.26999998, 0.31, 0.35, 0.39, 0.42999998, 0.5, 3.02, 3.12, 3.2199998, 3.3199997, 3.3899999, 3.4599998, 3.5299997, 3.5699997, 3.5899997, 3.6299999, 3.6699998, 3.7099998, 3.75, 3.79, 3.83, 3.87, 3.9099998, 3.9499998, 3.9899998, 4.0299997, 4.0699997, 4.11, 4.15, 4.19, 4.23, 4.27, 4.31, 4.35, 4.39, 4.43, 4.47, 4.5099998, 4.5499997, 4.5899997, 4.6299996, 4.6699996, 4.71, 4.75, 4.79, 4.83, 4.87, 4.91, 4.95, 4.99, 5.0299997, 5.07, 5.11, 5.15, 5.19, 5.23, 5.27, 5.3100004, 5.3500004, 5.39, 5.43, 5.47, 5.5099998, 5.55, 5.59, 5.6299996, 5.6699996, 5.7099996, 5.7499995, 5.79, 5.83, 5.87, 5.91, 5.95, 5.99, 6.03, 6.07, 6.1099997, 6.1499996, 6.1899996, 6.2299995, 6.27, 6.31, 6.5, 6.55, 6.6, 6.65, 6.7200003, 6.92, 6.99, 7.04, 7.09),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0, 0.07, 0.17, 0.26999998, 0.31, 0.35, 0.39, 0.42999998, 0.5, 2.4800003, 2.5800002, 2.68, 2.78, 2.8500001, 2.92, 2.99, 3.03, 3.05, 3.0900002, 3.13, 3.17, 3.2100003, 3.2500002, 3.2900002, 3.3300002, 3.3700001, 3.41, 3.45, 3.49, 3.53, 3.5700004, 3.6100004, 3.6500003, 3.6900003, 3.7300003, 3.7700002, 3.8100002, 3.8500001, 3.89, 3.93, 3.97, 4.01, 4.05, 4.09, 4.13, 4.17, 4.21, 4.25, 4.29, 4.33, 4.37, 4.41, 4.45, 4.49, 4.5300007, 4.5700006, 4.6100006, 4.6500006, 4.6900005, 4.7300005, 4.7700005, 4.8100004, 4.8500004, 4.8900003, 4.9300003, 4.9700003, 5.01, 5.05, 5.09, 5.13, 5.17, 5.21, 5.25, 5.29, 5.33, 5.37, 5.41, 5.45, 5.4900007, 5.5300007, 5.5699997, 5.6099997, 5.6499996, 5.6899996, 5.7300005, 5.7700005, 5.81, 5.85, 5.89, 5.930001, 5.9700007, 6.0099998, 6.0499997, 6.0899997, 6.1300006, 6.1700006, 6.21, 6.26, 6.3100004, 6.3600006, 6.4300003, 6.63, 6.7, 6.75, 6.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "update": 1,
-"values": [580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 600, 601, 602, 603, 604, 605, 600, 601, 602, 603, 604, 605, 600, 601, 602, 603, 604, 605, 600, 601, 602, 603, 604, 605, 600, 601, 602, 603, 604, 605, 600, 601, 602, 603, 604, 605, 606, 601, 602, 603, 604, 605, 606, 601, 602, 603, 604, 605, 606, 601, 602, 603, 604, 605, 606, 601, 602, 603, 604, 605, 606, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615]
+"values": [580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 600, 601, 602, 603, 604, 605, 600, 601, 602, 603, 604, 605, 600, 601, 602, 603, 604, 605, 600, 601, 602, 603, 604, 605, 600, 601, 602, 603, 604, 605, 600, 601, 602, 603, 604, 605, 606, 601, 602, 603, 604, 605, 606, 601, 602, 603, 604, 605, 606, 601, 602, 603, 604, 605, 606, 601, 602, 603, 604, 605, 606, 601, 602, 603, 604, 605, 606, 602, 603, 604, 605, 606, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -3251,7 +3272,7 @@ tracks/1/path = NodePath("ForgeParticlesLeft:emitting")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0, 0.23, 6.31),
+"times": PackedFloat32Array(0, 0.23, 6.17),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 1,
 "values": [false, true, false]
@@ -3263,7 +3284,7 @@ tracks/2/path = NodePath("ForgeParticlesRight:emitting")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
-"times": PackedFloat32Array(0, 0.23, 6.31),
+"times": PackedFloat32Array(0, 0.23, 6.17),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 1,
 "values": [false, true, false]
@@ -3275,7 +3296,7 @@ tracks/3/path = NodePath("ForgeParticlesLeft:position")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
-"times": PackedFloat32Array(0.26999998, 0.5, 3.46, 3.5299997, 3.6699998),
+"times": PackedFloat32Array(0.26999998, 0.5, 2.9200003, 2.99, 3.13),
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1),
 "update": 0,
 "values": [Vector2(1.5, 7), Vector2(-18.5, -12.5), Vector2(-18.5, -12.5), Vector2(-4, 4), Vector2(17.5, -2.5)]
@@ -3287,7 +3308,7 @@ tracks/4/path = NodePath("ForgeParticlesRight:position")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
-"times": PackedFloat32Array(0.26999998, 0.5, 3.46, 3.5299997, 3.6699998),
+"times": PackedFloat32Array(0.26999998, 0.5, 2.9200003, 2.99, 3.13),
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1),
 "update": 0,
 "values": [Vector2(4, 6.5), Vector2(16.5, -12.5), Vector2(16.5, -12.5), Vector2(10.5, 5), Vector2(15.5, -1.5)]
@@ -3299,10 +3320,10 @@ tracks/5/path = NodePath("ForgeParticlesLeft:process_material:initial_velocity")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
-"times": PackedFloat32Array(0.22999999, 3.61),
+"times": PackedFloat32Array(0.22999999, 3.0700002),
 "transitions": PackedFloat32Array(1, 1),
 "update": 1,
-"values": [Vector2(1, 1), Vector2(1, 200)]
+"values": [Vector2(1, 1), Vector2(1, 500)]
 }
 tracks/6/type = "value"
 tracks/6/imported = false
@@ -3311,7 +3332,7 @@ tracks/6/path = NodePath("ForgeParticlesRight:amount_ratio")
 tracks/6/interp = 1
 tracks/6/loop_wrap = true
 tracks/6/keys = {
-"times": PackedFloat32Array(0, 3.61),
+"times": PackedFloat32Array(0, 3.0700002),
 "transitions": PackedFloat32Array(1, 1),
 "update": 1,
 "values": [0.2, 1.0]
@@ -3323,7 +3344,7 @@ tracks/7/path = NodePath("ForgeParticlesRight:process_material:spread")
 tracks/7/interp = 1
 tracks/7/loop_wrap = true
 tracks/7/keys = {
-"times": PackedFloat32Array(3.61),
+"times": PackedFloat32Array(3.0700002),
 "transitions": PackedFloat32Array(1),
 "update": 0,
 "values": [50.0]
@@ -3339,6 +3360,64 @@ tracks/8/keys = {
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [15.0]
+}
+tracks/9/type = "method"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("VoiceClips")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": ["devil_forge"],
+"method": &"play_sound_effect_from_library"
+}]
+}
+tracks/10/type = "method"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath(".")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(3.13, 3.31, 3.5, 3.81, 4, 4.31, 4.5, 4.81, 5, 5.31, 5.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"values": [{
+"args": [10.0],
+"method": &"shakeCamera"
+}, {
+"args": [10.0],
+"method": &"shakeCamera"
+}, {
+"args": [10.0],
+"method": &"shakeCamera"
+}, {
+"args": [10.0],
+"method": &"shakeCamera"
+}, {
+"args": [10.0],
+"method": &"shakeCamera"
+}, {
+"args": [10.0],
+"method": &"shakeCamera"
+}, {
+"args": [10.0],
+"method": &"shakeCamera"
+}, {
+"args": [10.0],
+"method": &"shakeCamera"
+}, {
+"args": [10.0],
+"method": &"shakeCamera"
+}, {
+"args": [10.0],
+"method": &"shakeCamera"
+}, {
+"args": [10.0],
+"method": &"shakeCamera"
+}]
 }
 
 [sub_resource type="Animation" id="Animation_qlkcq"]
@@ -3435,6 +3514,23 @@ tracks/0/keys = {
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "update": 1,
 "values": [240, 241, 242, 243, 244, 245, 246, 247, 248, 249]
+}
+tracks/1/type = "method"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Steps")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.5, 0.90000004),
+"transitions": PackedFloat32Array(1, 1),
+"values": [{
+"args": ["step_2"],
+"method": &"play_sound_effect_from_library"
+}, {
+"args": ["step_1"],
+"method": &"play_sound_effect_from_library"
+}]
 }
 
 [sub_resource type="Animation" id="Animation_ohwuw"]
@@ -4562,6 +4658,23 @@ tracks/4/keys = {
 "update": 0,
 "values": [Vector2(13, 41)]
 }
+tracks/5/type = "method"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Steps")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0.14, 0.48999998),
+"transitions": PackedFloat32Array(1, 1),
+"values": [{
+"args": ["step_2"],
+"method": &"play_sound_effect_from_library"
+}, {
+"args": ["step_1"],
+"method": &"play_sound_effect_from_library"
+}]
+}
 
 [sub_resource type="Animation" id="Animation_rcift"]
 resource_name = "run_end"
@@ -4627,6 +4740,20 @@ tracks/4/keys = {
 "update": 0,
 "values": [Vector2(13, 41)]
 }
+tracks/5/type = "method"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Steps")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": ["step_2"],
+"method": &"play_sound_effect_from_library"
+}]
+}
 
 [sub_resource type="Animation" id="Animation_xave1"]
 resource_name = "run_start"
@@ -4691,6 +4818,20 @@ tracks/4/keys = {
 "transitions": PackedFloat32Array(1),
 "update": 0,
 "values": [Vector2(13, 41)]
+}
+tracks/5/type = "method"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Steps")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0.36),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": ["step_1"],
+"method": &"play_sound_effect_from_library"
+}]
 }
 
 [sub_resource type="Animation" id="Animation_1yt45"]
@@ -6043,9 +6184,15 @@ script = ExtResource("17_eidx6")
 Tag = "heavy_attack_3"
 stream = ExtResource("224_cev0d")
 
+[sub_resource type="Resource" id="Resource_swia0"]
+script = ExtResource("17_eidx6")
+Tag = "devil_forge"
+stream = ExtResource("241_onbmp")
+metadata/_custom_type_script = "uid://o0uxsdxy5fxd"
+
 [sub_resource type="Resource" id="Resource_xhqmh"]
 script = ExtResource("140_3d8p5")
-sound_effects = Array[ExtResource("17_eidx6")]([SubResource("Resource_fk7mo"), SubResource("Resource_pomuy"), SubResource("Resource_1fd5c"), SubResource("Resource_hk5vy"), SubResource("Resource_jp6yi"), SubResource("Resource_go7i7"), SubResource("Resource_35fxo"), SubResource("Resource_lfj2t"), SubResource("Resource_ryiyx"), SubResource("Resource_fkwog"), SubResource("Resource_sobq1"), SubResource("Resource_um52d"), SubResource("Resource_4tr32")])
+sound_effects = Array[ExtResource("17_eidx6")]([SubResource("Resource_fk7mo"), SubResource("Resource_pomuy"), SubResource("Resource_1fd5c"), SubResource("Resource_hk5vy"), SubResource("Resource_jp6yi"), SubResource("Resource_go7i7"), SubResource("Resource_35fxo"), SubResource("Resource_lfj2t"), SubResource("Resource_ryiyx"), SubResource("Resource_fkwog"), SubResource("Resource_sobq1"), SubResource("Resource_um52d"), SubResource("Resource_4tr32"), SubResource("Resource_swia0")])
 
 [sub_resource type="Curve" id="Curve_t2ule"]
 _limits = [0.0, 5.0, 0.0, 1.0]
@@ -6939,10 +7086,12 @@ position = Vector2(0.5, 12.5)
 shape = SubResource("RectangleShape2D_god42")
 debug_color = Color(0.989477, 0, 0.289978, 0.42)
 
-[node name="Hector noises" type="AudioStreamPlayer2D" parent="." unique_id=1879403796]
-volume_db = 9.905
+[node name="Steps" type="AudioStreamPlayer2D" parent="." unique_id=1879403796]
+volume_db = 1.0
 max_polyphony = 3
 bus = &"SFX"
+script = ExtResource("115_swia0")
+audio_library = SubResource("Resource_j3pel")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=20858256 node_paths=PackedStringArray("glow_timer", "hector_hands", "aura")]
 process_mode = 3
@@ -7126,6 +7275,7 @@ vframes = 39
 one_shot = true
 
 [node name="SpearHands" type="Sprite2D" parent="Sprite2D" unique_id=578763171]
+visible = false
 z_index = 1
 texture = ExtResource("122_gik8q")
 hframes = 17
