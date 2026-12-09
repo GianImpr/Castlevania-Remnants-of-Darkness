@@ -281,7 +281,8 @@ func _physics_process(delta: float) -> void:
 		innocent_devil.position = Vector2(position.x - 100 *facing_position,position.y)
 		
 	move_and_slide()
-	global_position = (global_position / 2.0).round() * 2.0
+	if state_machine.current_state is not HectorGlide:
+		global_position = (global_position / 2.0).round() * 2.0
 
 # Unused, comes from the Metroidvania System plugin test.
 # Might come in handy later on while reloading saves.
