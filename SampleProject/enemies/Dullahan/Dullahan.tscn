@@ -48,6 +48,7 @@
 [ext_resource type="Texture2D" uid="uid://bbvs7ydskelbc" path="res://assets/sprites/Effects/BlueFire.png" id="42_40b4t"]
 [ext_resource type="Script" uid="uid://dqotmc3tdcfr4" path="res://SampleProject/enemies/Dullahan/DullahanDying.gd" id="43_qlhxj"]
 [ext_resource type="PackedScene" uid="uid://sx5bpu32eldc" path="res://SampleProject/extra_scenes/effects/big_explosion.tscn" id="44_418iw"]
+[ext_resource type="Script" uid="uid://bjr1o7gsjpb2f" path="res://SampleProject/enemies/Dullahan/DullahanAntiAirHead.gd" id="45_y6nm6"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_jkbhy"]
 shader = ExtResource("4_84ayn")
@@ -127,6 +128,9 @@ height = 32
 fill = 1
 fill_from = Vector2(0.517094, 0.542735)
 fill_to = Vector2(0.0128205, 0.017094)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y6nm6"]
+size = Vector2(12.158046, 16.494253)
 
 [sub_resource type="Curve" id="Curve_o6s6q"]
 _limits = [0.0, 2.0, 0.0, 1.0]
@@ -505,6 +509,18 @@ tracks/30/path = NodePath("VerticalThrust/CollisionShape2D:disabled")
 tracks/30/interp = 1
 tracks/30/loop_wrap = true
 tracks/30/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/31/type = "value"
+tracks/31/imported = false
+tracks/31/enabled = true
+tracks/31/path = NodePath("Dullahan/Head/CursedHitbox/CollisionShape2D:disabled")
+tracks/31/interp = 1
+tracks/31/loop_wrap = true
+tracks/31/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
@@ -1635,6 +1651,9 @@ size = Vector2(41, 109)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j0fdl"]
 size = Vector2(113, 20)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7k04u"]
+size = Vector2(49.603447, 93.90805)
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_msljq"]
 size = Vector2(45.977013, 144.82758)
 
@@ -1719,7 +1738,7 @@ color_ramp = SubResource("GradientTexture1D_12173")
 anim_speed_min = 1.0
 anim_speed_max = 1.0
 
-[node name="Dullahan" type="CharacterBody2D" unique_id=1995273332 node_paths=PackedStringArray("spike_respawn_timer", "thrust_hitbox", "shockwave_hitbox", "laser_hitbox", "trigger_boss", "hurtbox", "state_machine", "head_sprite", "sprite", "hitbox", "stats", "damage_popup", "iframe_timer", "hitbox_iframe")]
+[node name="Dullahan" type="CharacterBody2D" unique_id=1995273332 node_paths=PackedStringArray("spike_respawn_timer", "vertical_thrust_hitbox", "thrust_hitbox", "shockwave_hitbox", "laser_hitbox", "head_hitbox", "trigger_boss", "hurtbox", "state_machine", "laser_effect", "head_sprite", "sprite", "hitbox", "stats", "damage_popup", "iframe_timer", "hitbox_iframe")]
 z_index = 8
 scale = Vector2(-1, 1)
 collision_layer = 4
@@ -1731,12 +1750,15 @@ spike_scene = ExtResource("2_22u3v")
 fang_scene = ExtResource("3_axff6")
 projectile_scene = ExtResource("4_538uc")
 spike_respawn_timer = NodePath("Spikes")
+vertical_thrust_hitbox = NodePath("VerticalThrust")
 thrust_hitbox = NodePath("Thrust")
 shockwave_hitbox = NodePath("Shockwave")
 laser_hitbox = NodePath("LaserHitbox")
+head_hitbox = NodePath("Dullahan/Head/CursedHitbox")
 trigger_boss = NodePath("TriggerBoss")
 hurtbox = NodePath("Hurtbox")
 state_machine = NodePath("StateMachine")
+laser_effect = NodePath("LaserEffect")
 head_sprite = NodePath("Dullahan/Head")
 boss = true
 sprite = NodePath("Dullahan")
@@ -1799,6 +1821,18 @@ position = Vector2(-0.869569, -1.73914)
 color = Color(0, 1, 1, 1)
 energy = 0.0
 texture = SubResource("GradientTexture2D_nn7a3")
+
+[node name="CursedHitbox" type="Area2D" parent="Dullahan/Head" unique_id=1783627341]
+position = Vector2(23, -11)
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Dullahan/Head/CursedHitbox" unique_id=1444574766]
+position = Vector2(-24.05908, 8.62935)
+scale = Vector2(0.87, 0.87)
+shape = SubResource("RectangleShape2D_y6nm6")
+disabled = true
+debug_color = Color(0.7725555, 0.4435185, 1.1551381e-06, 0.41960785)
 
 [node name="Rage" type="CPUParticles2D" parent="Dullahan" unique_id=1874300775]
 position = Vector2(-3.04348, 47.3913)
@@ -1933,6 +1967,12 @@ script = ExtResource("37_yivsw")
 head_light = NodePath("../../Dullahan/Head/AttackSpark")
 fangs_number = 10
 fangs_timer = NodePath("../../Fangs")
+attack_state = null
+
+[node name="Anti_air_head" type="Node" parent="StateMachine" unique_id=270774611 node_paths=PackedStringArray("head_hitbox", "head_light")]
+script = ExtResource("45_y6nm6")
+head_hitbox = NodePath("../../Dullahan/Head/CursedHitbox/CollisionShape2D")
+head_light = NodePath("../../Dullahan/Head/AttackSpark")
 
 [node name="Dying" type="Node" parent="StateMachine" unique_id=1343668039 node_paths=PackedStringArray("dullahan_sprite", "head_disappear", "queue_free_timer", "head_sound")]
 script = ExtResource("43_qlhxj")
@@ -1959,6 +1999,17 @@ position = Vector2(77.5, 90)
 scale = Vector2(0.87, 0.87)
 shape = SubResource("RectangleShape2D_j0fdl")
 disabled = true
+debug_color = Color(0.983864, 0, 0.349033, 0.42)
+
+[node name="DetectAntiAir" type="Area2D" parent="." unique_id=1231063059]
+position = Vector2(23, -11)
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectAntiAir" unique_id=753662590]
+position = Vector2(-18.422499, -3.1500015)
+scale = Vector2(0.87, 0.87)
+shape = SubResource("RectangleShape2D_7k04u")
 debug_color = Color(0.983864, 0, 0.349033, 0.42)
 
 [node name="VerticalThrust" type="Area2D" parent="." unique_id=1540031882]
@@ -2074,6 +2125,7 @@ one_shot = true
 explosiveness = 0.07
 process_material = SubResource("ParticleProcessMaterial_edw4s")
 
+[connection signal="area_entered" from="Dullahan/Head/CursedHitbox" to="." method="_on_head_area_entered"]
 [connection signal="area_entered" from="Hitbox" to="." method="_on_hitbox_area_entered"]
 [connection signal="timeout" from="StateMachine/Appearing/Trail_frequency" to="StateMachine/Appearing" method="_on_trail_frequency_timeout"]
 [connection signal="timeout" from="StateMachine/Idle/Idle_duration" to="StateMachine/Idle" method="_on_duration_timeout"]
@@ -2082,6 +2134,7 @@ process_material = SubResource("ParticleProcessMaterial_edw4s")
 [connection signal="timeout" from="StateMachine/Dying/Head_disappear_delay" to="StateMachine/Dying" method="_on_head_disappear_delay_timeout"]
 [connection signal="timeout" from="StateMachine/Dying/Free_delay" to="StateMachine/Dying" method="_on_free_delay_timeout"]
 [connection signal="area_entered" from="Thrust" to="." method="_on_thrust_area_entered"]
+[connection signal="area_entered" from="DetectAntiAir" to="." method="_on_detect_anti_air_area_entered"]
 [connection signal="area_entered" from="VerticalThrust" to="." method="_on_thrust_area_entered"]
 [connection signal="area_entered" from="Shockwave" to="." method="_on_shockwave_area_entered"]
 [connection signal="timeout" from="Spikes" to="." method="_on_spikes_timeout"]
