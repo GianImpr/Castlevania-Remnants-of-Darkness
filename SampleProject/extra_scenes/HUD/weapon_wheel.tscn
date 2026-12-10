@@ -12,6 +12,7 @@
 [ext_resource type="Script" uid="uid://db2g34ep3sicd" path="res://SampleProject/Scripts/System/menu_sounds.gd" id="9_j4lc6"]
 [ext_resource type="Script" uid="uid://diy6tlfq0jpgk" path="res://SampleProject/Scripts/System/Menu/ButtonTextEffect.gd" id="9_nf5qt"]
 [ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="10_e0m5m"]
+[ext_resource type="Shader" uid="uid://dl7dmg8fs277r" path="res://SampleProject/extra_scenes/HUD/weapon_wheel_cursor.gdshader" id="10_g2snk"]
 [ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="11_rtylm"]
 [ext_resource type="AudioStream" uid="uid://c2svnpn2gfgxc" path="res://assets/sounds/Wheel/Open.mp3" id="12_ljfim"]
 [ext_resource type="AudioStream" uid="uid://cr03hrtvfmt32" path="res://assets/sounds/Wheel/SelectFull.mp3" id="13_acran"]
@@ -24,8 +25,11 @@ default_font_size = 32
 [sub_resource type="Theme" id="Theme_g2snk"]
 default_font = ExtResource("1_maiip")
 
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nf5qt"]
+shader = ExtResource("10_g2snk")
+
 [sub_resource type="Animation" id="Animation_l71xj"]
-length = 0.001
+length = 0.46666667
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -134,10 +138,34 @@ tracks/1/keys = {
 "update": 0,
 "values": [Color(1, 1, 1, 0)]
 }
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Wheel:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.1, 0.1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Wheel:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.5707964]
+}
 
 [sub_resource type="Animation" id="Animation_20doj"]
 resource_name = "appear"
-length = 0.2
+length = 0.26666668
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -161,6 +189,30 @@ tracks/1/keys = {
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Wheel:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.16666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0.1, 0.1), Vector2(1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Wheel:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.20436694),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [1.5707964, 0.0]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_xbetg"]
@@ -212,6 +264,8 @@ switch_label = NodePath("Wheel/SwitchLabel")
 modulate = Color(1, 1, 1, 0)
 self_modulate = Color(1, 1, 1, 0.698039)
 position = Vector2(110, 382)
+rotation = 1.5707964
+scale = Vector2(0.1, 0.1)
 texture = ExtResource("2_rtpe5")
 
 [node name="Icons" type="Node2D" parent="Wheel" unique_id=1252863675]
@@ -253,6 +307,7 @@ metadata/_custom_type_script = "uid://diy6tlfq0jpgk"
 
 [node name="Cursor" type="Sprite2D" parent="." unique_id=1599802280]
 visible = false
+material = SubResource("ShaderMaterial_nf5qt")
 position = Vector2(106, 440)
 texture = ExtResource("7_lrhk3")
 
