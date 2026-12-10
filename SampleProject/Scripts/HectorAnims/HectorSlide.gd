@@ -30,7 +30,8 @@ func enter():
 	
 	
 func Update(delta: float):
-	if animation.current_animation_position > CAN_GUARD_AFTER and Input.is_action_pressed("guard"):
+	if animation.current_animation_position > CAN_GUARD_AFTER and Input.is_action_pressed("guard") \
+	and player.stats.findItem(Skill.Skills.FORTITUDE_GAUNTLET, player.stats.skill_inventory):
 		if animation.current_animation_position < SLIDE_END_PART:
 			animation.seek(SLIDE_END_PART)
 	
@@ -41,9 +42,9 @@ func Physics_Update(delta: float):
 	can_attack()
 	if player.is_on_wall():
 		debris_timer.stop()
-		
+	
 	if not animation.is_playing():
-		if Input.is_action_pressed("guard"):
+		if Input.is_action_pressed("guard") and player.stats.findItem(Skill.Skills.FORTITUDE_GAUNTLET, player.stats.skill_inventory):
 			Transitioned.emit(self, "guard_crouch")
 		else:
 			player.skip_crouch_anim = true
