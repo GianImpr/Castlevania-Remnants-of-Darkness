@@ -15,6 +15,9 @@ var moving: bool = false
 @export var move: bool = false
 @export var sound: PolyphonicMenuAudio
 
+# offset for physics tweening
+var _applied_offset: float = 0.0
+
 func _ready() -> void:
 	setHeight()
 	
@@ -41,7 +44,7 @@ func _moveElevator():
 		
 func _moveTo(height_value: float):
 	var tween = get_tree().create_tween()
-	tween.set_process_mode(Tween.TWEEN_PROCESS_IDLE)
+	tween.set_process_mode(Tween.TWEEN_PROCESS_PHYSICS)
 	tween.tween_property(self, "height", height_value, 11)
 	await tween.finished
 	if can_lift and not should_go_up:
@@ -50,9 +53,13 @@ func _moveTo(height_value: float):
 func setHeight():
 	if chain:
 		chain.region_rect.size.y = height
-		elevator.position.y = 72 + height*2
-		collision_box.position.y = 136 + height*2
-
+		elevator.position.y = 72 + height * 2
+	var body := get_parent() as AnimatableBody2D
+	if body:
+		var offset := (height - 852.0) * 2.0
+		body.position.y += offset - _applied_offset
+		_applied_offset = offset
+		position.y = -offset
 
 func _on_area_2d_area_entered(area: Area2D) -> void:
 	can_lift = true
