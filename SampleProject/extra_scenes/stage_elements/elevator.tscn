@@ -8,6 +8,8 @@
 [ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="6_baeg1"]
 [ext_resource type="AudioStream" uid="uid://dxr0r5lniftre" path="res://assets/sounds/Objects/Elevator.MP3" id="7_h1rk2"]
 
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_36j01"]
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xc2gm"]
 size = Vector2(34, 106)
 
@@ -23,12 +25,13 @@ stream = ExtResource("7_h1rk2")
 script = ExtResource("5_425cv")
 sound_effects = Array[ExtResource("6_baeg1")]([SubResource("Resource_g2o76")])
 
-[node name="StaticBody2D" type="StaticBody2D" unique_id=347377315]
-physics_interpolation_mode = 2
+[node name="AnimatableBody2D" type="AnimatableBody2D" unique_id=814137784]
+physics_interpolation_mode = 1
 collision_mask = 3
+physics_material_override = SubResource("PhysicsMaterial_36j01")
 
 [node name="Elevator" type="Node2D" parent="." unique_id=246290962 node_paths=PackedStringArray("chain", "elevator", "collision_box", "sound")]
-physics_interpolation_mode = 2
+physics_interpolation_mode = 1
 script = ExtResource("1_tht4r")
 height = 852.0
 chain = NodePath("Chain")
@@ -37,7 +40,7 @@ collision_box = NodePath("../CollisionShape2D")
 sound = NodePath("../PolyphonicMenuAudio")
 
 [node name="Chain" type="Sprite2D" parent="Elevator" unique_id=1695721444]
-physics_interpolation_mode = 2
+physics_interpolation_mode = 1
 texture_repeat = 2
 scale = Vector2(2, 2)
 texture = ExtResource("1_5sa8a")
@@ -46,20 +49,42 @@ region_enabled = true
 region_rect = Rect2(0, 0, 5, 852)
 
 [node name="Elevator" type="Sprite2D" parent="Elevator" unique_id=1490865457]
-physics_interpolation_mode = 2
+physics_interpolation_mode = 1
 position = Vector2(4, 1776)
 scale = Vector2(2, 2)
 texture = ExtResource("2_27f6t")
+metadata/_aseprite_wizard_interface_config_ = {
+"animation_section": false,
+"layer_section": false,
+"pending_changes": {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 0,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "1.0",
+"slice": "",
+"source": "",
+"source_uid": -1
+}
+}
 
 [node name="Area2D" type="Area2D" parent="Elevator/Elevator" unique_id=1412034921]
-physics_interpolation_mode = 2
+physics_interpolation_mode = 1
 position = Vector2(0, 32)
 scale = Vector2(0.5, 0.5)
 collision_layer = 0
 collision_mask = 2050
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Elevator/Elevator/Area2D" unique_id=107133629]
-physics_interpolation_mode = 2
+physics_interpolation_mode = 1
 position = Vector2(13, -62)
 shape = SubResource("RectangleShape2D_xc2gm")
 debug_color = Color(0.86548, 0.356066, 7.70092e-07, 0.42)

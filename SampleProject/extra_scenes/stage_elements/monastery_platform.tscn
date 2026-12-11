@@ -123,16 +123,17 @@ script = ExtResource("4_5y7rh")
 sound_effects = Array[ExtResource("5_tjjr8")]([SubResource("Resource_aghvp")])
 
 [node name="MovingPlatform" type="Node2D" unique_id=474761867]
-physics_interpolation_mode = 2
+physics_interpolation_mode = 1
 
 [node name="Platform" type="AnimatableBody2D" parent="." unique_id=1627151008 node_paths=PackedStringArray("animation", "sound")]
-physics_interpolation_mode = 2
+physics_interpolation_mode = 1
 scale = Vector2(2, 2)
 script = ExtResource("1_mrkvk")
 animation = NodePath("AnimationPlayer")
 sound = NodePath("../PolyphonicAudio")
 
 [node name="Sprite2D" type="Sprite2D" parent="Platform" unique_id=2036280527]
+physics_interpolation_mode = 1
 self_modulate = Color(0.682353, 0.74902, 1, 1)
 texture = ExtResource("1_11sag")
 
