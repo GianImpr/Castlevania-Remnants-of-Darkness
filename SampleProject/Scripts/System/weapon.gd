@@ -6,7 +6,8 @@ enum Type {
 	GREATSWORD = 1,
 	SPEAR = 3,
 	FIST = 4,
-	AXE = 2
+	AXE = 2,
+	SPECIAL = 5
 }
 
 enum RecipeStatus {

@@ -71,6 +71,8 @@ func getListType(index = null):
 			return Weapon.Type.SPEAR
 		4:
 			return Weapon.Type.FIST
+		5:
+			return Weapon.Type.SPECIAL
 		6:
 			return "Headgear"
 		7:
@@ -104,11 +106,18 @@ func deleteList() -> void:
 		crafting_material.queue_free()
 
 func initList(index, check_only_new_icons: bool = false) -> void:
-	var new_icon: TextureRect = get_child(index).get_child(0)
+	var current_button: InventoryButton = get_child(index)
+	var new_icon: TextureRect = current_button.get_child(0)
 	var type = getListType(index)
 	var new_stuff_to_craft_in_this_list: bool = false
 	var item_number: int = 0
-	for item in getItemsFromCompendium(type):
+	var compendium = getItemsFromCompendium(type)
+	if compendium == null:
+		current_button.disabled = true
+		new_icon.visible = false
+		return
+	
+	for item in compendium:
 		item_number += 1
 		checkRecipeStatus(item, type)
 		
@@ -169,6 +178,7 @@ func initList(index, check_only_new_icons: bool = false) -> void:
 		item_button.pressed.connect(self.on_item_button_pressed.bind(item_button))
 		item_button.focus_entered.connect(self.on_item_focused.bind(item_button))
 		item_button.fitTextInBox()
+	current_button.disabled = item_list.get_child_count() == 0
 	new_icon.visible = new_stuff_to_craft_in_this_list
 	
 func getItemsFromCompendium(type):
@@ -371,15 +381,16 @@ func updateMaterialList(item, type = 0) -> void:
 
 		material_icon.texture = material_data.icon
 		material_name.text = material_data[name_property]
-		material_quantity.text = "[right]" + str(possessed_quantity) + "/" + str(material_item["quantity"]) + "[/right]"
+		material_quantity.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+		material_quantity.text = str(possessed_quantity) + "/" + str(material_item["quantity"])
 		
 		if possessed_quantity < material_item["quantity"]:
 			material_name.text = "[color=#FF8080]" + tr(material_name.text) + "[/color]"
-			material_quantity.text = "[right][color=#FF8080]" + material_quantity.text + "[/color][/right]"
+			material_quantity.text = "[color=#FF8080]" + material_quantity.text + "[/color]"
 		elif possessed_quantity == material_item["quantity"] and equipment_slot_to_use != "" and hector_stats.itemEquipped(material_item["id"]-1, equipment_slot_to_use):
 			uses_equipment_slots = true
 			material_name.text = "[color=#FFBB40]" + tr(material_name.text) + "[/color]"
-			material_quantity.text = "[right][color=#FFBB40]" + material_quantity.text + "[/color][/right]"
+			material_quantity.text = "[color=#FFBB40]" + material_quantity.text + "[/color]"
 		
 		text_vbox.add_child(material_name)
 		material_entry.add_child(material_icon)
