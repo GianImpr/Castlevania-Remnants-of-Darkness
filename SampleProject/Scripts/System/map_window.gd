@@ -241,7 +241,7 @@ func updateMapView():
 	else:
 		cursor.self_modulate = Color.TRANSPARENT
 		scale = Vector2(0.33,0.33)
-		pivot_offset = Vector2(size.x/9, size.y/2)
+		pivot_offset = Vector2(91, 220)
 
 	size = Vector2(825, 440) / scale
 	queue_redraw()
