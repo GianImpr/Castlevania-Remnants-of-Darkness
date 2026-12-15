@@ -89,6 +89,8 @@ func checkInput() -> void:
 		exitScreen()
 
 func initializeSaveSlots() -> void:
+	var most_recent_slot_time: int = -1
+	var most_recent_slot: int = 0
 	for i in range(0, save_slots.get_child_count()):
 		var current_slot: HBoxContainer = save_slots.get_child(i)
 		var save_file_path: String = INITIAL_SAVE_PATH + str(i) + SAVE_FILE_EXTENSION
@@ -99,6 +101,10 @@ func initializeSaveSlots() -> void:
 				current_slot.get_child(FILE_NAME_INDEX).text = "Invalid"
 				current_file_data[i][FILE_DATA.STATUS] = FILE_DATA_STATUS.INVALID
 			else:
+				var file_date = FileAccess.get_modified_time(save_file_path)
+				if file_date > most_recent_slot_time:
+					most_recent_slot_time = file_date
+					most_recent_slot = i
 				current_slot.modulate = AVAILABLE_SLOT_COLOR
 				loadSlotData(i, save_manager)
 				current_slot.get_child(FILE_NAME_INDEX).text = current_file_data[i][FILE_DATA.NAME]
@@ -106,6 +112,7 @@ func initializeSaveSlots() -> void:
 			current_slot.modulate = CLOSED_SLOT_COLOR
 			current_file_data[i][FILE_DATA.STATUS] = FILE_DATA_STATUS.EMPTY
 			current_slot.get_child(FILE_NAME_INDEX).text = "Empty"
+	focused_slot = most_recent_slot
 
 func loadSlotData(slot_number: int, save_manager) -> void:
 	var stats: HectorStats = save_manager.get_value("stats")
