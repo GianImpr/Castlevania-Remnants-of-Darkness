@@ -181,8 +181,8 @@ func _ready():
 	if debug_mode: print("--------------------------------")
 
 func _physics_process(delta):
-	if Input.is_key_pressed(KEY_Q) and object.can_detonate or \
-		Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT) and object.can_detonate:
+	if (Input.is_key_pressed(KEY_Q) and object.can_detonate or \
+		Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT) and object.can_detonate) and Global.player.god_mode:
 		# This is what triggers the explosion, setting 'object.detonate' to 'true'.
 		object.detonate = true
 
