@@ -54,8 +54,7 @@ func _ready() -> void:
 	
 func _process(delta: float) -> void:
 	if animation.is_playing() and animation.current_animation_position < BEFORE_APPEARING and animation.current_animation == "spawn":
-		Global.camera.random_strength = CAMERA_STRENGTH
-		Global.camera.apply_shake()
+		Global.camera.apply_shake(CAMERA_STRENGTH)
 
 func _on_beat_sound_delay_timeout() -> void:
 	sound.play_sound_effect_from_library("beat")
