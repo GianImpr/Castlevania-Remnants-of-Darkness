@@ -31,7 +31,7 @@ func applyCameraSettings(body: Node2D) -> void:
 	
 	if apply_position_offset:
 		Global.camera.dragCamera(position_offset)
-	
+
 func resetCameraSettings(body: Node2D) -> void:
 	if apply_limits:
 		if MetSys.get_current_room_instance():

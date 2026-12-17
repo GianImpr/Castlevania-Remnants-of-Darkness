@@ -20,10 +20,14 @@ func _ready() -> void:
 	var enemy_target: Enemy = get_parent()
 	var enemy_hurtbox: CollisionShape2D = enemy_target.getHurtbox()
 	particles.global_position = enemy_hurtbox.global_position
-	(particles.process_material as ParticleProcessMaterial).emission_box_extents.x = enemy_hurtbox.shape.size.x
-	(particles.process_material as ParticleProcessMaterial).emission_box_extents.y = enemy_hurtbox.shape.size.y
+	if enemy_hurtbox.shape is CircleShape2D:
+		(particles.process_material as ParticleProcessMaterial).emission_box_extents.x = enemy_hurtbox.shape.radius
+		(particles.process_material as ParticleProcessMaterial).emission_box_extents.y = enemy_hurtbox.shape.radius
+	else:
+		(particles.process_material as ParticleProcessMaterial).emission_box_extents.x = enemy_hurtbox.shape.size.x
+		(particles.process_material as ParticleProcessMaterial).emission_box_extents.y = enemy_hurtbox.shape.size.y
 	coins_to_generate += enemy_target.stats.LV/3
-	if enemy_hurtbox.shape.size.x <= 32 and enemy_hurtbox.shape.size.y <= 32:
+	if (enemy_hurtbox.shape is not CircleShape2D and enemy_hurtbox.shape.size.x <= 32 and enemy_hurtbox.shape.size.y <= 32):
 		coins_to_generate /= 2
 		
 	sound.play_sound_effect_from_library("gold")
