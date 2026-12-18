@@ -5,9 +5,10 @@ class_name DevilButtons
 func ready() -> void:
 	pass
 	
-func on_focused(which):
+func on_focused(which: InventoryButton):
 	sound.play_sound_effect_from_library("cursor")
-	skill_description.text = Global.player.innocent_devil.stats.skills[which.get_parent().get_index()].description
+	var devil: InnocentDevil = Global.player.innocent_devil
+	skill_description.text = devil.stats.getSkillByName(which.text).description
 
 func on_button_pressed(which):
 	sound.play_sound_effect_from_library("denied")

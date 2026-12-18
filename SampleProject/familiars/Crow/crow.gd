@@ -17,7 +17,6 @@ var can_dash: bool = false
 var invincible: bool = false
 var prepare_for_flight: bool = false
 var can_glide: bool = true
-
 const DEFAULT_DASH_TIMER: float = 4
 
 enum Evolutions {
@@ -31,6 +30,7 @@ const EvolutionData = {
 }
 
 func _ready() -> void:
+	dead_frame = 36
 	Global.HUD.switchIdModeColor(Global.HUD.ID_OFFENSIVE_MODE_COLOR)
 	current_skill = Ability.GLIDE
 	facing_position = 1

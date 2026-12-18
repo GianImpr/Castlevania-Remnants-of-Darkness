@@ -92,3 +92,6 @@ func checkLearnedSkill() -> int:
 			skill.unlocked = true
 			Global.tutorial_box.popup(get_parent().id_name + " learned [color=yellow]" + tr(skill.name) + "[/color].", MESSAGE_POPUP_DURATION)
 	return -1
+
+func getSkillByName(skill_name: String) -> IDSkill:
+	return skills.filter(func(skill: IDSkill): return skill.name == skill_name).front()

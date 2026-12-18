@@ -17,6 +17,8 @@ signal evolved
 @export var animation: AnimationPlayer
 @export var evolution_animation: AnimationPlayer
 @export var collision: CollisionShape2D
+@export var sprite_tree: Node2D
+var dead_frame: int
 var is_alive: bool = true
 var lock_current_skill: bool = false
 var current_skill: Ability = Ability.HEAL

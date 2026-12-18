@@ -1442,7 +1442,7 @@ height = 476.0
 radius = 118.0
 height = 333.0
 
-[node name="Faerie" type="CharacterBody2D" unique_id=928786545 node_paths=PackedStringArray("smear_sprite", "wings", "crystal", "stats", "state_machine", "vanishing_particles", "spawn_particles", "evo_particles", "sparkles", "sprite", "sound", "voice", "animation", "evolution_animation", "collision")]
+[node name="Faerie" type="CharacterBody2D" unique_id=928786545 node_paths=PackedStringArray("smear_sprite", "wings", "crystal", "stats", "state_machine", "vanishing_particles", "spawn_particles", "evo_particles", "sparkles", "sprite", "sound", "voice", "animation", "evolution_animation", "collision", "sprite_tree")]
 z_index = 7
 scale = Vector2(2, 2)
 motion_mode = 1
@@ -1489,6 +1489,7 @@ voice = NodePath("Voice")
 animation = NodePath("AnimationPlayer")
 evolution_animation = NodePath("EvoCircle/Evolution")
 collision = NodePath("DetectEvo/CollisionShape2D")
+sprite_tree = NodePath("Sprites")
 
 [node name="InnocentDevilStats" type="Node" parent="." unique_id=1548762419 node_paths=PackedStringArray("level_up", "sound")]
 script = ExtResource("2_fhvse")

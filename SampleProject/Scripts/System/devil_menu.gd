@@ -6,10 +6,21 @@ class_name InvDevil
 @export var skill_description: Label
 @export var skill_list: DevilButtons
 @export var evo_crystals: HBoxContainer
+@export var innocent_devil_sprite_tree: Node2D
 var devil: InnocentDevil
+var devil_animation: AnimationPlayer
 
 func enter():
 	devil = Global.player.innocent_devil
+	innocent_devil_sprite_tree.add_child(devil.sprite_tree.duplicate())
+	devil_animation = devil.animation.duplicate()
+	innocent_devil_sprite_tree.add_child(devil_animation)
+	if devil.is_alive:
+		devil_animation.play("idle")
+	else:
+		for child in innocent_devil_sprite_tree.get_child(0).get_children():
+			child.self_modulate = Color.WHITE
+		innocent_devil_sprite_tree.get_child(0).get_node("Body").frame = devil.dead_frame
 	updateSkillList()
 	updateStats()
 	animation.play_backwards("change")
@@ -20,6 +31,8 @@ func enter():
 func exit():
 	animation.play("change")
 	deleteSkillList()
+	innocent_devil_sprite_tree.get_child(0).queue_free()
+	devil_animation.queue_free()
 	
 func Update(delta: float):
 	if Input.is_action_just_pressed("backdash"):
@@ -47,6 +60,7 @@ func updateSkillList() -> void:
 	const SKILL_BUTTON_MINIMUM_SIZE: Vector2 = Vector2(400, 40)
 	const SKILL_COST_MINIMUM_SIZE: Vector2 = Vector2(50, 0)
 	const BUTTON_FOCUSED_COLOR: Color = Color(1, 0.733, 0)
+	var first_button: InventoryButton
 	for ability: IDSkill in devil.stats.skills:
 		if not ability.unlocked:
 			continue

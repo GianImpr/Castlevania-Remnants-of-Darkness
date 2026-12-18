@@ -22,12 +22,10 @@
 [ext_resource type="Texture2D" uid="uid://o847yl7lsxpe" path="res://assets/sprites/HUD/InGameHUD/Health.png" id="12_33jpi"]
 [ext_resource type="Script" uid="uid://c67efb1v38jjl" path="res://SampleProject/Scripts/System/devil_menu.gd" id="12_kdyk3"]
 [ext_resource type="AudioStream" uid="uid://8ki0ee60uegc" path="res://assets/sounds/Menu/Denied.MP3" id="12_n8w3b"]
-[ext_resource type="Texture2D" uid="uid://sxtc4unu2010" path="res://assets/sprites/InnocentDevils/Fairy/fairy.png" id="12_nt5t6"]
 [ext_resource type="Script" uid="uid://bc7tlcx7fshwm" path="res://SampleProject/Scripts/System/Menu/DevilButtons.gd" id="13_6r6nx"]
 [ext_resource type="Script" uid="uid://1vp87s3hhyhn" path="res://SampleProject/Scripts/System/weapon.gd" id="13_bqrf5"]
 [ext_resource type="FontFile" uid="uid://bq6buh6ugnknk" path="res://assets/sprites/Font/WOOJOOAIDP.ttf" id="13_hj8or"]
 [ext_resource type="Texture2D" uid="uid://c0vht0ktmkbou" path="res://assets/sprites/HUD/InGameHUD/MPBars/Mana.png" id="13_jjf0d"]
-[ext_resource type="Texture2D" uid="uid://cg6xqwlb4rrii" path="res://assets/sprites/InnocentDevils/Fairy/fairywings.png" id="13_vluw8"]
 [ext_resource type="FontFile" uid="uid://ma2njl02pxj6" path="res://assets/sprites/Font/Olondona.otf" id="14_by7ny"]
 [ext_resource type="Texture2D" uid="uid://dvhm565w0bkyu" path="res://assets/sprites/Items/InventoryIcons/Inventory_387.png" id="14_e4g1x"]
 [ext_resource type="Script" uid="uid://lg28qastpfnk" path="res://SampleProject/Scripts/menuLabels.gd" id="14_y3mt3"]
@@ -477,83 +475,6 @@ gradient = SubResource("Gradient_qbs4a")
 width = 250
 height = 32
 fill_to = Vector2(0, 1)
-
-[sub_resource type="Animation" id="Animation_ce4rh"]
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath(".:frame")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [0]
-}
-
-[sub_resource type="Animation" id="Animation_cg6yq"]
-resource_name = "idle"
-length = 0.4
-loop_mode = 1
-step = 0.1
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath(".:frame")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.1, 0.2, 0.3),
-"transitions": PackedFloat32Array(1, 1, 1, 1),
-"update": 1,
-"values": [0, 1, 2, 3]
-}
-
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_himjo"]
-_data = {
-&"RESET": SubResource("Animation_ce4rh"),
-&"idle": SubResource("Animation_cg6yq")
-}
-
-[sub_resource type="Animation" id="Animation_4qst1"]
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("Wings:frame")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [0]
-}
-
-[sub_resource type="Animation" id="Animation_fjmrg"]
-resource_name = "idle"
-length = 0.1
-loop_mode = 1
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("Wings:frame")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.0333333, 0.0666667, 0.1),
-"transitions": PackedFloat32Array(1, 1, 1, 1),
-"update": 1,
-"values": [0, 1, 2, 3]
-}
-
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_tp124"]
-_data = {
-&"RESET": SubResource("Animation_4qst1"),
-&"idle": SubResource("Animation_fjmrg")
-}
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_l7e6h"]
 
@@ -1968,13 +1889,14 @@ state_machine = NodePath("../../../..")
 libraries/ = SubResource("AnimationLibrary_xuig2")
 speed_scale = 1.2
 
-[node name="Devil" type="Node" parent="MenuStateMachine" unique_id=630048566 node_paths=PackedStringArray("labels", "id_name", "skill_description", "skill_list", "evo_crystals", "animation")]
+[node name="Devil" type="Node" parent="MenuStateMachine" unique_id=630048566 node_paths=PackedStringArray("labels", "id_name", "skill_description", "skill_list", "evo_crystals", "innocent_devil_sprite_tree", "animation")]
 script = ExtResource("12_kdyk3")
 labels = NodePath("Display/Text")
 id_name = NodePath("Display/Text/Name")
 skill_description = NodePath("Display/Description")
 skill_list = NodePath("Display/PanelContainer/Menu")
 evo_crystals = NodePath("Display/EvolutionCrystals/EvoCrystals")
+innocent_devil_sprite_tree = NodePath("Display/InnocentDevil")
 animation = NodePath("AnimationPlayer")
 
 [node name="Display" type="Node2D" parent="MenuStateMachine/Devil" unique_id=2031747453]
@@ -2210,29 +2132,6 @@ offset_right = 32.0
 offset_bottom = 32.0
 texture = SubResource("GradientTexture2D_85ajc")
 
-[node name="InnocentSprite" type="Sprite2D" parent="MenuStateMachine/Devil/Display" unique_id=1650431797]
-position = Vector2(154, 99)
-scale = Vector2(3, 3)
-texture = ExtResource("12_nt5t6")
-hframes = 4
-vframes = 10
-
-[node name="Wings" type="Sprite2D" parent="MenuStateMachine/Devil/Display/InnocentSprite" unique_id=349033072]
-show_behind_parent = true
-position = Vector2(-0.333356, -13)
-texture = ExtResource("13_vluw8")
-hframes = 4
-vframes = 10
-
-[node name="AnimationPlayer" type="AnimationPlayer" parent="MenuStateMachine/Devil/Display/InnocentSprite" unique_id=135387699]
-libraries/ = SubResource("AnimationLibrary_himjo")
-autoplay = &"idle"
-
-[node name="Wings2" type="AnimationPlayer" parent="MenuStateMachine/Devil/Display/InnocentSprite" unique_id=1717364816]
-libraries/ = SubResource("AnimationLibrary_tp124")
-autoplay = &"idle"
-speed_scale = 1.1
-
 [node name="Resources" type="Control" parent="MenuStateMachine/Devil/Display" unique_id=708043143]
 layout_mode = 3
 anchors_preset = 0
@@ -2244,7 +2143,7 @@ clip_children = 1
 layout_mode = 0
 offset_left = 12.0
 offset_top = 403.0
-offset_right = 154.0
+offset_right = 162.0
 offset_bottom = 435.0
 theme = SubResource("Theme_qd4hr")
 text = "MENU_NEXT"
@@ -2261,7 +2160,7 @@ clip_children = 1
 layout_mode = 0
 offset_left = 12.0
 offset_top = 374.0
-offset_right = 142.0
+offset_right = 162.0
 offset_bottom = 406.0
 theme = SubResource("Theme_qd4hr")
 text = "MENU_EXP"
@@ -2353,6 +2252,10 @@ layout_mode = 2
 theme = SubResource("Theme_6mxjt")
 text = "0"
 horizontal_alignment = 2
+
+[node name="InnocentDevil" type="Node2D" parent="MenuStateMachine/Devil/Display" unique_id=2035820734]
+position = Vector2(154, 106)
+scale = Vector2(3, 3)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="MenuStateMachine/Devil" unique_id=883169536]
 libraries/ = SubResource("AnimationLibrary_xuig2")
@@ -4260,10 +4163,10 @@ custom_minimum_size = Vector2(150, 32)
 layout_mode = 2
 theme = SubResource("Theme_tw6rl")
 bbcode_enabled = true
-text = "CRAFT_CONTINUE_BUTTON"
+text = "COMBINE_CONTINUE_BUTTON"
 fit_content = true
 script = ExtResource("30_m47lu")
-new_text = "CRAFT_CONTINUE_BUTTON"
+new_text = "COMBINE_CONTINUE_BUTTON"
 metadata/_custom_type_script = "uid://diy6tlfq0jpgk"
 
 [node name="EquipLabel" type="RichTextLabel" parent="MenuStateMachine/Combine/Display/CraftPanel/CraftElements/ButtonLabels" unique_id=954745462]
@@ -4271,11 +4174,11 @@ custom_minimum_size = Vector2(150, 32)
 layout_mode = 2
 theme = SubResource("Theme_tw6rl")
 bbcode_enabled = true
-text = "CRAFT_EQUIP_LABEL"
+text = "COMBINE_EQUIP_BUTTON"
 fit_content = true
 horizontal_alignment = 2
 script = ExtResource("30_m47lu")
-new_text = "CRAFT_EQUIP_LABEL"
+new_text = "COMBINE_EQUIP_BUTTON"
 metadata/_custom_type_script = "uid://diy6tlfq0jpgk"
 
 [node name="CraftLight" type="PointLight2D" parent="MenuStateMachine/Combine" unique_id=1947246399]
