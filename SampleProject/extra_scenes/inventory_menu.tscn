@@ -978,6 +978,18 @@ tracks/6/keys = {
 "update": 1,
 "values": [false]
 }
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("../CraftPanel/CraftElements/ButtonLabels:modulate")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
 
 [sub_resource type="Animation" id="Animation_f20q8"]
 resource_name = "close_craft"
@@ -1082,6 +1094,18 @@ tracks/5/keys = {
 "update": 1,
 "values": [true]
 }
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("../CraftPanel/CraftElements/ButtonLabels:modulate")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 1.3000001, 1.5),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 0), Color(1, 1, 1, 1)]
+}
 
 [sub_resource type="Animation" id="Animation_xjvqp"]
 resource_name = "show"
@@ -1106,6 +1130,10 @@ _data = {
 &"craft": SubResource("Animation_avfhi"),
 &"show": SubResource("Animation_xjvqp")
 }
+
+[sub_resource type="Theme" id="Theme_tw6rl"]
+default_font = ExtResource("8_vu1np")
+default_font_size = 32
 
 [sub_resource type="Gradient" id="Gradient_jyi5g"]
 offsets = PackedFloat32Array(0, 0.397683, 1)
@@ -4187,9 +4215,9 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = 315.0
-offset_top = 127.0
-offset_right = 529.0
-offset_bottom = 309.0
+offset_top = 114.0
+offset_right = 615.0
+offset_bottom = 322.0
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(1, 1e-05)
@@ -4218,13 +4246,41 @@ bbcode_enabled = true
 text = "Produced a Fork."
 fit_content = true
 autowrap_mode = 0
+horizontal_alignment = 1
 visible_characters = 0
 visible_characters_behavior = 1
 visible_ratio = 0.0
 
+[node name="ButtonLabels" type="HBoxContainer" parent="MenuStateMachine/Combine/Display/CraftPanel/CraftElements" unique_id=422046988]
+custom_maximum_size = Vector2(-1, 32)
+layout_mode = 2
+
+[node name="ConfirmLabel" type="RichTextLabel" parent="MenuStateMachine/Combine/Display/CraftPanel/CraftElements/ButtonLabels" unique_id=268820087]
+custom_minimum_size = Vector2(150, 32)
+layout_mode = 2
+theme = SubResource("Theme_tw6rl")
+bbcode_enabled = true
+text = " [img]res://assets/sprites/HUD/Buttons/Cross.png[/img] Continue"
+fit_content = true
+script = ExtResource("30_m47lu")
+new_text = " [[Cross]] Continue"
+metadata/_custom_type_script = "uid://diy6tlfq0jpgk"
+
+[node name="EquipLabel" type="RichTextLabel" parent="MenuStateMachine/Combine/Display/CraftPanel/CraftElements/ButtonLabels" unique_id=954745462]
+custom_minimum_size = Vector2(150, 32)
+layout_mode = 2
+theme = SubResource("Theme_tw6rl")
+bbcode_enabled = true
+text = " [img]res://assets/sprites/HUD/Buttons/Square.png[/img] Equip"
+fit_content = true
+horizontal_alignment = 2
+script = ExtResource("30_m47lu")
+new_text = " [[Square]] Equip"
+metadata/_custom_type_script = "uid://diy6tlfq0jpgk"
+
 [node name="CraftLight" type="PointLight2D" parent="MenuStateMachine/Combine" unique_id=1947246399]
 visible = false
-position = Vector2(424, 197)
+position = Vector2(464, 186)
 energy = 0.0
 blend_mode = 2
 texture = SubResource("GradientTexture2D_7vj6e")
@@ -4232,7 +4288,7 @@ texture = SubResource("GradientTexture2D_7vj6e")
 [node name="CraftParticles" type="CPUParticles2D" parent="MenuStateMachine/Combine" unique_id=1371196613]
 self_modulate = Color(1.7, 1.5, 0.7, 1)
 z_index = 1
-position = Vector2(421, 205)
+position = Vector2(461, 194)
 emitting = false
 amount = 180
 lifetime = 0.8

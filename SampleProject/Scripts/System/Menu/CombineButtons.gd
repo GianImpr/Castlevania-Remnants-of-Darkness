@@ -15,6 +15,9 @@ var item_to_craft: int
 var uses_equipment_slots: int
 static var new_craftable_items: bool = false
 static var equipItem: Callable
+var equippable_item
+var equippable_item_type
+var equippable_item_slot: String
 
 func _ready() -> void:
 	super()
@@ -32,12 +35,20 @@ func _process(delta: float) -> void:
 		updateMaterialList(null)
 		menu.accessed_menu = 0
 		
-	if menu.accessed_menu == 3 and Input.is_action_just_pressed("ui_accept"):
-		sound.play_sound_effect_from_library("confirm")
-		confirm_animation.play("close_craft")
-		verifyNewRecipes()
-		menu.accessed_menu = 1
-		item_list.get_child(item_to_craft+1).grab_focus()
+	if menu.accessed_menu == 3:
+		if Input.is_action_just_pressed("ui_accept"):
+			sound.play_sound_effect_from_library("confirm")
+			confirm_animation.play("close_craft")
+			verifyNewRecipes()
+			menu.accessed_menu = 1
+			item_list.get_child(item_to_craft+1).grab_focus()
+		elif Input.is_action_just_pressed("attack"):
+			sound.play_sound_effect_from_library("equip")
+			equipItem.call(getEquipmentSlot(equippable_item_type), equippable_item, getCompendium(equippable_item_type), getInventory(equippable_item_type))
+			confirm_animation.play("close_craft")
+			verifyNewRecipes()
+			menu.accessed_menu = 1
+			item_list.get_child(item_to_craft+1).grab_focus()
 
 
 
@@ -111,6 +122,7 @@ func initList(index, check_only_new_icons: bool = false) -> void:
 	var type = getListType(index)
 	var new_stuff_to_craft_in_this_list: bool = false
 	var item_number: int = 0
+	var found_items: int = 0
 	var compendium = getItemsFromCompendium(type)
 	if compendium == null:
 		current_button.disabled = true
@@ -123,7 +135,7 @@ func initList(index, check_only_new_icons: bool = false) -> void:
 		
 		if item.recipe_status == Weapon.RecipeStatus.LOCKED or item.recipe_status == Weapon.RecipeStatus.UNAVAILABLE:
 			continue
-			
+		
 		var item_name: String
 		
 		if type is Weapon.Type:
@@ -147,6 +159,7 @@ func initList(index, check_only_new_icons: bool = false) -> void:
 		elif item is Legs:
 			item_name = item.legs_name
 		
+		found_items += 1
 		var available_materials: bool = checkMaterials(item, type)
 		if item.recipe_status == Weapon.RecipeStatus.UNLOCKED and available_materials:
 			new_craftable_items = true
@@ -178,7 +191,7 @@ func initList(index, check_only_new_icons: bool = false) -> void:
 		item_button.pressed.connect(self.on_item_button_pressed.bind(item_button))
 		item_button.focus_entered.connect(self.on_item_focused.bind(item_button))
 		item_button.fitTextInBox()
-	current_button.disabled = item_list.get_child_count() == 0
+	current_button.disabled = found_items == 0
 	new_icon.visible = new_stuff_to_craft_in_this_list
 	
 func getItemsFromCompendium(type):
@@ -212,6 +225,18 @@ func getCompendium(type):
 		return compendiums.body_compendium
 	elif str(type) == "Legs":
 		return compendiums.legs_compendium
+		
+func getEquipmentSlot(type) -> String:
+	if type is int and (type == Weapon.Type.SWORD or type == Weapon.Type.AXE or type == Weapon.Type.GREATSWORD or type == Weapon.Type.FIST or type == Weapon.Type.SPEAR):
+		return HectorStats.EQUIPMENT_SLOTS.WEAPON
+	elif str(type) == "Headgear":
+		return HectorStats.EQUIPMENT_SLOTS.HEADGEAR
+	elif str(type) == "Body":
+		return HectorStats.EQUIPMENT_SLOTS.BODY
+	elif str(type) == "Legs":
+		return HectorStats.EQUIPMENT_SLOTS.LEGS
+	else:
+		return ""
 
 func checkMaterials(item, type) -> bool:
 	var hector_stats: HectorStats = Global.player.stats
@@ -305,6 +330,8 @@ func craftItem(item, type, button_position) -> void:
 		item_name = item_data.headgear_name
 	
 	craft_text.text = tr("PRODUCED_PREFIX_MESSAGE") + " " + "[color=yellow]" + tr(item_name) + "[/color]!"
+	equippable_item = item_data
+	equippable_item_type = type
 	hector_stats.addItem(hector_stats.getItemIndexInCompendium(item_data, getCompendium(type)), item_inventory)
 	deleteList()
 	initList(button_index)

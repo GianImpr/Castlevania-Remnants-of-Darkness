@@ -137,7 +137,7 @@ func equipItem(slot: String, item: Variant, compendium: Variant, inventory: Vari
 		if current_slot > 0:
 			stats.addItem(stats.equipment[slot], inventory)
 		stats.equipment[slot] = stats.getItemIndexInCompendium(item, compendium)
-		player.removeItem(current_slot, inventory)
+		player.removeItem(stats.equipment[slot], inventory)
 		equipSlots.get_child(0).get_child(slot_index).get_child(0).texture = item.icon
 
 #Retrieves information about the currently highlighted equipment piece
