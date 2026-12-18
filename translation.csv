@@ -60,10 +60,10 @@ RARE_ITEMS_BUTTON,Rare Items,Oggetti rari,Objetos raros,Itens Raros,Objets rares
 MATERIALS_BUTTON,Materials,Materiali,Materiales,Materiais,Materiaux,Materialen,,Материалы,Materialien,材料
 STATUS_LABEL,Status,Stato,Estado,Estado,Statut,Staat,,Статус,Status,状态
 GOOD_STATUS,Good,Sta bene,Bueno,Bom,Bon,Prima,,В норме,Gut,良好
-POISON_STATUS,Poison,Veleno,Veneno,Veneno,Poison,Vergiftigd,,Отравлен,Gift,中毒
-CURSE_STATUS,Curse,Anatema,Maldición,Maldição,Maudit,Vervloekt,,Проклят,Fluch,受诅咒
-STONE_STATUS,Stone,Pietrificato,,,,,,,,
-ENFEEBLE_STATUS,Enfeeble,Indebolito,,,,,,,,
+POISON_STATUS,Poison,Veleno,Veneno,Envenenado,Poison,Vergiftigd,,Отравлен,Gift,中毒
+CURSE_STATUS,Curse,Anatema,Maldición,Amaldiçoado,Maudit,Vervloekt,,Проклят,Fluch,受诅咒
+STONE_STATUS,Stone,Pietrificato,,Petrificado,,,,,,
+ENFEEBLE_STATUS,Enfeeble,Indebolito,,Enfraquecido,,,,,,
 WEAPON_AFFINITY_LABEL,Weapon affinity,Competenza con le armi,Afinidad con armas,Afinidade de arma,Affinité d'armes,Wapen Affiniteit,,Оружейный навык,Waffenaffinität,武器适性
 KEY_ITEMS_BUTTON,Key items,Oggetti chiave,Objetos clave,Itens-chave,Objets clés,Belangrijke Objecten,,Ключевые предметы,Schlüsselgegenstände,重要道具
 ORBS_BUTTON,Orbs,Globi,Orbes,Orbes,Orbes,Orbs,,Сферы,Orbs,宝珠
@@ -80,7 +80,7 @@ HEADGEAR_BUTTON,Headgear,Copricapo,Tocado,Elmo,Couvre-chefs,Hoofduitrusting,,Г�
 BODY_BUTTON,Body,Corpo,Torso,Corpo,Corps,Lichaam,,Тело,Körper,身体装备
 LEGS_BUTTON,Legs,Gambe,Piernas,Pernas,Jambes,Benen,,Ноги,Beine,腿部装备
 CONFIRM_CRAFT_BUTTON,Proceed with the combination?,Procedere con la combinazione?,¿Proceder con la combinación?,Prosseguir com a combinação?,Procéder à la combinaison ?,Voltooi de combinatie?,,Комбинировать?,Diese Gegenstände zusammenführen?,确定要进行炼金合成吗？
-EQUIPPED_ITEM_FOR_CRAFTING_WARNING,You will lose your currently equipped gear highlighted in yellow.,Perderai i pezzi di equipaggiamento evidenziati in giallo.,"Perderás el objeto actualmente equipado que está resaltado en amarillo.",Você perderá o item atualmente equipado que está destacado em amarelo.,,Je zal permanent de huidige uitrusting (die je aan hebt) die geel gemarkeerd is verliezen.,,"Вы лишитесь экипированного снаряжения, выделенного жёлтым.",Die gelb markierte Ausrüstung geht verloren.,你会失去当前已穿戴的，由黄色高亮显示的装备。
+EQUIPPED_ITEM_FOR_CRAFTING_WARNING,You will lose your currently equipped gear highlighted in yellow.,Perderai i pezzi di equipaggiamento evidenziati in giallo.,"Perderás el objeto actualmente equipado que está resaltado en amarillo.",Você perderá o item atualmente equipado que está destacado em amarelo.,,Je zal permanent de huidige uitrusting (die je aan hebt) die geel gemarkeerd is verliezen.,,"Вы лишитесь экипированного снаряжения, выделенного жёлтым.",Die gelb markierte Ausrüstung geht verloren.,你会失去当前已穿戴的，由黄色高亮显示的装备。
 YES_BUTTON,Yes,Sì,Sí,Sim,Oui,Ja,,Да,Ja,是
 NO_BUTTON,No,No,No,Não,Non,Nee,,Нет,Nein,否
 PRODUCED_PREFIX_MESSAGE,Produced,Ottenuto,Producido/a,Produziu,Fabriqué :,Gemaakt,,Создано,Hergestellt,已打造
@@ -92,7 +92,7 @@ WINDOW_MODE_OPTION,Window mode,Finestra di gioco,Modo de ventana,Modo janela,Mod
 WINDOW_RESOLUTION_OPTION,Window resolution,Risoluzione,Resolución,Resolução da tela,Résolution de la fenêtre,Venster resolutie,,Разрешение,Bildschirmauflösung,窗口分辨率大小
 SPRITE_SCALING_OPTION,Sprite scaling,Sprite,Escalado de sprites,Escala de sprites,Échelle des sprites,Sprite schaal,,Масштабирование спрайтов,Sprite Skalierung,像素绘制模式
 VERTICAL_SYNC_OPTION,Vertical sync,V-Sync,V-Sync,Sincronização Vertical,V-Sync,Verticale synchronisatie,,Вертикальная синхронизация,V-Sync,垂直同步
-ADJUST_FRAMERATE_OPTION,Change framerate,Cambia FPS,Cambiar FPS,Alterar taxa de quadros,,Verander frame per seconde,,Частота кадров,Bildwiederholrate Anpassen,帧率设定
+ADJUST_FRAMERATE_OPTION,Change framerate,Cambia FPS,Cambiar FPS,Alterar FPS,,Verander frame per seconde,,Частота кадров,Bildwiederholrate Anpassen,帧率设定
 SHOW_FRAMERATE_OPTION,Show framerate,Mostra FPS,Mostrar FPS,Mostrar FPS,Montrer taux de rafraîchissement,Frame per seconde zichtbaar,,Видимость кадров,Bildwiederholrate Anzeigen,实时显示当前帧率
 MASTER_VOLUME_OPTION,Master volume,Volume del gioco,Volúmen maestro,Volume mestre,Volume principal,Algmemeen volume,,Общая громкость,Allgemeine Lautstärke,主音量
 SFX_VOLUME_OPTION,SFX volume,Volume dei suoni,Volúmen de sonido,Volume de efeitos sonoros,Volume des effets,Geluid Effect volume,,Громкость эффектов,Effekt Lautstärke,效果音音量
@@ -190,6 +190,8 @@ SPECIAL_TYPE_LABEL,Special,Speciale,Especial,Especial,,Speciaal,,Особое,,�
 ATTRIBUTE_LABEL,Attribute,Elemento,Elemento,Elemento,,Eigenschap,,Аттрибут,Attribut,属性
 RESISTANCE_LABEL,Resistance,Resistenza,Resistencia,Resistência,,Resistentie,,Сопротивляемость,Widerstand,抗性
 SEND_BACK_BUTTON,Send back,Manda via,Devolver,Devolver,,Zend Terug,,Отозвать,Zurücksenden,送回
+COMBINE_CONTINUE_BUTTON, [[Cross]] Continue, [[Cross]] Prosegui,,,,,,,,
+COMBINE_EQUIP_BUTTON, [[Square]] Equip, [[Square]] Equipaggia,,,,,,,,
 NEW_GAME_BUTTON,New Game,Nuova partita,Nueva partida,Novo jogo,Nouvelle partie,Nieuw spel,بدأ لعبة جديدة,Новая Игра,Neues Spiel,重新开始游戏
 CONTINUE_BUTTON,Continue,Continua,Continuar,Continuar,Continuer,Hervat,الإستمرار,Продолжить,Fortsetzen,继续游戏
 OPTIONS_BUTTON,Options,Opzioni,Opciones,Opções,Options,Opties,الإعدادات,Опции,Optionen,设定选项
@@ -231,6 +233,7 @@ FAGARAS_RIGHT,Fagaras Forest - Right cave path,Foresta Fagaras - Cammino destro,
 JULIA_SHOP,Fagaras Forest - Julia's Shop,Foresta Fagaras - Negozio di Julia,Bosque de Fagaras: tienda de Julia,Floresta Fagaras - Loja da Julia,,Fagaras's Woud - Julia's Winkel,,Лес Фагарас - Магазин Джулии,,法加拉斯丛林 - 茱莉亚的商店
 WATERWAY_ENTRANCE,Moonlit Waterway - Entrance,Acquedotto Illuminato - Entrata,Acueducto iluminado: entrada ,Aqueduto Lunar - Entrada,,Maanverlichte Waterloop - Ingang,,Лунный Водоём - Вход,,月下水道 - 入口
 INDIGO_TEMPLE_YELLOW_PATH,Indigo Temple - Yellow path,Tempio Indaco - Cammino giallo,Templo índigo: camino amarillo,Templo Índigo - Caminho amarelo,,Indigo Tempel - Gele pad,,Храм Индиго - Жёлтый путь,,靛蓝神庙 - 黄色通路
+INDIGO_TEMPLE_RED_PATH,Indigo Temple - Red path,Tempio Indaco - Cammino rosso,,,,,,,,
 NAME_LABEL,Name,Nome,Nombre,Nome,,Naam,الأسم,Имя,,名称
 DROPS_LABEL,Drops,Oggetti rilasciati,Objetos,Espólios,,Verkrijgbaarheden,الغنائم,Выпадающий предмет,,掉落品
 STATS_LABEL,Stats,Parametri,Estadísticas,Atributos,,Status,,Характеристики,,信息
@@ -242,11 +245,12 @@ ABANDONED_MONASTERY_TITLE,Abandoned Monastery,Monastero abbandonato,Monasterio A
 FAGARAS_FOREST_TITLE,Fagaras Forest,Foresta Fagaras,Bosque de Fagaras,Floresta Fagaras,Forêt de Fagaras,Fagaras's Woud,,Лес Фагарас,,
 MOONLIT_WATERWAY_TITLE,Moonlit Waterway,Acquedotto Illuminato,Acueducto iluminado,Aqueduto Lunar,,Maanverlichte Waterloop,,,,
 INDIGO_TEMPLE_TITLE,Indigo Temple,Tempio Indaco,Templo índigo,Templo Índigo,,Indigo Tempel,,,,
-MARKER_MODE_LABEL,Marker mode,Modalità marcatore,,,,,,,,
-VIEW_MODE_LABEL,View mode,Modalità vista,,,,,,,,
-CHANGE_COLOR_LABEL,Change color,Cambia colore,,,,,,,,
-PLACE_REMOVE_MARKER_LABEL,Place/Remove marker,Inserisci/Rimuovi simbolo,,,,,,,,
-WORLD_MAP,World Map,Mappa del mondo,,,,,,,,
+MARKER_MODE_LABEL,Marker mode,Modalità marcatore,,Modo de marcação,,,,,,
+VIEW_MODE_LABEL,View mode,Modalità vista,,Modo de visualização,,,,,,
+CHANGE_COLOR_LABEL,Change color,Cambia colore,,Trocar de cor,,,,,,
+PLACE_REMOVE_MARKER_LABEL,Place/Remove marker,Inserisci/Rimuovi simbolo,,Colocar/Remover marcação,,,,,,
+WORLD_MAP,World Map,Mappa del mondo,,Mapa do Mundo,,,,,,
+,,,,PT-BR revised 2026-12-16,,,,,,
 POTION,Potion,Pozione,Poción,Poção,Potion,Drankje,,Зелье,Trank,回复药
 POTION_DESC,Restores 80 HP.,Ripristina 80 PV.,Recupera 80 PV.,Recupera 80 PV.,Redonne 80 PV.,Herstelt 80 GP.,,Восстанавливает 80 ОЗ.,Stellt 80 LP wieder her.,恢复80体力。
 HIGH_POTION,High Potion,Pozione alta,Poción alta,Poção Grande,Grande Potion,Goed Drankje,,Большое Зелье,Verbesserter Trank,大回复药
@@ -264,7 +268,7 @@ MAGICAL_TICKET_DESC,"Transports the user to Julia's Shop instantly.
 Cannot be used during boss fights.","Porta, chi lo usa, immediatamente al negozio di Julia.
 Non può essere usato durante battaglie contro i boss.","Transporta al usuario a la tienda de Julia instantáneamente.
 No puede usarse durante combates contra jefes.","Transporta o usuário para a Loja da Julia instantaneamente.
-Não pode ser usado durante batalhas contra chefes.",,"Transporteert meteen de gebruiker naar Julia's winkel.
+Não pode ser usado durante lutas contra chefes.",,"Transporteert meteen de gebruiker naar Julia's winkel.
 Kan niet gebruikt worden tijdens baas gevechten.",,"Мгновенно переносит пользователя в Магазин Джулии.
 Не может использоваться во время боёв с боссами.",,"使用后可以立即返回茱莉亚的商店。
 在头目等强制战斗中不能使用。"
@@ -357,7 +361,7 @@ Goedkoop en makkelijk om te gebruiken en te vinden.",,"Этот материал
 Он дешёвый, его легко использовать и найти.",,"这种材料通常用来制作简单的工具。
 便宜且易获得。"
 IRON,Iron,Ferro,Hierro,Ferro,Fer,Ijzer,,Железо,Eisen,铁矿
-IRON_DESC,A gray metal that is widely used by blacksmiths.,Un metallo grigio utilizzato molto spesso dai fabbri.,Un metal gris que es ampliamente usado por herreros.,Um material cinza amplamente utilizado por ferreiros.,,Een grijs metaal veel gebruikt door smeden.,,"Серый металл, который широко используется кузнецами.",,一种被铁匠们所广泛使用的灰色材料。
+IRON_DESC,A gray metal that is widely used by blacksmiths.,Un metallo grigio utilizzato molto spesso dai fabbri.,Un metal gris que es ampliamente usado por herreros.,Um metal cinzento amplamente utilizado por ferreiros.,,Een grijs metaal veel gebruikt door smeden.,,"Серый металл, который широко используется кузнецами.",,一种被铁匠们所广泛使用的灰色材料。
 SKULL,Skull,Teschio,Cráneo,Crânio,Crâne,Schedel,,Череп,Schädel,头盖骨
 SKULL_DESC,"This is a real human skull.
 It still emanates some dark magic from the inside.","Questo è un teschio umano vero e proprio.
@@ -560,7 +564,7 @@ CARBON_STEEL_DESC,"A kind of steel that's even tougher.
 It is deemed precious, as it makes strong gear.","Un tipo di acciaio ancora più duro.
 Ritenuto prezioso poiché utile per creare equipaggiamento forte.","Un tipo de acero que es aún más resistente.
 Es considerado precioso, ya que permite crear equipamiento fuerte.","Um tipo de aço ainda mais resistente.
-É considerado precioso, pois produz equipamentos resistentes.","Un type d'acier à la résistance accrue. 
+É considerado precioso, pois produz equipamentos robustos.","Un type d'acier à la résistance accrue. 
 Il est considéré comme precieux car il en est créé de l'équipement solide.","Een soort staal dat nog harder is.
 Het wordt als een kostbaar materiaal gezien, omdat het sterke uitrusting maakt.",,"Ещё более прочная разновидность стали.
 Считается драгоценной, так как из неё получаются особенно прочные изделия.",,"一种极其坚固的钢材。
@@ -579,8 +583,8 @@ DAMASCUS_STEEL,Damascus Steel,Acciaio damasco,Acero de damasco,Aço Damasco,Acie
 DAMASCUS_STEEL_DESC,"Created via a masterful combination of iron and high-carbon steel.
 Extremely hard and resistant, but requires thorough care and is easy to rust.","Creato con una miscela straordinaria di ferro e acciaio con alto tenore di carbonio.
 Resistente e duro, ma richiede molta cura poiché si arrugginisce facilmente.","Creado mediante la combinación magistral de hierro y acero de alto carbono.
-Extremadamente duro y resistente, pero requiere cuidado minucioso y se oxida con facilidad.","Criado através de uma extraordinária combinação de ferro e aço de alto carbono.
-Reconhecido por sua dureza e resistência, exige manutenção cuidadosa, pois enferruja com facilidade.",,"Gecreëert door middel van meesterlijk ijzer en koolstofstaal te combineren.
+Extremadamente duro y resistente, pero requiere cuidado minucioso y se oxida con facilidad.","Criado por uma combinação especial de ferro e aço rico em carbono.
+Extremamente duro e resistente, mas enferruja com facilidade e exige manutenção cuidadosa.",,"Gecreëert door middel van meesterlijk ijzer en koolstofstaal te combineren.
 Extreem hard en resistent, maar vereist grondige zorg en is snel verroest.",,"Создана путём икусного сочетания железа и высокоуглеродистой стали.
 Чрезвычайно прочна, но требует тщательного ухода, легко ржавеет.",,"由铁和高碳钢巧妙结合而成。
 极其坚硬耐用，但需要精心保养，而且容易生锈。"
@@ -604,6 +608,7 @@ Peut être utilisé pour créer de l'équipement spécial.","Een mineraal met de
 Kan gebruikt worden om speciale uitrusting te maken.",,"Минерал в форме слезы, сияющий морским цветом.
 Из него можно изготовить особое снаряжение.",,"一种少见的泪滴状矿物，散发着明亮的蓝色光芒。
 可用于制造特殊装备。"
+,,,,PT-BR revised 2026-12-16,,,,,,
 CANNOT_CHANGE_WEAPON_MESSAGE,Cannot change weapon while attacking.,Non si può cambiare arma mentre si attacca.,No se puede cambiar de arma mientras atacas.,Não é possível trocar de arma durante um ataque.,Impossible de changer d'arme en pleine attaque.,Wapen kan niet veranderd worden tijdens aanval.,لا يمكن تغيير السلاح أثناء القتال,Нельзя сменить оружие во время атаки.,,在攻击动作中不可以中途更换武器。
 UNEQUIP_LABEL,Unequip,Rimuovi,Desequipar,Desequipar,Retirer,Afdoen,,Снять,Ablegen,解除装备
 SHORT_SWORD,Short Sword,Spada Corta,Espada corta,Espada Curta,Épée courte,Kort Zwaard,سيف قصير,Короткий Меч,Kurzschwert,短剑
@@ -636,7 +641,7 @@ DUNG_DESC,"A long and thin double-bladed spear.
 Good for attacking safely at distance.","Una lunga e sottile lancia a doppia lama.
 Ottima per attaccare a distanza in maniera sicura.","Lanza larga y estrecha de doble filo.
 Buena para atacar con seguridad a distancia.","Uma lança longa e fina de lâmina dupla.
-Boa para atacarà distância com segurança.",,"Een lang en dunne dubbel-zijdige speer.
+Boa para atacar à distância com segurança.",,"Een lang en dunne dubbel-zijdige speer.
 Goed voor veilig aanvallen op een afstand.",,"Длинное, тонкое копье с двойным лезвием.
 Подходит для безопасного нападения на расстоянии.",,"长而细的双刃长矛。
 适合远距离安全攻击。"
@@ -659,7 +664,7 @@ Zijn gebogen lemmet is perfect voor vijanden te snijen.",,"Причудливо�
 Его изогнутое лезвие идеально подходит для того, чтобы разрубать врагов на куски.",,"一种在东方的岛国上发明的奇特的长矛。
 它弯曲的矛身非常适合用来切开敌人。"
 BRASS_KNUCKLES,Brass Knuckles,Tirapugni in ottone,Nudillos de latón,Soco Inglês,,Messing Handschoen,,Кастет,Messingschlagringe,拳套
-BRASS_KNUCKLES_DESC,"A type of weapon ideal for close quarters combat. Can deal a lot of damage, but its limited reach puts its user in danger constantly.","Un tipo d'arma perfetta per combattimento ravvicinato. Può infliggere molti danni, ma la sua scarsa gittata mette a rischio chi la usa.","Un tipo de arma ideal para el combate cuerpo a cuerpo. Puede infligir mucho daño, pero su alcance limitado pone a su usuario en constante peligro.","Um tipo de arma ideal para combate corpo a corpo. Pode causar muito dano, mas seu alcance limitado coloca seu usuário em perigo constante.",,"Een wapen die ideaal is voor gevechten van dichtbij. Doet veel schade, maar door het bereik is de gebruiker constant in gevaar.",,"Это оружие отлично подходит для ближнего боя. Может наносить большой урон, но ограниченный радиус атаки постоянно подвергает пользователя опасности.",,一种适合近身搏斗的武器。可以造成非常多的伤害，但是因为攻击距离有限，接近敌人时会有受伤的风险。
+BRASS_KNUCKLES_DESC,"A type of weapon ideal for close quarters combat. Can deal a lot of damage, but its limited reach puts its user in danger constantly.","Un tipo d'arma perfetta per combattimento ravvicinato. Può infliggere molti danni, ma la sua scarsa gittata mette a rischio chi la usa.","Un tipo de arma ideal para el combate cuerpo a cuerpo. Puede infligir mucho daño, pero su alcance limitado pone a su usuario en constante peligro.","Um tipo de arma ideal para combate corpo a corpo. Pode causar muito dano, mas seu alcance limitado coloca seu usuário em perigo constante.",,"Een wapen die ideaal is voor gevechten van dichtbij. Doet veel schade, maar door het bereik is de gebruiker constant in gevaar.",,"Это оружие отлично подходит для ближнего боя. Может наносить большой урон, но ограниченный радиус атаки постоянно подвергает пользователя опасности.",,一种适合近身搏斗的武器。可以造成非常多的伤害，但是因为攻击距离有限，接近敌人时会有受伤的风险。
 CESTUS,Cestus,Cestus,Cestus,Cestus,,Cestus,,Цестус,,斗士拳套
 CESTUS_DESC,"A fighting glove used in ancient times for cestus fights, which were sometimes featured in the Olympic games.",Un guanto da combattimento usato in antichità per battaglie inerenti alle Olimpiadi.,"Un guante de combate usado en la antigüedad para luchas de cestus, que a veces se incluían en los Juegos Olímpicos.","Uma luva de combate usada na Antiguidade em combates de pugilato, modalidade que chegou
 a integrar os Jogos Olímpicos.",,"Een gevechts handschoen gebruikt in antieke tijden voor cestus gevechten, die soms werden gezien tijdens de Olympische spelen.",,"Боевая перчатка, использовавшаяся в древности для кулачных боёв, которые иногда включались в программу Олимпийских игр.",,古代用于拳击比赛的拳击手套，拳击比赛有时会在奥林匹克运动会上举行。
@@ -702,7 +707,7 @@ Zeer licht voor de handen, maar zou je het moeten gebruiken als wapen?",,"Про
 非常轻便易用，但你真的能拿它用作武器吗？"
 NODACHI,Nodachi,Nodachi,Nodachi,Nodachi,,Nodachi,,Нодачи,,野太刀
 NODACHI_DESC,A beautiful sword whose lethality is shown off by the leftover blood on its blade.,Una bellissima spada che dimostra quanto sia letale con il sangue rimasto lungo la sua lama.,Una hermosa espada cuya letalidad se demuestra por la sangre salpicada sobre su hoja.,Uma bela espada cuja letalidade é demonstrada pelo sangue em sua lâmina.,,Een prachtig zwaard wiens dodelijkheid getoond wordt door achtergebleven bloed op zijn lemmet.,,"Прекрасный меч, смертоносность которого подчеркивается остатками крови на лезвии.",,一把精美的宝剑，剑刃上残留的敌人鲜血更彰显了它的致命性。
-DRAGON_KILLER,Dragon Killer,Ammazzadraghi,Matadragones,Matadora de Dragões,,Draken Slachter,,Убийца Драконов,Drachentöter,杀龙剑
+DRAGON_KILLER,Dragon Killer,Ammazzadraghi,Matadragones,Mata-Dragões,,Draken Slachter,,Убийца Драконов,Drachentöter,杀龙剑
 DRAGON_KILLER_DESC,"A very heavy dual-handed sword.
 Its massive blade is able to cut through anything.","Una spada a due mani molto pesante.
 La sua enorme lama è in grado di perforare qualsiasi cosa.","Un mandoble muy pesado.
@@ -711,7 +716,7 @@ Sua lâmina maciça pode cortar qualquer coisa.",,"Een erg zwaar tweehandig zwaa
 Zijn gigantisch lemmet is in staat door alles heen te snijden.",,"Неприлично тяжёлый двуручный меч.
 Его массивное лезвие способно разрубить что угодно.",,"十分沉重的双手剑。
 它巨大的刀刃据传可以斩断所有东西。"
-BAGH_NAKH,Bagh Nakh,Bagh Nakh,Bagh nakh,Garras de Tigre,,Tijgerklauw,,Багх Нак,,巴库.纳乌
+BAGH_NAKH,Bagh Nakh,Bagh Nakh,Bagh nakh,Bagh Nakh,,Tijgerklauw,,Багх Нак,,巴库.纳乌
 BAGH_NAKH_DESC,Knuckles with claws used to slash through skin and muscles.,Tirapugni con artigli che servono a perforare pelle e muscoli.,"Manoplas con garras como las de un tigre, usadas para tajar piel y musculo.",Soqueiras com garras usadas para rasgar pele e músculos.,,Handschoen met klouwen die gebruikt worden om door huid en spieren te snijden.,,"Наруч с когтями, рассекающими плоть.",,这种拳套中装有钩爪，可以撕扯敌人的皮肉。
 BROADSWORD,Broadsword,Spada lunga,Espada ancha,Espada Larga,,Slagzwaard,,Широкий Меч,Breitschwert,阔剑
 BROADSWORD_DESC,"An easy to handle sword, comfortable due to its good compromise between length and weight.","Una spada facile da maneggiare, grazie al suo rapporto tra lunghezza e peso.","Una espada fácil de manejar, cómoda gracias a su balance de longitud y peso.","Uma espada fácil de manusear, confortável graças ao seu balanço entre peso e comprimento.",,"Een makkelijk te hanteren zwaard, comfortabel vanwege de goede schikking tussen lengte en gewicht.",,"Простой в обращении меч, удобный благодаря хорошему соотношению длины и веса.",,简洁易用的剑，由于它长度跟重量的良好平衡，使用感很舒适。
@@ -740,7 +745,7 @@ TABAR_DESC,"An axe with an ornate half moon-shaped blade.
 Commonly used in India.","Un'ascia con la lama a forma di mezzaluna.
 Spesso usata in India.","Un hacha con una hoja labrada en forma de media luna.
 Comúnmente usada en India.","Um machado com uma lâmina ornamentada em formato de meia-lua.
-Frequentemente usado na Índia.",,"Een bijl met een halve maan-gevormde lemmet.
+Comumente usado na Índia.",,"Een bijl met een halve maan-gevormde lemmet.
 Vaak gebruikt in India.",,"Топор, широко используемый в Индии.
 Его лезвие бывает самых разных форм.",,"一种刃身呈半月形状的斧头。
 常见于印度附近的地区。"
@@ -828,7 +833,7 @@ FEATHER_BOOTS,Feather Boots,Stivali Piuma,Botas pluma,Botas de Pena,Bottes à Pl
 FEATHER_BOOTS_DESC,Mystic boots that increase pushback while guarding an attack.,Stivali mistici che incrementano il rinculo subito dopo una parata.,Botas místicas que incrementan el retroceso al bloquear un ataque.,Botas místicas que aumentam o recuo ao bloquear um ataque.,Des bottes mystiques qui augmentent le recul en bloquant une attaque.,Mystieke schoenen die de terugstoot verhogen wanneer je een aanval verdedigt.,,"Мистические ботинки, увеличивающие отдачу при блокировании атаки.",,神秘的靴子，在防御时你的后退距离会增加。
 SOLDIER_BOOTS,Soldier Boots,Stivali da soldato,Botas de soldado,Botas de Soldado,,Soldaten Schoenen,,Солдатские Ботинки,Soldaten Stiefel,军用靴
 SOLDIER_BOOTS_DESC,"When performing Quick Recovery, invincibility duration is increased by 50%.",L'utilizzo di Recupero Rapido comporta ad un 50% in più della durata di invincibilità.,"Al realizar la Recuperación Rápida, la duración de invencibilidad aumenta en un 50%.","Ao realizar uma Recuperação Rápida, a duração da invencibilidade é aumentada em 50%.",,"Terwijl je Snelle Herstelling doet, is de onschaadbaarheids duratie verhoogd met 50%.",,При выполнении Быстрого Восстановления продолжительность неуязвимости увеличивается на 50%.,,当紧急回避发动成功时，无敌时间会增加50%。
-MOONWALKERS,Moonwalkers,Moonwalker,Botas lunares,Andarilhas da Lua,,Maanwandelaars,,Луноходы,,月行靴
+MOONWALKERS,Moonwalkers,Moonwalker,Botas lunares,Botas Lunares,,Maanwandelaars,,Луноходы,,月行靴
 MOONWALKERS_DESC,Extraordinary boots that increase the speed of backdashes.,"Degli straordinari stivali che permettono, a chi li indossa, di schivare all'indietro più velocemente.",Botas extraordinarias que aumentan la velocidad del esquive.,Botas extraordinárias que aumentam a velocidade das esquivas.,,Buitengewone schoenen die de snelheid van achteruitschuiven verhoogt.,,"Необычная обувь, увеличивающая скорость рывков назад.",,非凡的靴子，可以增强急退的速度。
 COMBAT_BOOTS,Combat Boots,Stivali da combattimento,Botas de combate,Botas de Combate,,Gevecht Schoenen,,Боевая Обувь,Einsatzstiefel,战斗靴
 COMBAT_BOOTS_DESC,Weird looking boots used to improve the wearer's offense.,Degli strani stivali che migliorano le prestazioni offensive di chi li indossa.,Botas con diseño extraño que mejoran el ataque del usuario.,Botas estranhas usadas para melhorar a ofensiva do seu usuário.,,Vreemd uitziende schoenen gebruikt om de drager's aanvalskracht te verhogen.,,"Странно выглядящие ботинки, увеличивающие атаку владельца.",,奇怪的靴子，但是可以增强你的攻击力。
@@ -865,10 +870,10 @@ Verhoogt schade met 7% wanneer de Focus bar vol is. ",,"Запонка с бир
 当集中值全满时，对敌人的伤害增加7%。"
 BLACK_BELT,Black Belt,Cintura nera,Cinturón negro,Faixa Preta,Ceinture Noire,Zwarte Riem,,Чёрный Пояс,Schwarzer Gürtel,黑腰带
 BLACK_BELT_DESC,Worn by a martial artist who used to train inside caves.,Indossata da un esperto di arti marziali che si allenava nelle caverne.,Usado por un artista marcial quién solía entrenar dentro de cuevas.,Usado por um artista marcial que costumava treinar dentro de cavernas.,Portée par un artiste martial qui s'entraînait dans les cavernes.,Gedragen door een martial meester die in grotten oefende.,,"Его носил мастер боевых искусств, который раньше тренировался в пещерах.",,曾由在山洞中修行的武术大师所佩戴。
-ADVENTURER_CLOAK,Adventurer's Cloak,Mantello da viandante,Capa del adventurero,Capa do viajante,,Avonturier's Mantel,,Плащ Авантюриста,Abenteurerumhang,冒险者披风
-ADVENTURER_CLOAK_DESC,A cloak made for those who want warmer travels.,Un mantello fatto per chi ha bisogno di tenersi al riparo dal freddo dei viaggi.,Una capa hecha para aquellos que quieren viajes más cálidos.,Uma capa feita para quem precisa se proteger do frio durante viagens.,,Een mantel gemaakt voor degenen die warmer willen reizen.,,"Плащ, созданный для тех, кто хочет путешествовать в тепле.",,由追求舒适的旅程的冒险者所制的披风。
+ADVENTURER_CLOAK,Adventurer's Cloak,Mantello da viandante,Capa del adventurero,Capa do Viajante,,Avonturier's Mantel,,Плащ Авантюриста,Abenteurerumhang,冒险者披风
+ADVENTURER_CLOAK_DESC,A cloak made for those who want warmer travels.,Un mantello fatto per chi ha bisogno di tenersi al riparo dal freddo dei viaggi.,Una capa hecha para aquellos que quieren viajes más cálidos.,Uma capa feita para quem deseja viajar aquecido.,,Een mantel gemaakt voor degenen die warmer willen reizen.,,"Плащ, созданный для тех, кто хочет путешествовать в тепле.",,由追求舒适的旅程的冒险者所制的披风。
 WIZARD_CLOAK,Wizard's Cloak,Mantello del mago,Capa del mago,Manto do Mago,,Tovenaar's Mantel,,Плащ Волшебника,Magierumhang,巫师披风
-WIZARD_CLOAK_DESC,A cape that emanates a strong magic aura.,Un mantello che emana una forte aura magica.,"Una capa que emana una fuerte aura mágica.",Uma capa que emana uma poderosa aura mágica.,,Een mantel die een sterk magisch aura heeft.,,"Накидка, от которой исходит сильная магическая аура.",,这披风会散发出强烈的魔力能量。
+WIZARD_CLOAK_DESC,A cape that emanates a strong magic aura.,Un mantello che emana una forte aura magica.,"Una capa que emana una fuerte aura mágica.",Uma capa que emana uma poderosa aura mágica.,,Een mantel die een sterk magisch aura heeft.,,"Накидка, от которой исходит сильная магическая аура.",,这披风会散发出强烈的魔力能量。
 RED_SCARF,Red Scarf,Sciarpa rossa,Bufanda roja,Lenço vermelho,,Rode sjaal,,Красный Шарф,Roter Schal,红围巾
 RED_SCARF_DESC,"A red scarf made by Julia.
 Its blessing increases the likelihood of finding hearts.","Una sciarpa rossa fatta da Julia.
@@ -878,12 +883,12 @@ Sua bênção aumenta a probabilidade de encontrar corações.",,"Een rode sjaal
 Zijn zegening verhoogt de kans op harten te vinden.",,"Красный шарф, вязаный Джулией.
 Его благословение увеличивает вероятность нахождения сердец.",,"茱莉亚手工编织的红围巾。
 这围巾受到的祝福，可以使持有者增加获得心的概率。"
-DEATH_DOLL,Death Doll,Bambola della morte,Anillo de la vida,Anel da Vida,,Ring van Leven,,Кольцо Жизни,Ring des Lebens,生命戒指
+DEATH_DOLL,Death Doll,Bambola della morte,Anillo de la vida,Boneca da Morte,,Ring van Leven,,Кольцо Жизни,Ring des Lebens,生命戒指
 DEATH_DOLL_DESC,"A doll made with Julia's blessing and prayers.
 Gives Hector a second chance in life if he dies and breaks upon use.","Una bambola fatta con le preghiere e le benedizioni di Julia.
 Conferisce ad Hector una seconda possibilità in caso di morte; si rompe dopo l'uso.","Un anillo hecho con la bendición y oraciones de Julia.
-Otorga a Héctor otra oportunidad de vida si muere; se rompe al usarlo.","Um anel feito com as orações e bênçãos de Julia.
-Ele concede a Hector uma segunda chance em caso de sua morte; ele se quebra após o uso.",,"Een ring gemaakt van Julia's zegeningen en gebeden.
+Otorga a Héctor otra oportunidad de vida si muere; se rompe al usarlo.","Uma boneca feita com as bênçãos e orações de Julia.
+Dá a Hector uma segunda chance na vida se ele morrer, sendo destruída em seguida.",,"Een ring gemaakt van Julia's zegeningen en gebeden.
 Geeft Hector een tweede kans voor het leven als hij doodgaat en breekt dan.",,"Кольцо, изготовленное с благословениями и молитвами Джулии.
 Даёт Гектору второй шанс на жизнь, если он умрёт. Ломается при использовании.",,"一枚在茱莉亚的祝福和祈祷下制作的戒指。
 如果海克特死去，这枚戒指会给他第二次生命，但它会在使用时破碎。"
@@ -956,15 +961,15 @@ GLK% kans om goud te verwekken wanneer een vijand geraakt word.",,"Золото�
 Вероятность выпадения золота при попадании по врагу равна показателю УДЧ в %.",,"一种神奇的黄金锤子，据传会带给持有者运气。
 当命中敌人时，有【幸运值%】的几率出现金币。"
 STONE_OF_ALCHEMY,Stone of Alchemy,Pietra alchemica,Pieda de alquimia,Pedra da Alquimia,,Steen van Alchemie,,Камень Алхимии,Stein der Alchemie,炼金术之石
-STONE_OF_ALCHEMY_DESC,A weird stone made with alchemy that absorbs the energy of an impact. Restores MP when blocking attacks.,Una strana pietra fatta con l'alchimia che assorbe l'energia di un urto. Ripristina PM quando si para un attacco.,"Una rara piedra hecha con alquimia que absorbe la energía de un impacto. Restaura PM al bloquear ataques.","Uma pedra estranha, criada por meio da alquimia, que absorve a energia de um impacto. Restaura PM ao bloquear ataques.",,Een vreemde steen gemaakt met alchemie die de energie van een stoot absorbeert. Herstelt MP wanneer het aanvallen blokkeert.,,"Странный, созданный алхимией камень, поглощающий энергию вражеских атак.
+STONE_OF_ALCHEMY_DESC,A weird stone made with alchemy that absorbs the energy of an impact. Restores MP when blocking attacks.,Una strana pietra fatta con l'alchimia che assorbe l'energia di un urto. Ripristina PM quando si para un attacco.,"Una rara piedra hecha con alquimia que absorbe la energía de un impacto. Restaura PM al bloquear ataques.","Uma pedra estranha, criada por meio da alquimia, que absorve a energia de um impacto. Restaura PM ao bloquear ataques.",,Een vreemde steen gemaakt met alchemie die de energie van een stoot absorbeert. Herstelt MP wanneer het aanvallen blokkeert.,,"Странный, созданный алхимией камень, поглощающий энергию вражеских атак.
 Восстанавливает ОМ при блокировании.",,"一种奇特的由炼金术制造的石头，可以吸收冲击力中的能量。
 当格挡敌人攻击时会恢复魔力。"
 HEART_BROOCH,Heart Brooch,Spilla a cuore,Broche corazón,Broche de Coração,,Hart Broche,,Сердце-Брошь,Herzbrosche,红心胸针
 HEART_BROOCH_DESC,"A brooch with the shape of a heart.
 LCK/2% chance to generate hearts when hitting a foe.","Una spilla a forma di cuore.
 Chance pari a FOR/2% di generare cuori quando si colpisce un nemico.","Un broche con forma de corazón.
-SUE/2% de probabilidad de generar corazones al golpear un enemigo.","Um broche em formato de coração.
-Chance de SOR/2% de gerar corações ao atingir um inimigo.",,"Een broche in de vorm van een hart.
+SUE/2% de probabilidad de generar corazones al golpear un enemigo.","Um broche em formato de coração.
+SOR/2% de chance de gerar corações ao atingir um inimigo.",,"Een broche in de vorm van een hart.
 GLK/2% kans om een hart te verwekken wanneer een vijand geraakt word.",,"Брошь в форме сердца.
 Вероятность выпадения Сердец при попадании по врагу равна показателю УДЧ/2%.",,"一种红心样式的胸针。
 当命中敌人时，有【幸运值/2%】的几率会出现心。"
@@ -974,12 +979,12 @@ SUE/2% de probabilidad para absorber PV al golpear un enemigo.","Uma pedra criad
 SOR/2% de chance de absorver PV ao atingir um inimigo.",,"Een steen gemaakt voor vampieren, maar kan ook gebruikt worden door mensen zonder consequencies. GLK/2% kans om GP te absorberen wanneer een vijand geraakt wordt.",,"Камень, созданный для вампиров, но также может безвредно использоваться людьми.
 Вероятность поглотить здоровье при попадании по врагу равна показателю УДЧ/2%.",,"专为吸血鬼打造的石头，但是人类使用似乎也不会有不良后果。
 当命中敌人时，有【幸运值/2%】的几率会吸取体力值。"
-MIRACLE_COIN,Miracle Coin,Moneta della fortuna,Moneda milagrosa,Moeda da Fortuna,,Mirakel Munt,,Чудесная Монетка,Wundermünze,奇迹硬币
+MIRACLE_COIN,Miracle Coin,Moneta della fortuna,Moneda milagrosa,Moeda do Milagre,,Mirakel Munt,,Чудесная Монетка,Wundermünze,奇迹硬币
 MIRACLE_COIN_DESC,"A special coin that harbors good fortune to whoever possesses it.
 LCK% chance to survive lethal blows over 1 HP.","Una moneta speciale che porta fortuna a chi la possiede.
 Chance pari a FOR% di sopravvivere a colpi letali se si ha più di 1 PV.","Una moneda especial que trae buena fortuna a quien la posee.
 SUE% de probabilidad de sobrevivir golpes letales sobre 1 PV.","Uma moeda especial que traz boa sorte ao seu dono.
-Chance de sobreviver a golpes letais igual a FOR% se você tiver mais de 1 PV.",,"Een speciale munt die een geluk geeft voor degene die het heeft.
+SOR% de chance de sobreviver a golpes letais se tiver mais de 1 PV.",,"Een speciale munt die een geluk geeft voor degene die het heeft.
 GLK% kans om dodelijke aanvallen te overleven boven 1 GP",,"Особая монета, приносящая удачу владельцу.
 Вероятность пережить смертельный удар при здоровье выше 1 ОЗ равна показателю УДЧ в %.",,"一种奇特的金币，据说能带给持有者好运。
 当濒临死亡时，有【幸运值%】的几率会以1体力值存活。"
@@ -987,7 +992,7 @@ PRODIGY_NECKLACE,Prodigy Necklace,Collana del prodigio,Collar del prodigio,Colar
 PRODIGY_NECKLACE_DESC,"A necklace that makes the wielder a prodigy.
 LCK% chance that techniques don't consume Focus.","Una collana che rende, chi la indossa, un prodigio. Chance pari a FOR% di non consumare Concentrazione quando si usano tecniche.","Un collar que convierte a quien lo porta en un prodigio.
 SUE% de probabilidad de que las técnicas no consuman Concentración.","Um colar que faz do usuário um prodígio.
-Chance de SOR% de que as técnicas não consumam Foco.",,"Een ketting die de gebruiker een pienter persoon maakt.
+SOR% de chance de que as técnicas não consumam Foco.",,"Een ketting die de gebruiker een pienter persoon maakt.
 GLK% kans dat technieken niet Focus verbruiken.",,"Ожерелье, превращающее обладателя в гения.
 Вероятность того, что техники не потребляют Концентрации, равна показателю УДЧ в %.",,"一种特殊的项链，能使持有者充满智慧。
 当发动技能时，有【幸运值%】的几率不会消耗集中值。"
@@ -996,10 +1001,11 @@ GODDESS_SHIELD_DESC,"A shield blessed by an ancient goddess.
 LCK/2% chance to halve damage taken.","Uno scudo benedetto da un'antica dea.
 Chance pari a FOR/2% di dimezzare i danni subiti.","Un escudo bendecido por una diosa antigua.
 SUE/2% de probabilidad de reducir a la mitad el daño recibido.","Um escudo abençoado por uma deusa ancestral.
-Chance de SOR/2% de reduzir o dano sofrido pela metade.",,"Een schild gezegend door een eeuwenoude godin.
+SOR/2% de chance de reduzir o dano sofrido pela metade.",,"Een schild gezegend door een eeuwenoude godin.
 GLK/2% kans om genomen schade te halveren.",,"Щит, благословлённый богиней древности.
 Вероятность уменьшения поступающего урона наполовину равна показателю УДЧ/2%.",,"曾由远古时代的女神所祝福的盾牌。
 当受伤时，有【幸运值/2%】的几率会使伤害减半。"
+,,,,PT-BR revised 2026-12-16,,,,,,
 FORTITUDE_GAUNTLET,Fortitude Gauntlet,Guanto dell'Audacia,Guantelete de fortitud,Manopla da Fortitude,Gantelet de Fortitude,Vastberadenheids Handschoen,,Перчатка Стойкости,,坚固护腕
 FORTITUDE_GAUNTLET_DESC,Allows the user to guard from attacks by holding [[R1]] down.,"Conferisce, a chi lo possiede, la capacità di parare gli attacchi premendo [[R1]].",Le habilita al usuario protegerse de ataques al mantener [[R1]] presionado.,Permite que o usuário se proteja de ataques mantendo pressionado [[R1]].,Permet au manieur de parer les attaques en maintenant [[R1]].,Laat de gebruiker zich verdedigen tegen aanvallen door [[R1]] ingedrukt te houden.,,"Позволяет пользователю защищаться от атак, зажав [[R1]].",,持有者可以长按住[[R1]]键来防御敌人的攻击。
 HOLY_MANUAL,Holy Manual,Manuale sacro,Manual sagrado,Manual Sagrado,Manuel Sacré,Heilig Schrift,,Священное Пособие,,神圣指南
@@ -1014,8 +1020,8 @@ Débloque l'affinité Glace.","Verbetert Indigo Kruis door de ijspegels hun duur
 Ontgrendelt Ijs Affiniteit.",,"Усиливает ""Синий Крест"", увеличивая выносливость и силу сосулек.
 Делает атаки Гектора ледяными после применения ""Синего Креста"".",,"强化靛蓝十字架，提升冰锥的耐久度和威力。
 解锁冰系亲和力。"
-SWORD_SPIN,Sword Spin,Lama Rotante,Giro de espada,Giro de Espada,Lame Tournoyante,Zwaard Draai,,Вращение Меча,,回旋剑
-SWORD_SPIN_DESC,"A technique with swords that spins the sword, hitting enemies from afar multiple times.","Una tecnica con le spade in cui si lancia una lama rotante, colpendo nemici da lontano molteplici volte.","Una técnica con las espadas que las hace girar mientras lanzadas, golpeando enemigos desde lejos varias veces.","Uma técnica de espada na qual você lança uma lâmina giratória, atingindo inimigos distantes várias vezes.","Une technique permettant de faire tournoyer son épée, frappant les ennemis à distance plusieurs fois.","Een techniek met zwaarden die het zwaard laat draaien, raakt vijanden van een afstand meerdere keren.",,"Техника обращения с мечами, при которой меч бросается словно бумеранг, многократно поражая врагов издалека.",,一种剑技，可以将剑旋转，多次打击远处的敌人。
+SWORD_SPIN,Round Trip,Lama Rotante,Ida y vuelta,Ida e Volta,Lame Tournoyante,Zwaard Draai,,Вращение Меча,,回旋剑
+SWORD_SPIN_DESC,"With swords, throw them like a boomerang and cut enemies from afar multiple times.","Una tecnica con le spade in cui si lancia una lama rotante, colpendo nemici da lontano molteplici volte.","Con espadas, lánzalas como bumerán para cortar enemigos desde lejos varias veces.","Arremessa espadas como um bumerangue, cortando inimigos à distância várias vezes.","Une technique permettant de faire tournoyer son épée, frappant les ennemis à distance plusieurs fois.","Een techniek met zwaarden die het zwaard laat draaien, raakt vijanden van een afstand meerdere keren.",,"Техника обращения с мечами, при которой меч бросается словно бумеранг, многократно поражая врагов издалека.",,一种剑技，可以将剑旋转，多次打击远处的敌人。
 AXE_THROW,Axe Throw,Lancia Ascia,Lanzamiento de hacha,Arremesso de Machado,Lancer de Haches,Bijl Gooi,,Бросок Топора,Axt Wurf,投掷斧头
 AXE_THROW_DESC,"Throws the currently equipped weapon to hit enemies above Hector.
 The currently equipped weapon will not be lost.","Lancia l'arma equipaggiata per colpire i nemici sopra Hector.
@@ -1034,15 +1040,15 @@ BLACKSMITH_CONTRACT_DESC,Allows Hector to combine materials in order to create n
 WARP_MEDALLION,Warp Medallion,Medaglione del trasporto,Medallón de teletransporte,Medalhão de Teleporte,Médaillon de Téléportation,Teleporteer Medallion,,Медальон Перемещения,,扭曲徽章
 WARP_MEDALLION_DESC,Allows the wielder to warp between save rooms.,"Permette, a chi lo possiede, di teletrasportarsi tra stanze di salvataggio.",Le habilita al portador a teletransportarse a travéz de salas de guardado.,Permite que o portador se teletransporte entre salas de salvamento.,Permet à son porteur de se teleporter entre les salles de sauvegarde.,Laat de gebruiker teleporteren tussen opslag ruimtes.,,Позволяет владельцу перемещаться между комнатами сохранения.,,持有者可以在保存室之间进行传送。
 AWARENESS,Awareness,Accortezza,Conciencia,Percepção,Vigilance,Bewustzijn,,Боевое Чутьё,Warnehmung,警觉意识
-AWARENESS_DESC,Focus increases while guarding attacks with greatswords.,"Usando spadoni, la barra della concentrazione aumenta quando si parano attacchi.",Incrementa la concentración mientras te proteges de ataques con espadones.,A barra de Foco se intensifica ao aparar ataques com espadões.,La concentration augmente en parant les attaques avec des longues épées.,Verhoogt focus wanneer je aanvallen van grootzwaarden verdedigt.,,Концентрация повышается при блокировании атак двуручными мечами.,,当装备重剑类武器时进行防御，集中值会提升。
+AWARENESS_DESC,Focus increases while guarding attacks with greatswords.,"Usando spadoni, la barra della concentrazione aumenta quando si parano attacchi.",Incrementa la concentración mientras te proteges de ataques con espadones.,"Com espadões, o Foco aumenta ao bloquear ataques.",La concentration augmente en parant les attaques avec des longues épées.,Verhoogt focus wanneer je aanvallen van grootzwaarden verdedigt.,,Концентрация повышается при блокировании атак двуручными мечами.,,当装备重剑类武器时进行防御，集中值会提升。
 GUARD_STANCE,Guard Stance,Posizione difensiva,Posición de guardia,Postura de Guarda,Posture de Garde,Verdediging Stand,,Защитная Стойка,,防守姿态
-GUARD_STANCE_DESC,"With greatswords, can attack immediately after a successful block.","Usando spadoni, si può attaccare immediatamente dopo aver parato un colpo.",Se puede atacar con espadones de inmediato al bloquear un ataque.,Você pode atacar imediatamente após um bloqueio bem-sucedido com espadões.,"Équipé d'une grande épée, peux attaquer immédiatement après une parade réussie.","Met grootzwaarden, je kunt meteen aanvallen na een succesvolle blokering.",,Можно атаковать двуручными мечами сразу после успешного блока.,,当装备重剑类武器时，在防御成功后可以立刻进行一次攻击。
+GUARD_STANCE_DESC,"With greatswords, can attack immediately after a successful block.","Usando spadoni, si può attaccare immediatamente dopo aver parato un colpo.",Se puede atacar con espadones de inmediato al bloquear un ataque.,"Com espadões, você pode atacar imediatamente após um bloqueio bem-sucedido.","Équipé d'une grande épée, peux attaquer immédiatement après une parade réussie.","Met grootzwaarden, je kunt meteen aanvallen na een succesvolle blokering.",,Можно атаковать двуручными мечами сразу после успешного блока.,,当装备重剑类武器时，在防御成功后可以立刻进行一次攻击。
 WICKED_GLADIATOR_FIST,Wicked Gladiator Fist,Pugno del crudele gladiatore,Puño del gladiador cruel,Punho do Gladiador Perverso,,Behekste Gladiator Handschoen,,Свирепый Кулак Гладиатора,,邪恶角斗士之拳
 WICKED_GLADIATOR_FIST_DESC,"A technique with knuckles where the user performs an uppercut.
 Good for anti-air or grounded enemies.","Una tecnica con i tirapugni che consiste nel tirare un montante.
 Utile per nemici aerei o che sostano in posizioni basse.","Una técnica con los puños con la que el usuario ejecuta un uppercut.
-Bueno como antiaéreo o contra enemigos terrestres.","Uma técnica com soqueiras em que o usuário executa um gancho ascendente.
-Eficaz contra inimigos aéreos ou terrestres.",,"Een techniek met handschoenen waarbij de gebruiker een uppercut geeft.
+Bueno como antiaéreo o contra enemigos terrestres.","Uma técnica com soqueiras em que o usuário executa um soco ascendente.
+Boa contra inimigos no ar ou no chão.",,"Een techniek met handschoenen waarbij de gebruiker een uppercut geeft.
 Goed voor anti-lucht of gegronde vijanden.",,"Боевая техника кастетов, при которой пользователь наносит апперкот.
 Эффективна против воздушных или наземных противников.",,"一种拳套系武器特技，使用者可以发出上勾拳。
 对于空中敌人和地面敌人的效果都很优秀。"
@@ -1052,25 +1058,25 @@ ELECTRIC_WICKED_GLADIATOR_FIST,Electric Wicked Gladiator Fist,Pugno elettrico de
 ELECTRIC_WICKED_GLADIATOR_FIST_DESC,"With knuckles, unleashes a powerful electric uppercut.
 The user remains invincible for a bit after performing this move.","Con i tirapugni, tira un potente montante elettrico.
 Si rimane invincibili per un po' di tempo dopo aver usato questa mossa.","Con manoplas, desata un poderoso uppercut eléctrico.
-El usuario queda invencible por un momento después de realizar este movimiento.","Com soqueiras, desfira um poderoso gancho ascendente elétrico.
-O usuário permanece invencível por um tempo após executar este movimento.",,"Met handschoenen, laat een krachtige elektrische uppercut los.
+El usuario queda invencible por un momento después de realizar este movimiento.","Com soqueiras, desfira um poderoso soco elétrico ascendente.
+O usuário permanece invencível brevemente após executar este golpe.",,"Met handschoenen, laat een krachtige elektrische uppercut los.
 De gebruiker blijft even ontastbaar na deze aanval te gebruiken.",,"С помощью кастетов наносит мощный электрический апперкот.
 После выполнения этого приема пользователь ненадолго остаётся неуязвимым.",,"当装备拳套系武器时，使出带有雷霆之力的上勾拳。
 在上升过程中会拥有一定的无敌时间。"
 WINDSTORM,Windstorm,Vento furioso,Viento furioso,Tempestade de Vento,,Windstorm,,Шторм,,风暴
-WINDSTORM_DESC,"With knuckles, unleashes the fury of the wind that hits enemies multiple times from afar.","Con i tirapugni, scatena una furia dei venti che danneggia i nemici da lontano e più volte.","Con manoplas, desata la furia del viento que golpea a enemigos múltiples veces desde lejos.","Com soqueiras, libere a fúria do vento que atinge os inimigos várias vezes à distância.",,"Met handschoenen, laat een razernij van wind los die meerdere vijanden van veraf raakt.",,"С помощью кастетов высвобождает ярость ветра, поражающую противников несколько раз издалека.",,当装备拳套系武器时，可以用气劲打出一阵旋风攻击远处的敌人。
+WINDSTORM_DESC,"With knuckles, unleashes the fury of the wind that hits enemies multiple times from afar.","Con i tirapugni, scatena una furia dei venti che danneggia i nemici da lontano e più volte.","Con manoplas, desata la furia del viento que golpea a enemigos múltiples veces desde lejos.","Com soqueiras, libere a fúria do vento que atinge os inimigos à distância várias vezes.",,"Met handschoenen, laat een razernij van wind los die meerdere vijanden van veraf raakt.",,"С помощью кастетов высвобождает ярость ветра, поражающую противников несколько раз издалека.",,当装备拳套系武器时，可以用气劲打出一阵旋风攻击远处的敌人。
 TOME_OF_MONSTERS,Tome of Monsters,Tomo dei mostri,Tomo de monstruos,Tomo de Monstros,,Boek van Monsters,,Том Монстров,,魔物之书
-TOME_OF_MONSTERS_DESC,A tome that contains information regarding all encountered enemies.,Un tomo che contiene informazioni riguardo a tutti i nemici incontrati.,"Un tomo que contiene información sobre todos los enemigos encontrados.",Um tomo que contém informações sobre todos os inimigos encontrados.,,Een boek die informatie bevat over alle benaderde vijanden.,,"Том, содержащий информацию о всех встреченных противниках.",,可以记载遭遇过的敌人的信息的魔导书籍。
+TOME_OF_MONSTERS_DESC,A tome that contains information regarding all encountered enemies.,Un tomo che contiene informazioni riguardo a tutti i nemici incontrati.,"Un tomo que contiene información sobre todos los enemigos encontrados.",Um tomo que contém informações sobre todos os inimigos encontrados.,,Een boek die informatie bevat over alle benaderde vijanden.,,"Том, содержащий информацию о всех встреченных противниках.",,可以记载遭遇过的敌人的信息的魔导书籍。
 SHARP_EDGE,Sharp Edge,Lama Affilata,Hoja afilada,Ponta Afiada,,Scherp Zwaard,,Остриё,,利刃之魂
-SHARP_EDGE_DESC,"With spears, hitting foes at tip range deals 20% more damage.","Con le lance, colpire i nemici con la punta incrementa i danni inflitti del 20%.","Con lanzas, golpeando enemigos en el rango de la punta inflige 20% más daño.","Com lanças, atingir os inimigos com a ponta causa 20% mais dano.",,"Met speren, als je vijanden met het tip bereik aanvalt krijgen ze 20% meer schade.",,"При использовании копий, попадание по врагам наконечником наносит на 20% больше урона.",,装备长矛类武器时，如果是长矛的最远端先刺中敌人，可以使伤害增加20%。
-CHARGE_ONE,Charge Lv.1,Carica Liv.1,Carga nv.1,Carga Nível 1,,Opladen Nv. 1,,Наступление,,1级蓄力技
+SHARP_EDGE_DESC,"With spears, hitting foes at tip range deals 20% more damage.","Con le lance, colpire i nemici con la punta incrementa i danni inflitti del 20%.","Con lanzas, golpeando enemigos en el rango de la punta inflige 20% más daño.","Com lanças, atingir inimigos no alcance da ponta causa 20% de dano adicional.",,"Met speren, als je vijanden met het tip bereik aanvalt krijgen ze 20% meer schade.",,"При использовании копий, попадание по врагам наконечником наносит на 20% больше урона.",,装备长矛类武器时，如果是长矛的最远端先刺中敌人，可以使伤害增加20%。
+CHARGE_ONE,Charge Lv.1,Carica Liv.1,Carga nv.1,Carga NV 1,,Opladen Nv. 1,,Наступление,,1级蓄力技
 CHARGE_ONE_DESC,"With spears, channel inner strength to increase damage dealt by 20% until the Focus bar is depleted.","Con le lance, concentra la forza interiore per incrementare la potenza dei colpi del 20% finché la concentrazione non si esaurisce.","Con lanzas, canaliza fuerza interna para aumentar daño infligido en un 20%
 hasta que la barra de Concentración sea agotada.","Com lanças, canalize a força interior para aumentar o dano causado em 20% até que a barra de Foco se esgote.",,"Met speren, haal je innerlijke kracht naar boven om je schade met 20% te verhogen totdat de Focus bar op is.",,"При использовании копий, взывает к внутренней силе для повышения урона на 20%, а шкала Концентрации постепенно убывает.",,装备长矛类武器时，引导内在力量，使造成的伤害提高 20%，直到集中值耗尽。
 RED_ORB_ITEM,Red Orb,Globo rosso,Orbe rojo,Orbe Vermelho,,Rode Orb,,Красная Сфера,,红宝珠
 RED_ORB_ITEM_DESC,"Enhances Aguni's Laurel's flames by extending their lifetime and power.
 Unlocks Flame Affinity.","Potenzia Alloro di Aguni, rendendo le fiamme più persistenti e forti.
 Sblocca Affinità Focosa.","Mejora las llamas del Laurel de Agni extendiendo su subsistencia y poder.
-Desbloquea la Afinidad Ardiente.","Aprimora as chamas do Laurel de Agni, prolongando sua vida útil e poder.
+Desbloquea la Afinidad Ardiente.","Aprimora as chamas do Laurel de Agni, prolongando sua duração e poder.
 Desbloqueia a Afinidade com Chamas.",,"Verbetert Aguni's Laurier's vlammen door hun levenstijd en kracht te verhogen.
 Ontgrendelt Vlammen Affiniteit.",,"Усиливает пламя ""Лавра Агни"", продлевая его продолжительность и силу.
 Делает атаки Гектора огненными после применения ""Лавра Агни"".",,"强化阿格尼月桂的火焰效果，持续时间和伤害增加。
@@ -1090,16 +1096,17 @@ Werkt niet met Rode Flits aanvallen.",,"При использовании дву
 Не действует против Красных Атак.",,"装备重剑系武器时，消耗40%的集中值可以避免一次被破坏防御。
 对于敌人的红光攻击不会生效。"
 SNEAK_ATTACK,Sneak Attack,Assalto,Ataque furtivo,Ataque Surpresa,,Sluip Aanval,,Внезапная Атака,,瞬身斩
-SNEAK_ATTACK_DESC,"With swords, warps behind the closest opponent and unleashes two slashes.","Con le spade, si teletrasporta dietro al nemico più vicino e sferra due fendenti.","Con espadas, se teletransporta detrás del oponente más cercano y desata dos cortes.","Com espadas, teletransporta-se para trás do oponente mais próximo e desfere dois golpes.",,"Met zwaarden, teleporteer achter de dichtstbijzijnde vijand en ontketen twee sneeën.",,"При использовании мечей перемещает за ближайшего противника, нанося два удара.",,装备剑系武器时，闪到敌人背后并进行两次快速斩击。
+SNEAK_ATTACK_DESC,"With swords, warps behind the closest opponent and unleashes two slashes.","Con le spade, si teletrasporta dietro al nemico più vicino e sferra due fendenti.","Con espadas, se teletransporta detrás del oponente más cercano y desata dos cortes.","Com espadas, teletransporta-se para trás do oponente mais próximo e desfere dois cortes.",,"Met zwaarden, teleporteer achter de dichtstbijzijnde vijand en ontketen twee sneeën.",,"При использовании мечей перемещает за ближайшего противника, нанося два удара.",,装备剑系武器时，闪到敌人背后并进行两次快速斩击。
 ENERGY_STRIKE,Energy Strike,Colpo energetico,Golpe de energía,Ataque de Energia,,Energie Stoot,,Энергетический Удар,,能量冲击
 ENERGY_STRIKE_DESC,"With swords, breaking projectiles confers 3 MP.",Rompere i proiettili con le spade restituisce 3 PM.,"Con espadas, destruir proyectiles confiere 3 PM.","Com espadas, destruir projéteis concede 3 PM.",,"Met zwaarden, als je projectielen breekt wordt 3 MP verleend.",,"При использовании мечей, уничтожение снарядов восстанавливает 3 ОМ. ",,装备剑系武器时，消耗3魔力可以破坏敌人的投射物。
 WHIRLWIND,Whirlwind,Ciclone,Torbellino,Ciclone,,Wervelwind,,Вихрь,,旋风斩
-WHIRLWIND_DESC,"With spears, swings the weapon repeatedly to generate a whirlwind that deals wind damage.","Con le lance, ruota l'arma continuamente al punto da generare un ciclone che infligge danni da vento.","Con lanzas, oscila el arma repetidamente para generar un torbellino que inflige daño de viento.","Com lanças, gire a arma repetidamente para criar um redemoinho que causa dano de vento.",,"Met speren, swing het wapen herhaaldelijk om een wervelwend te creëren die wind schade doer.",,"Мнгократное вращение копьём, образующее вихрь, который наносит урон ветром.",,装备长矛类武器时，连续旋转武器产生旋风并对敌人造成风属性伤害。
+WHIRLWIND_DESC,"With spears, swings the weapon repeatedly to generate a whirlwind that deals wind damage.","Con le lance, ruota l'arma continuamente al punto da generare un ciclone che infligge danni da vento.","Con lanzas, oscila el arma repetidamente para generar un torbellino que inflige daño de viento.",Gire a lança repetidamente para criar um redemoinho que causa dano de vento.,,"Met speren, swing het wapen herhaaldelijk om een wervelwend te creëren die wind schade doer.",,"Мнгократное вращение копьём, образующее вихрь, который наносит урон ветром.",,装备长矛类武器时，连续旋转武器产生旋风并对敌人造成风属性伤害。
 PERFECT_CHARGE,Perfect Charge,Carica perfetta,Carga perfecta,Carga Perfeita,,Perfecte Oplading,,Совершенное Наступление,,完美蓄力
 PERFECT_CHARGE_DESC,"With spears, perfect guarding while Charge is active restores 20 FP.","Con le lance, se Carica è attiva, allora la parata perfetta ripristina 20 PF.","Con lanzas, guardias perfectas con carga activa restaura 20 puntos de concentración.","Com lanças, uma Defesa Perfeita enquanto a Carga estiver ativa restaura 20 PF.",,"Met speren, perfect verdedigen wannneer Oplading actief is herstelt 20 MP",,"При использовании копий, идеальный блок при активном ""Наступлении"" восстанавливает 20 ОК.",,装备长矛类武器时，在蓄力技中完美防御时会恢复20集中值。
 LEAP_STONE,Leap Stone,Pietra del salto,Piedra de salto,Pedra do Salto,,Sprong Steen,,,,飞翔石
 LEAP_STONE_DESC,A magical stone that allows the user to perform a second jump.,Una pietra magica che permette di effettuare un doppio salto.,Una piedra mágica que le permite al usuario realizar un segundo salto.,Uma pedra mágica que permite ao usuário realizar um segundo pulo.,,Een magische steen die de gebruiker een tweede sprong laat maken.,,,,一种蕴含魔力的宝石，可以使持有者在空中再进行一次跳跃。
-INFANT_FAIRY,Infant Fairy,Fata bambina,Hada infantil,Fada Infante,,Zuigeling Fee,,Фея-младенец,,幼精灵
+,,,,PT-BR revised 2026-12-16,,,,,,
+INFANT_FAIRY,Infant Fairy,Fata bambina,Hada infantil,Fada Criança,,Zuigeling Fee,,Фея-младенец,,幼精灵
 HORNET,Hornet,Calabrona,Avispón,Vespina,,Hoornaar,,Шершень,,蜜蜂
 LEAFFLE,Leaffle,Fogliolina,Ninfa de la hoja,Folhina,,Blaadia,,Листик,,利弗尔
 CROW,Crow,Corvo,Cuervo,Corvo,,Kraai,,Ворон,,乌鸦
@@ -1138,24 +1145,25 @@ Grotere winsten verlenen hogere GP genezingen.",,"Сыграйте в мини-�
 赢得越多，恢复的体力越多。"
 GLIDE_SKILL_ID,Glide,Planata,Planeo,Planar,,Zweven,,Парение,,滑翔
 GLIDE_SKILL_ID_DESC,"Allows Hector to glide in midair, allowing him to reach unreachable places otherwise.","Permette ad Hector di planare a mezz'aria.
-In questo modo, si posso raggiungere luoghi altrimenti inaccessibili.","Le habilita a Héctor planear por el aire, permitiéndole alcanzar lugares normalmente inaccesibles.","Permite que Hector plane no ar, possibilitando que ele alcance lugares outrora inacessíveis.",,"Laat Hector in de lucht zweven, wat hem anderszins onbereikbare plaatsen toch laat bereiken.",,"Позволяет Гектору парить в воздухе.
+In questo modo, si posso raggiungere luoghi altrimenti inaccessibili.","Le habilita a Héctor planear por el aire, permitiéndole alcanzar lugares normalmente inaccesibles.","Permite que Hector plane no ar, alcançando lugares que de outra forma seriam inacessíveis.",,"Laat Hector in de lucht zweven, wat hem anderszins onbereikbare plaatsen toch laat bereiken.",,"Позволяет Гектору парить в воздухе.
 Помогает достигать иначе недоступных мест.",,海克特可以在空中滑翔，通过滑翔能在更远的地方着陆。
+,,,,PT-BR revised 2026-12-16,,,,,,
 ZOMBIE,Zombie,Zombie,Zombi,Zumbi,Zombie,Zombie,,Зомби,,僵尸
 SKELETON,Skeleton,Scheletro,Esqueleto,Esqueleto,Squelette,Skelet,,Скелет,,骷髅
 BAT,Bat,Pipistrello,Murciélago,Morcego,,Vleermuis,,Летучая Мышь,,蝙蝠
-AXE_ARMOR,Axe Armor,Armigero,Caballero hacha,Armadura de Machado,Armure hache,Bijl Harnas,,Топорная Броня,,投斧装甲
+AXE_ARMOR,Axe Armor,Armigero,Caballero hacha,Armadura de Machadeiro,Armure hache,Bijl Harnas,,Топорная Броня,,投斧装甲
 GHOST,Ghost,Spettro,Fantasma,Espectro,Fantôme,Spook,,Призрак,,鬼魂
 SLINGER,Slinger,Scheletro costola,Lanza-costillas,Esqueleto Atirador,Frondeur,Slingeraar,,Швырятель,,骷髅肋骨
-BONE_SCIMITAR,Bone Scimitar,Scheletro spadaccino,Esqueleto espadachín,Esqueleto Espadachim,Squelette Soldat,Skelet Jager,,Скелет-Солдат,,骷髅剑士
-ARMOR_KNIGHT,Armor Knight,Cavaliere,Guardia lanza,Armadura de Cavaleiro,Chevalier Arrmure,Harnas Ridder,,Рыцарь,,装甲骑士
+BONE_SCIMITAR,Bone Scimitar,Scheletro spadaccino,Esqueleto espadachín,Esqueleto Cimitarra,Squelette Soldat,Skelet Jager,,Скелет-Солдат,,骷髅剑士
+ARMOR_KNIGHT,Armor Knight,Cavaliere,Guardia lanza,Cavaleiro de Armadura,Chevalier Arrmure,Harnas Ridder,,Рыцарь,,装甲骑士
 BONE_PILLAR,Bone Pillar,Teschio di drago,Pilar de huesos,Pilar de Ossos,Pilier d'Os,Skelet Pilaar,,Костяной Столб,,骨柱
-ARMOR_LORD,Armor Lord,Corazzato reale,Señor armadura,Lorde Blindado,Seigneur Armure,Harnas Heer,,Лорд,,装甲领主
+ARMOR_LORD,Armor Lord,Corazzato reale,Señor armadura,Armadura do Lorde,Seigneur Armure,Harnas Heer,,Лорд,,装甲领主
 DULLAHAN,Dullahan,Dullahan,Dullahan,Cavaleiro sem Cabeça,Dullahan,Dullahan,,Дуллахан,,断头骑士杜拉罕
 UNE,Une,Une,Une,Une,Herbe,Une,,Альрауне,,妖草
 BANSHEE,Banshee,Banshee,Banshee,Lamentadora,Banshie,Banshee,,Банши,,女妖
 BLACK_PANTHER,Black Panther,Pantera nera,Pantera negra,Pantera Negra,Panthère Noire,Zwarte Panter,,Чёрная Пантера,,黑豹
 BLACK_CROW,Black Crow,Corvo nero,Cuervo negro,Corvo Negro,Corbeau Noir,Zwarte Kraai,,Чёрный Ворон,,黑乌鸦
-SLAUGHTERER,Slaughterer,Assassino,Matarife,Matador,Massacreur,Slachter,,Гомункул,,兽魔杀手
+SLAUGHTERER,Slaughterer,Assassino,Matarife,Carniceiro,Massacreur,Slachter,,Гомункул,,兽魔杀手
 FLOATING_SKULL,Floating Skull,Teschio volante,Cráneo flotante,Caveira Flutuante,Crâne Flottant,Vliegende Schedel,,Парящий Череп,,浮空头骨
 WARG,Warg,Warg,Huargo,Feral,Warg,Warg,,Варг,,魔狼
 KAMIKAZE_RAVEN,Kamikaze Raven,Uccello esplosivo,Cuervo kamikaze,Pássaro Explosivo,Corbeau Kamikaze,Kamikaze Raaf,,Взрывающийся Ворон,,神风渡鸦
@@ -1173,11 +1181,11 @@ FROG,Frog,Rana,Rana,Rã,,Kikker,,Лягушка,,青蛙
 TOAD,Toad,Rospo,Sapo,Sapo,,Pad,,Жаба,,蟾蜍
 FROZEN_SHADE,Frozen Shade,Ombra glaciale,Sombra helada,Sombra Congelada,,Bevroren Schaduw,,Застывшая Тень,,冰之女亡灵
 PROCEL,Procel,Procel,Procel,Procel,,Procel,,Процел,,水魔普洛塞耳
-ROCK_KNIGHT,Rock Knight,Cavalier lancia-rocce,Caballero roca,Cavaleiro de Pedra,,Stenen Ridder,,Камнеметатель,,投石装甲
+ROCK_KNIGHT,Rock Knight,Cavalier lancia-rocce,Caballero roca,Cavaleiro Lança-Pedras,,Stenen Ridder,,Камнеметатель,,投石装甲
 LIZARDMAN,Lizardman,Uomo lucertola,Hombre lagarto,Homem-Lagarto,,Hagedisman,,Ящеролюд,,蜥蜴人
 MUSHROOM_BOMB,Mushroom bomb,Bomba fungosa,Bomba hongo,Cogumelo Explosivo,,Paddenstoel bom,,Гриб-Бомба,,爆炸蘑菇
 SKELETON_ARCHER,Skeleton Archer,Scheletro arciere,Esqueleto arquero,Esqueleto Arqueiro,,Skelet Boogschutter,,Скелет-Лучник,,骷髅弓箭手
-ARCTIC_WOLF,Arctic Wolf,Lupo artico,Lobo ártico,Lobo Ártico,,Pool Wolf,,Арктический Волк,,北极狼
+ARCTIC_WOLF,Arctic Wolf,Lupo artico,Lobo ártico,Lobo do Ártico,,Pool Wolf,,Арктический Волк,,北极狼
 DRAGON_ZOMBIE,Dragon Zombie,Necrodrago,Dragón zombí,Necrodragão,,Zombie Draak,,Дракон-Зомби,,僵尸龙
 ZOMBIE_DESC,"The cadaver of a man brought back to life with dark magic.
 Its body is rotten and has a grotesque aspect.","Il cadavere di un uomo riportato in vita tramite magia nera.
@@ -1224,8 +1232,8 @@ Houd het wat langer uit dan anderen soorten skeletten.",,"Скелет, воор
 ARMOR_KNIGHT_DESC,"An armored guard equipped with a long spear.
 Becomes a threat if challenged from different heights.","Una guardia corazzata ed armata con una lancia lunga.
 Diventa pericoloso se posizionato ad alture diverse.","Un guardia blindado equipado con una lanza larga.
-Se vuelve una amenaza si es desafiado desde diferentes alturas.","Um guarda blindado equipado com uma longa lança.
-Torna-se uma ameaça quando desafiado em diferentes alturas.",,"Een bepanserde wachter die een lange speer heeft.
+Se vuelve una amenaza si es desafiado desde diferentes alturas.","Um guarda blindado equipado com uma lança longa.
+Torna-se uma ameaça se desafiado de alturas diferentes.",,"Een bepanserde wachter die een lange speer heeft.
 Wordt gevaarlijk als je het gevecht aangaat op verschillende hoogtes.",,"Закованный в броню стражник, вооруженный длинным копьем.
 Становится опасным, если бросить ему вызов с другой высоты.",,"一种配备长矛的装甲护卫。
 当与其位置产生高低差时它会更具威胁性。"
@@ -1257,7 +1265,7 @@ Seu grito libera tamanha agonia que perfura qualquer defesa física.",,"De geest
 Haar schreeuwen laten zo veel zielsangst vrij dat het door fysieke verdediging heengaat.",,"Дух женщины, которая когда-то умерла после обвинения в том, что она ведьма.
 В её крике столько боли, что он пронзает душу.",,"曾被指控为女巫而死的女人的灵魂。
 她的尖叫声释放出如此巨大的痛苦，足以穿透任何肉体的防御。"
-BLACK_PANTHER_DESC,"A fast panther, hard to see due to its pitch-black fur.","Una pantera veloce, difficile da vedere a causa della sua pelliccia nera.","Una pantera veloz, difícil de ver debido a su pelaje negro.","Uma pantera veloz, difícil de ver devido à sua pelagem negro-azeviche.",,"Een snelle panter, moeilijk om te zien door de pikke donkere vacht.",,"Быстрая пантера, которую трудно разглядеть из-за её чёрного меха.",,迅猛的豹子，因为它的黑色皮毛所以在暗处很难分辨身形。
+BLACK_PANTHER_DESC,"A fast panther, hard to see due to its pitch-black fur.","Una pantera veloce, difficile da vedere a causa della sua pelliccia nera.","Una pantera veloz, difícil de ver debido a su pelaje negro.","Uma pantera veloz, difícil de avistar devido à sua pelagem negra.",,"Een snelle panter, moeilijk om te zien door de pikke donkere vacht.",,"Быстрая пантера, которую трудно разглядеть из-за её чёрного меха.",,迅猛的豹子，因为它的黑色皮毛所以在暗处很难分辨身形。
 BLACK_CROW_DESC,"A crow that appears when there are many lost souls in a single place.
 A clear proof that if you see one, then there has been a catastrophe.","Un corvo che compare soltanto quando tante anime perse si riuniscono in un luogo preciso. Se ne trovi uno, vuol dire che si è verificata una catastrofe.","Un cuervo que aparece cuando hay muchas almas perdidas en un solo lugar.
 Clara evidencia de que si ves uno, ha habido una catástrofe.","Um corvo que aparece quando há muitas almas perdidas em um único lugar.
@@ -1298,7 +1306,7 @@ Utiliza seu próprio corpo para causar uma explosão.",,"Een vogel die is gezege
 Gebruikt zijn eigen lichaam om een explosie te maken.",,"Птица, наделённая силой огня.
 Взрывает собственное тело.",,"一种获得火焰能力加持的凶鸟。
 用自己的身体作为自杀性武器爆破敌人。"
-MEDUSA_HEAD_DESC,"These heads resemble Medusa's head, but they are only a poor recreation of the former. Golden ones petrify.","Queste teste ricordano quelle di Medusa, ma in realtà sono solo una sua mera riproduzione. Quelle dorate pietrificano.","Estas cabezas se parecen a la de Medusa, pero solo son una pobre recreación de ella. Las doradas petrifican.","Essas cabeças se assemelham à cabeça de Medusa, mas são apenas uma fraca recriação do original.
+MEDUSA_HEAD_DESC,"These heads resemble Medusa's head, but they are only a poor recreation of the former. Golden ones petrify.","Queste teste ricordano quelle di Medusa, ma in realtà sono solo una sua mera riproduzione. Quelle dorate pietrificano.","Estas cabezas se parecen a la de Medusa, pero solo son una pobre recreación de ella. Las doradas petrifican.","Essas cabeças se assemelham à cabeça de Medusa, mas são apenas uma fraca recriação da original.
 As de cor dourada podem petrificar.",,"Deze hoofden stellen Medusa's hoofd voor, maar ze zijn alleen een slechte recreatie ervan. Gouden kunnen verstenen.",,"Эти головы напоминают голову Горгоны Медузы, но являются лишь жалкой имитацией.
 Золотые окаменевают.",,"这些头颅虽然很像美杜莎的头，
 但它只是拙劣的仿制品。
@@ -1313,6 +1321,7 @@ Beweegt zich onvoorspelbaar en kan aanvallen met vuur en ijs.",,"Страшно�
 以不规则的路线移动，并且可以操纵冰冻与火焰两种能力来攻击。"
 UKOBACK_DESC,A little gremlin whose only purpose in life is to spread fires.,Un piccolo gremlin il cui unico scopo nella vita è quello di appiccare incendi.,Un duendecillo el cual su único propósito de vida es de esparcir fuegos.,Um pequeno gremlin cujo único propósito na vida é espalhar incêndios.,,Een klein aardmannetje wiens enige doel in het leven vuur verspreiden is.,,"Маленький гремлин, единственная цель жизни которого - разводить огонь.",,一种小鬼，它存在的唯一目的是布设火焰。
 MEDUSA_DESC,A beautiful monster cursed with the power of being able to turn anything it sees to stone.,Un bellissimo mostro maledetto col potere di poter pietrificare qualsiasi cosa con il suo sguardo.,Un hermoso monstruo maldecido con el poder de poder convertir todo lo que ve en piedra.,Um belo monstro amaldiçoado com o poder de transformar em pedra tudo o que vê.,,Een prachtig monster vervloekt met de kracht waardoor alles wat het ziet in steen verandert.,,"Прекрасное чудовище, проклятое способностью превращать в камень всё, что оно видит.",,一种美丽的魔物，但是它被诅咒后拥有将其看见的物体变成石头的能力。
+,,,,PT-BR revised 2026-12-16,,,,,,
 SKILLS_LEARNED_MESSAGE,Learned [color=yellow]%s[/color] and [color=yellow]%s[/color].,Imparato [color=yellow]%s[/color] e [color=yellow]%s[/color].,Haz aprendido [color=yellow]%s[/color] y [color=yellow]%s[/color].,Aprendeu [color=yellow]%s[/color] e [color=yellow] %s[/color].,Appris: ,Geleerd [color=yellow]%s[/color] en [color=yellow]%s[/color].,,Выучил [color=yellow]%s[/color] и [color=yellow]%s[/color].,,习得了 [color=yellow]%s[/color] 和 [color=yellow]%s[/color] 。
 HINT_1,Press [[Square]] to attack.,Premi [[Square]] per attaccare.,Presiona [[Square]] para atacar.,Pressione [[Square]] para atacar.,Appuyez sur [[Square]] pour attaquer.,Druk [[Square]] om aan te vallen.,,Нажмите [[Square]] чтобы атаковать.,,按 [[Square]] 键进行攻击。
 HINT_2,Press [[Cross]] to jump.,Premi [[Cross]] per saltare.,Presiona [[Cross]] para saltar.,Pressione [[Cross]] para pular.,Appuyez sur [[Cross]] pour sauter.,Druk [[Cross]] om te springen.,,Нажмите [[Cross]] чтобы прыгнуть.,,按 [[Cross]] 键跳跃。
@@ -1372,6 +1381,7 @@ dopo aver effettuato un doppio salto.",Presiona [[Down]] + [[Cross]] durante un 
 HINT_19,The flooded area is now accessible again.,L'acqua nella stanza sommersa è stata prosciugata.,,A área inundada está acessível novamente.,,,,,,被水淹没的区域现在可以重新进入了。
 GEMSTONE_REQUIRED,A gemstone can be inserted here.,Si può inserire una gemma qui.,Una gema puede ser insertada aquí.,Uma gema pode ser inserida aqui.,,Een edelsteen kan hier in gestoken worden.,,Сюда можно вставить драгоценный камень.,,好像这里能放一块宝石。
 GEMSTONE_INSERTED,The gemstone has been inserted.,È stata inserita la gemma.,La gema ha sido insertada.,A gema foi inserida.,,Een edelsteen is hier ingestoken.,,Драгоценный камень вставлен.,,宝石已经被放入。
+,,,,PT-BR revised 2026-12-16,,,,,,
 INTRO_TEXT,"1480, Wallachia
 
 Four years have passed since the end of the curse that infested the land. Just when it seemed that peace was restored, great forces of the night reawaken, filled with thirst for blood and rage towards all living creatures. Fighting with torment and courage -- Hector, a man who once embraced the darkness -- seeks to find the source of the rebirth of evil.
@@ -1455,18 +1465,18 @@ CARMILLA,Carmilla,Carmilla,Carmilla,Carmilla,Carmilla,Carmilla,كارميلا,К
 DIALOG_MONASTERY_1,"So this is the monastery that emanates evil power.
 There is no doubt about it then...","Quindi questo è il monastero che emana energia oscura.
 Allora non c'è nessun dubbio a riguardo...","Así que este es el monasterio que emana poder maligno.
-No hay duda al respecto...","Este mosteiro... sinto um poder maligno partindo deste lugar.
+No hay duda al respecto...","Este mosteiro... sinto um poder maligno emanado daqui.
 Disso não tenho dúvidas...","Alors voici le monastère d'ou émane ce pouvoir maléfique. 
 Ça ne fait donc aucun doute...","Dus dit is het klooster dat kwaadaardige kracht uitstraalt.
 Er is geen twijfel mogelijk dan...",,"Значит сие монастырь, от которого исходит злая сила.
 Теперь сомнений нет...",,"看来这就是那个散布邪恶力量的修道院。
 是的，我的感觉没错..."
-DIALOG_MONASTERY_2,The curse is returning.,La maledizione è tornata.,La maldición está regresando.,A maldição está voltando.,La malédiction est de retour.,De vloek is terug aan het komen.,,Проклятие возвращается.,,【诅咒】又回来了。
+DIALOG_MONASTERY_2,The curse is returning.,La maledizione è tornata.,La maldición está regresando.,A Maldição está voltando.,La malédiction est de retour.,De vloek is terug aan het komen.,,Проклятие возвращается.,,【诅咒】又回来了。
 DIALOG_MONASTERY_3,"Yet I can't seem to understand why.
 How is this possible? The curse was supposed to become harmless.","Ma non riesco a capire perché.
 Com'è possibile? La maledizione doveva diventare qualcosa di insignificante.","Pero no logro entender por qué.
-¿Cómo es posible? Se suponía que la maldición se volvería inofensiva.","Ainda assim eu não consigo entender.
-Como isso é possível? A maldição deveria ter sido dissipada.","J'ai du mal à comprendre. Comment est-ce possible? 
+¿Cómo es posible? Se suponía que la maldición se volvería inofensiva.","Ainda assim, não consigo entender o porquê.
+Como isso é possível? A maldição deveria ter se tornado inofensiva.","J'ai du mal à comprendre. Comment est-ce possible? 
 La malédiction est censée s'être amenuisée.","Maar ik kan niet snappen waarom.
 Hoe is het mogelijk? De vloek moest onschadelijk zijn.",,"И всё-таки, я не могу понять почему.
 Как же это возможно? Оно должно было стать безвредным.",,"但我不清楚到底为什么【诅咒】会回来。
@@ -1475,7 +1485,7 @@ DIALOG_MONASTERY_4,"I have seen it with my own eyes!
 That demonic power fading away, and the darkness being cast aside.","L'ho visto con i miei occhi!
 Quel potere demoniaco che spariva, e con sé l'oscurità.","¡Lo había visto con mis propios ojos!
 Ese poder demoníaco desvaneciéndose y la oscuridad disipando.","Eu vi com meus próprios olhos!
-Aquele poder demoníaco desaparecendo, e com ele a escuridão.","Je l'ai vu de mes propres yeux! 
+Aquele poder demoníaco desaparecendo, e a escuridão sendo banida.","Je l'ai vu de mes propres yeux! 
 Ce pouvoir démoniaque s'était dissipé, de même que les ténèbres.","Ik heb het met mijn eigen ogen gezien!
 De demonische kracht die wegvaagde, en de duisternis die werd weggeroepen.",,"Я видел своими очами!
 И чувствовал то, как демоническая сила убыла, а тьма рассеялась.",,"我当时亲眼看见的！
@@ -1483,8 +1493,8 @@ De demonische kracht die wegvaagde, en de duisternis die werd weggeroepen.",,"Я
 DIALOG_MONASTERY_5,"There must be something else at play here.
 Something out of our minds...","Dev'esserci qualcos'altro in mezzo qui.
 Qualcosa che ci sta sfuggendo di mente...","Debe haber algo más en juego aquí.
-Algo fuera de nuestra imaginación...","Deve ter algo mais acontecendo aqui.
-Algo que estamos ignorando...","Il doit forcément se tramer quelque chose. 
+Algo fuera de nuestra imaginación...","Deve haver algo mais acontecendo aqui.
+Algo além da nossa compreensão...","Il doit forcément se tramer quelque chose. 
 Quelque chose qui dépasse l'entendement...","Er moet iets anders zijn wat dit veroorzaakt.
 Iets buiten onze gedachten...",,"Что-то здесь нечисто.
 Происходящее немыслимо...",,"一定还有什么我所不知道的原因。
@@ -1492,7 +1502,7 @@ Iets buiten onze gedachten...",,"Что-то здесь нечисто.
 DIALOG_MONASTERY_6,"But first, I shall explore this monastery.
 This place reeks of evil.","Ma prima, esplorerò questo monastero.
 Questo posto puzza di malvagità.","Pero primero, exploraré este monasterio.
-Este lugar apesta a maldad.","Mas primeiro, vou explorar este mosteiro.
+Este lugar apesta a maldad.","Mas, primeiro, irei explorar este mosteiro.
 Este lugar fede a maldade.","Mais je devrais d'abord explorer ce monastère. 
 Cet endroit empeste le mal.","Maar eerst, zal ik dit klooster verkennen.
 Deze plaats riekt van het kwaad.",,"Что ж, сперва исследую монастырь.
@@ -1503,8 +1513,8 @@ DIALOG_MONASTERY_PUZZLE_2,"The first one looks like a skeleton, the second one a
 DIALOG_MONASTERY_PUZZLE_3,"And I must solve this to explore further beyond.
 How bothersome.","E devo risolvere questo enigma per continuare l'esplorazione.
 Che seccatura.","Y debo resolver esto para explorar más allá.
-Qué fastidio.","E eu preciso resolver isso para explorar mais.
-Que inoportuno.","Et je veis devoir résoudre cette énigme pour explorer plus loin. 
+Qué fastidio.","E eu tenho que resolver isso para conseguir explorar mais.
+Que irritante!","Et je veis devoir résoudre cette énigme pour explorer plus loin. 
 Que c'est ennuyant.","En ik moet dit oplossen om verder te kunnen gaan.
 Hoe irritant.",,"И я должен решить её, чтобы пройти дальше...
 Как же хлопотно.",,"看来我得解开这个谜题才能通过这里。
@@ -1523,7 +1533,7 @@ Devil forging... It seems that I can never get rid of this demonic power.
 ","Ricordo questa sensazione, la forgiatura diabolica...
 Sembra che io non possa mai sbarazzarmi di questo potere demoniaco.","Recuerdo esa sensación, forja de demonios...
 Parece que nunca podré librarme de este poder endemoniado.","Eu me lembro dessa sensação.
-Forja de demônios... Parece que nunca conseguirei me livrar desse poder diabólico.","Je me souviens de cette sensation. La forge démoniaque... 
+Forja de demônios... Parece que nunca me livrarei deste poder diabólico.","Je me souviens de cette sensation. La forge démoniaque... 
 Visiblement, je ne pourrai jamais me débarrasser de ce pouvoir diabolique.","Ik herinner dit gevoel.
 Duivel smeden... Het lijkt erop dat ik nooit deze demonische kracht kan verliezen.",,"Это чувство слишком знакомо.
 Ковка демонов... Похоже мне не суждено скрыться от этой тёмной силы.",,"我记得这种感觉。
@@ -1532,8 +1542,8 @@ DIALOG_MONASTERY_FORGING_3,"But perhaps this is the only way to find out what's 
 I can feel the darkness in the air, clinging to the hearts of humans.
 ","Ma forse questo è l'unico modo per scoprire cosa sta succedendo.
 Posso sentire l'oscurità nell'aria, oscurità che tende al cuore delle persone.","Pero quizás esta sea la única manera de averiguar qué está pasando.
-Siento la oscuridad en el aire, aferrándose a los corazones de los humanos.","Mas talvez seja a única forma de descobrir o que está havendo.
-Consigo sentir a escuridão no ar, agarrando-se aos corações dos homens.","Mais peut-être est-ce le seul moyen de comprendre ce qui se passe. 
+Siento la oscuridad en el aire, aferrándose a los corazones de los humanos.","Mas, talvez seja a única maneira de descobrir o que está acontecendo.
+Eu consigo sentir a escuridão no ar, agarrando-se aos corações dos homens.","Mais peut-être est-ce le seul moyen de comprendre ce qui se passe. 
 Je ressens les ténèbres dans l'air, accrochées aux cœurs des humains.","Maar misschien is dit wel de enige weg om uit te vinden wat er aan de hand is.
 Ik kan de duisternis in de lucht voelen, vastklampend aan de harten van mensen.",,"Но возможно это единственный способ понять что происходит.
 Я чувствую мрак в воздухе, так и цепляющийся за сердца людей.",,"但是要查出事件的根源，也只有这么做了。
@@ -1542,8 +1552,8 @@ DIALOG_MONASTERY_FORGING_4,"...I will reclaim this power once again.
 Hopefully, for the last time.
 ","...Riprenderò in possesso questo potere di nuovo.
 Sperando che sia davvero l'ultima volta.","...Recuperaré este poder una vez más.
-Ojalá sea por última vez.","...Eu reivindicarei esse poder novamente.
-E dessa vez espero que seja a última.","...Je vais réclamer ce pouvoir à nouveau. 
+Ojalá sea por última vez.","...Eu assumirei este poder mais uma vez.
+E espero que seja a última.","...Je vais réclamer ce pouvoir à nouveau. 
 Pour la dernière fois, je l'espère.","...Ik zal deze kracht opnieuw terugeisen.
 Hopelijk, voor de laatste keer.",,"...Я вновь овладею проклятым искусством.
 Надеюсь, что в последний раз.",,"...没办法，只有重新启用这力量了。
@@ -1577,13 +1587,13 @@ FIRST_CARMILLA_DIALOGUE_3,Who are you?,Chi sei?,¿Quién eres?,Quem é você?,Qu
 FIRST_CARMILLA_DIALOGUE_4,"My name is Carmilla, I am but a harbinger of a brighter future.
 And I know everything about you, oh sweet young man.","Io sono Carmilla, una fedele servitrice di Dracula.
 Ed io so tutto su di te, mio caro, dolce Hector.","Soy Carmilla, una fiel sirvienta del Señor Drácula.
-Y lo sé todo sobre ti, mi querido y dulce Héctor.","Meu nome é Carmilla, eu sou apenas a mensageira de um futuro brilhante.
+Y lo sé todo sobre ti, mi querido y dulce Héctor.","Meu nome é Carmilla, eu sou apenas a anunciadora de um futuro radiante.
 E eu sei tudo sobre você, meu doce rapaz.","Je suis Carmilla, loyale servante du seigneur Dracula. 
 Et je sais tout de toi, mon cher et tendre Hector.","Mijn naam is Carmilla, ik ben maar een bode van een heldere toekomst.
 En ik weet alles over jou, oh zoete jongeman.",,"Имя мне Кармилла, я - лишь вестник светлого будущего.
 О тебе я знаю всё, прекрасный юноша. ",,"我的名字是卡蜜拉，我只是一位美好未来的预言者。
 我也知道你的不少事情，我的小宝贝儿。"
-FIRST_CARMILLA_DIALOGUE_5,"What does this ""brighter future"" entail?",E che cosa vuoi da me?,¿Y qué es lo que quieres de mí?,"E o que esse ""futuro brilhante"" nos reserva?",Et que me voulez-vous ?,"Wat houdt deze ""heldere toekomst"" in?",,"И что же влечет за собой это ""светлое будущее""?",,“美好的未来”？你在讲些什么？
+FIRST_CARMILLA_DIALOGUE_5,"What does this ""brighter future"" entail?",E che cosa vuoi da me?,¿Y qué es lo que quieres de mí?,"E o que esse ""futuro radiante"" nos reserva?",Et que me voulez-vous ?,"Wat houdt deze ""heldere toekomst"" in?",,"И что же влечет за собой это ""светлое будущее""?",,“美好的未来”？你在讲些什么？
 FIRST_CARMILLA_DIALOGUE_6,"A world in which every soul will live freely, without fear and reproach.
 Everything will be just, no lies nor the rulers' oppression.",Sono qui per capire perché ti schieri con quei delinquenti.,Estoy aquí porque quiero entender por qué te pones del lado de esos granujas.,"Um mundo onde cada alma viverá livremente, sem medo ou reprovação.
 Tudo será justo, não haverá mentiras nem a opressão dos governantes.","Je suis là car j'aimerais comprendre, pourquoi avoir rejoint ces vermisseaux.","Een wereld waarin elke ziel vrij leeft, zonder angst en schande.
@@ -1625,8 +1635,8 @@ Een horde van onderdanige schapen, grovelend voor die wie niet beter zijn dan he
 Стадо покорных овец, пресмыкающихся перед теми, кто ничуть не лучше них.",,"而我们的现状，简直……悲哀又令人作呕。
 我们像一群逆来顺受的绵羊，匍匐在那些和我们没什么区别的人面前。"
 FIRST_CARMILLA_DIALOGUE_11,"Humanity is addicted to religion and other deceptions that only lead them by the nose.
-It's time to step into the tempting and dangerous unknown in order to be reborn greater.","Perché, ascoltami, gli umani continuano a dimostrare di essere un pericolo per noi entrambi più e più volte.","Porque, escúchame, los humanos demuestran ser inútiles y suponer un peligro para ambos, una y otra vez.","A humanidade está acorrentada à religião e a outras ilusões que apenas a manipulam.
-Chegou a hora de visarmos o desconhecido, tentador e perigoso, para renascermos maiores.","Car écoute-moi bien, Hector, l'homme s'est prouvé être sans valeur, 
+It's time to step into the tempting and dangerous unknown in order to be reborn greater.","Perché, ascoltami, gli umani continuano a dimostrare di essere un pericolo per noi entrambi più e più volte.","Porque, escúchame, los humanos demuestran ser inútiles y suponer un peligro para ambos, una y otra vez.","A humanidade está presa à religião e a outras ilusões que apenas a manipulam.
+Chegou a hora de adentrarmos o desconhecido, tentador e perigoso, para renascermos maiores.","Car écoute-moi bien, Hector, l'homme s'est prouvé être sans valeur, 
 et un danger pour nous, encore et encore.","De mensheid is verslaafd aan religie en andere misleidingen die hen om de tuin leiden.
 Het is tijd om in het verleidelijke en gevaarlijke onbekende te gaan om herboren te worden in iets groters.",,"Человечество зависимо от религии и прочих обманов, которые лишь водят их за нос.
 Настало время шагнуть в заманчивую и опасную неизвестность, дабы переродиться большим.",,"人类沉迷于宗教和其他欺骗手段，这些手段只会牵着他们的鼻子走。
@@ -1641,15 +1651,15 @@ Maar houw pad zal alles ruïneren, en velen zullen lijden.",,"Я согласе�
 但你要是这么做会把一切都搞砸了，得有不少人受折磨。"
 FIRST_CARMILLA_DIALOGUE_13,"Without order, everyone will trample on each other. Only the strongest will remain.
 Is this what you crave?","Non solo sono l'emblema della debolezza, ma si tradiscono a vicenda costantemente.","No solo son la personificación de la debilidad.
-También se traicionan constantemente.","Sem ordem, todos passarão por cima uns dos outros. Apenas os mais fortes sobreviverão.
-É isso que você deseja?","En plus d'être l'incarnation même de la faiblesse, 
+También se traicionan constantemente.","Sem ordem, todos pisarão uns nos outros. Apenas os mais fortes sobreviverão.
+É isso que você anseia?","En plus d'être l'incarnation même de la faiblesse, 
 ils se trahissent constamment les uns les autres.","Zonder orde, zal iedereen over elkaar heen lopen. Alleen de sterksten zulllen overblijven.
 Is dat waar je naar verlangt?",,"Без порядка все станут топтать друг друга. Останутся только сильнейшие.
 Это ли то, чего ты жаждешь?",,"没有秩序的话，大家就会进入适者生存的丛林法则时代，无休止地互相争斗。
 这就是你所渴望的吗？"
 FIRST_CARMILLA_DIALOGUE_14,"People are already trampling on each other.
 I propose an alternative in which everyone'll be on roughly equal terms. Without the restrictions that exist now.
-A just triumph of willpower, and those with the strongest need to obtain, will.",La loro avarizia e i loro sogni egoisti non conoscono limiti.,Su avaricia y sus sueños egoístas no conocen límites.,"As pessoas já passam por cima umas das outras.
+A just triumph of willpower, and those with the strongest need to obtain, will.",La loro avarizia e i loro sogni egoisti non conoscono limiti.,Su avaricia y sus sueños egoístas no conocen límites.,"As pessoas já pisam umas nas outras.
 Eu proponho uma alternativa em que todos estarão em condições semelhantes. Sem as restrições que existem agora.
 Um triunfo justo da força de vontade, e aqueles que mais desejarem algo, o conquistarão.",Leur avarice et leur égoisme n'ont aucune limite.,"Mensen zijn al over elkaar heen aan het lopen.
 Ik stel een alternatief voor waar iedereen op ongeveer gelijke voorwaarden staat. Zonder limieten die er nu zijn.
@@ -1685,7 +1695,7 @@ FIRST_CARMILLA_DIALOGUE_18,"I will continue to use it to strike down evil until 
 And when that happens, I, like everyone else, will find peace.","E queste tenebre non si formano dall'influenza del Conte Dracula, no...
 Provengono dai cuori degli umani.
 ","Una oscuridad que no origina de la influencia de Drácula, no...
-Proviene de los corazones de los humanos.","Eu a continuarei utilizando para eliminar o mal até que o mundo se torne mais simples e justo.
+Proviene de los corazones de los humanos.","Eu a continuarei utilizando para eliminar o mal até que o mundo se torne mais simples e bondoso.
 E quando isso acontecer, eu, assim como todos, encontrarei a paz.","Des ténèbres qui n'ont pas pour origine l'influence de Dracula, non... 
 Elles proviennent du cœur même des humains.","Ik zal het blijven gebruiken om het kwaad neer te halen totdat de wereld simpeler en aardiger wordt.
 En wanneer dat gebeurt, ik, zoals iedereen om me heen, zal vrede vinden.",,"Им я продолжу разить зло до тех пор, пока мир не станет проще, добрее.
@@ -1702,7 +1712,7 @@ Voor nu, heb ik al een plaats gecreëerd voor die wie afgewezen zijn waar dan oo
 Уже сейчас я создала место для тех, кто был отвергнут всеми, как и тех, кто хочет большего.",,"我并不打算在新世界里更加被动，因为自由也在等待着我。
 如今，我已经为那些被其他地方拒绝的人，以及那些有更多欲望的人，创造了一个栖身之所。"
 FIRST_CARMILLA_DIALOGUE_21,"My family, ""The Truth."" Our life is quite relaxed, we have no one to hide from.
-Of course, there are disagreements and quarrels, but it is a motley, cozy commune.","Una bellissima, amorevole signorina, uccisa da quelle creature mostruose.","Una doncella hermosa y encantadora, matada por esas criaturas sin corazón.","Minha família, ""A Verdade"". Nosso estilo de vida é bem tranquilo, não temos nada a esconder.
+Of course, there are disagreements and quarrels, but it is a motley, cozy commune.","Una bellissima, amorevole signorina, uccisa da quelle creature mostruose.","Una doncella hermosa y encantadora, matada por esas criaturas sin corazón.","Minha família, ""A Verdade"". Nosso estilo de vida é bem tranquilo, não temos de quem nos esconder.
 É claro que existem desentendimentos e discussões, mas é uma comunidade bem variada e acolhedora.","Une magnifique, adorable demoiselle, tuée par ces êtres sans cœur.","Mijn familie, ""De Waarheid"". Ons leven is best relax, we hebben niemand om ons van te verstoppen.
 Natuurlijk, er zijn wat onenigheden en ruzies, maar het is een bonte, knusse gemeenschap.",,"Моя семья, ""Истина"". Наша жизнь непринуждённа, нам не от кого скрываться.
 Разумеется, без разногласий и ссор не обходится, но это разношёрстная, уютная коммуна.",,"我的家族，我们称之为“真相”。我们的生活很轻松自在，也没有欺骗与隐瞒。
@@ -1736,13 +1746,13 @@ Je hoef geen vertrouwen te hebben, ik vraag je alleen maar om... het zelf te zie
 А верить не обязательно, я прошу скорее... проверить, оценить для себя.",,"人性是我们一切行为的驱动力，但它本身却充满矛盾。
 你不必完全信任，我只是希望你……亲自去了解并做出判断。"
 FIRST_CARMILLA_DIALOGUE_26,"...
-You said you know everything about me. What about ""her""?",Voi mostri utilizzate gli umani come arma letale per scatenare la morte e poi date la colpa proprio a noi per le vostre malefatte.,"Ustedes monstruos usan a los humanos como herramientas de muerte y nos culpan por sus hechos malvados.","...
+You said you know everything about me. What about ""her""?",Voi mostri utilizzate gli umani come arma letale per scatenare la morte e poi date la colpa proprio a noi per le vostre malefatte.,"Ustedes monstruos usan a los humanos como herramientas de muerte y nos culpan por sus hechos malvados.","...
 Você disse saber tudo sobre mim. Mas e sobre ""ela""?","Vous les monstres, utilisez les humains comme instruments pour répandre la mort, 
 et rejetez la fautes sur nous pour vos méfaits.","...
 Je zei dat je alles van me wist. Hoe zit het met ""haar""?",,"...
 Говоришь ты знаешь обо мне всё. Что по поводу ""неё""?",,"……
 你说你了解我的一切。那“她”呢？"
-FIRST_CARMILLA_DIALOGUE_27,"Of course, we'll take Julia in, too. Witches have it the roughest.",Lei è morta a causa di maledetti come te!,"¡Ella está muerta debido a demonios como tú!","Mas é claro, também acolheremos Julia. As bruxas têm a vida mais difícil de todas.",Elle est morte à cause de monstres tels que vous!,"Natuurlijk, we zullen Julia ook meenemen. Heksen hebben het het moeilijkst.",,"Разумеется мы примем и Джулию, ведьмам совсем тяжко.",,哦，你要说茱莉亚的话，她也有份儿。女巫的日子可最难过了。
+FIRST_CARMILLA_DIALOGUE_27,"Of course, we'll take Julia in, too. Witches have it the roughest.",Lei è morta a causa di maledetti come te!,"¡Ella está muerta debido a demonios como tú!","Mas é claro, também acolheremos Julia. As bruxas têm a vida mais difícil de todas.",Elle est morte à cause de monstres tels que vous!,"Natuurlijk, we zullen Julia ook meenemen. Heksen hebben het het moeilijkst.",,"Разумеется мы примем и Джулию, ведьмам совсем тяжко.",,哦，你要说茱莉亚的话，她也有份儿。女巫的日子可最难过了。
 FIRST_CARMILLA_DIALOGUE_28,"I shall consider it...
 But answer me this...","Sciocchezze, Hector.
 La maledizione potrebbe aver amplificato l'impulso della mente umana...","Tonterías, Héctor.
@@ -1762,7 +1772,7 @@ Is dat jouw doen?",,"Проклятие Дракулы, его постепен�
 FIRST_CARMILLA_DIALOGUE_31,"Not mine, the Curse persists on it's own, it exists in harmony with mankind and their vices.
 But, to be honest, it is of great help to me, because it's influence exposes the human soul.","Perché hanno commesso la stessa ingiustizia a sua moglie.
 Lei ha sofferto lo stesso destino della tua donna.","Porque ellos cometieron la misma injusticia contra su amada.
-Ella sufrió el mismo destino que tu mujer.","Não mesmo. A Maldição persiste por conta própria. Ela existe em harmonia com a humanidade e seus vícios.
+Ella sufrió el mismo destino que tu mujer.","Não mesmo. A Maldição persiste por conta própria. Ela existe em harmonia com a humanidade e seus vícios.
 Mas, sendo honesta, ela tem sido de grande ajuda, pois a sua influência desnuda a alma humana.","Car ils ont commis la même injustice à sa bien-aimée. 
 Elle a connu le même destin tragique que la tienne.","Niet de mijne, de Vloek houd zichzelf aan, het leeft in eendracht met de mensheid en hun ondeugd.
 Maar, om eerlijk te zijn, is het een geweldige hulp voor me, omdat zijn invloed de menselijke ziel blootstelt.",,"Не моих, Проклятие живёт своей жизнью, оно существует в гармонии с людьми, их пороками.
@@ -1817,19 +1827,19 @@ Ik heb tot de laatste snik van mijn kracht gebruikt om het te laten verdwijnen."
 Я использовал до последней капли своей силы дабы сделать его ничтожным.",,"多亏了我？有点搞笑了。
 我当时用尽了最后一丝力量，才让它化为乌有。"
 FIRST_CARMILLA_DIALOGUE_38,"Yes, it is impossible to simply get rid of energy, you converted it.
-As a result, Dracula's magic was separated from his body, for which I am very grateful.","Sarei felice di ascoltare il tuo lamento, non appena subirai un'altra atrocità dai tuoi amici mortali.","Me encantaría escuchar tus gritos, una vez que tus amigos mortales cometan otra atrocidad contra ti.","Sim, mas é impossível que a energia simplesmente desapareça. Você apenas a transformou.
+As a result, Dracula's magic was separated from his body, for which I am very grateful.","Sarei felice di ascoltare il tuo lamento, non appena subirai un'altra atrocità dai tuoi amici mortali.","Me encantaría escuchar tus gritos, una vez que tus amigos mortales cometan otra atrocidad contra ti.","Sim, mas é impossível que a energia simplesmente desapareça. Você apenas a transformou.
 Como resultado, a magia de Drácula foi separada de seu corpo — e por isso eu sou muito grata.","Il me tarde d'entendre tes pleurs, une fois que tes amis mortels t'auront fait subir une autre de leurs atrocités.","Ja, het is onmogelijk om gewoon van de energie af te komen, je hebt het omgevormd.
 Als resultaat, is Dracula's magie gescheiden van zijn lichaam, waar ik erg dankbaar voor ben.",,"Да, просто избавиться от энергии невозможно, ты преобразовал её.
 В результате магия Дракулы была отделена от его тела, за что я очень признательна.",,"是的，确实没有办法完全消除【诅咒】的能量，不过你将它【转化】了。
 最后的结果是，德古拉的魔力从他的肉体中分离出来了，这件事我很感激你。"
 FIRST_CARMILLA_DIALOGUE_39,"And that's not all... You're hiding something.
-What have I done? What happened to the Curse?","Purtroppo, la mia missione ha la massima priorità.","Sin embargo, mi deber tiene la prioridad máxima.","E isso não é tudo... Você está escondendo algo.
+What have I done? What happened to the Curse?","Purtroppo, la mia missione ha la massima priorità.","Sin embargo, mi deber tiene la prioridad máxima.","E isso não é tudo... Você está escondendo algo.
 O que eu fiz? O que aconteceu com a Maldição?","Néanmoins, mon devoir est de la plus haute importance.","En dat is niet alles... je verzwijgt iets voor me.
 Wat heb ik gedaan? Wat is er gebeurd met de Vloek?",,"И это не всё... Ты о чём-то умалчиваешь.
 Что я натворил? Что сталось с Проклятием?",,"但这还不是全部……你可能隐瞒了什么。
 我当时做了什么？【诅咒】后来怎么了？"
 FIRST_CARMILLA_DIALOGUE_40,"I will answer all of your questions, Hector.
-If you agree to come with me. I won't force you.","Siccome sei stato così premuroso da dividere il potere di Dracula dal suo corpo fisico, mi hai facilitato le cose.","Ya que fuiste tan amable de separar la magia de Drácula de su cuerpo, haz hecho las cosas más fáciles para mí.","Eu tirarei todas as suas dúvidas, Hector. Basta que você concorde em vir comigo.
+If you agree to come with me. I won't force you.","Siccome sei stato così premuroso da dividere il potere di Dracula dal suo corpo fisico, mi hai facilitato le cose.","Ya que fuiste tan amable de separar la magia de Drácula de su cuerpo, haz hecho las cosas más fáciles para mí.","Eu tirarei todas as suas dúvidas, Hector. Basta que você concorde em vir comigo.
 Não pretendo forçá-lo.","Comme tu as eu la gentilesse de séparer la magie de Dracula de son corps, tu m'as facilité la tâche.","Ik zal al je vragen beantwoorden, Hector.
 Als je akkoord bent met me mee te gaan. ik zal je niet forceren.",,"Я отвечу на все твои вопросы, Гектор.
 Если ты согласишься пойти со мной. Я не стану тебя принуждать.",,"海克特，如果你跟我合作的话，
@@ -1875,17 +1885,17 @@ Julia told me about this, with fear in her eyes and grief in her heart.
 ","Facevano questo percorso per fuggire dalla caccia alle streghe.
 Julia mi disse ciò, con una pelle d'oca e un cuore addolorato.","Tomarían este camino para escapar de la caza de brujas.
 Julia me contó esto con miedo en los ojos y dolor en su corazón.","Elas vinham por este caminho para escapar da caça às bruxas.
-Julia me contou essa história com medo nos olhos e tristeza no coração.","Elles prenaient ce chemin pour échapper aux chasses aux sorcières. 
+Julia me contou essa história com medo nos olhos e dor no coração.","Elles prenaient ce chemin pour échapper aux chasses aux sorcières. 
 Julia m'en a parle, la peur aux yeux et le cœur empli de chagrin.","Ze zouden dit pad gebruiken om van de heksenjacht te ontsnappen.
 Julia vertelde me hierover, met angst in haar ogen en rouw in haar hart.",,"Они шли по этой тропе в попытках избежать охот на ведьм.
 Джулия рассказывала мне об этом со страхом в глазах и горем в сердце.",,"她们是为了躲避猎巫而选择从这里走的。
 茱莉亚跟我讲这件事的时候，我能感觉到她眼里的恐惧，跟内心的悲伤。"
-DIALOG_FAGARAS_INTRO_3,"Yet humans still do not understand that I am the wielder of such dark powers, not poor defenseless women.","Eppure gli umani non hanno ancora capito che io sono colui che possiede i poteri oscuri, non delle povere donne indifese.","Sin embargo, los humanos aún no comprenden que yo soy el portador de esos poderes oscuros, no pobres mujeres indefensas.","Os humanos ainda não entendem que eu sou o portador desses poderes obscuros, e não pobres mulheres indefesas.","Et les humains ne comprennent pourtant pas que je suis le detenteur de ces sombres pouvoirs, et non ces pauvres femmes sans défense.","Maar de mensen snappen nog steeds niet dat ik de gebruiker van duistere krachten, niet een arme broze vrouw.",,"А люди так и не понимают, что это я обладатель тёмных сил, а не бедные, беззащитные женщины.",,可是人们仍然不能理解持有暗黑力量的人是我，而不是那些手无寸铁的弱女子。
+DIALOG_FAGARAS_INTRO_3,"Yet humans still do not understand that I am the wielder of such dark powers, not poor defenseless women.","Eppure gli umani non hanno ancora capito che io sono colui che possiede i poteri oscuri, non delle povere donne indifese.","Sin embargo, los humanos aún no comprenden que yo soy el portador de esos poderes oscuros, no pobres mujeres indefensas.","Os humanos ainda não entendem que eu sou o portador de tais poderes sombrios, e não pobres mulheres indefesas.","Et les humains ne comprennent pourtant pas que je suis le detenteur de ces sombres pouvoirs, et non ces pauvres femmes sans défense.","Maar de mensen snappen nog steeds niet dat ik de gebruiker van duistere krachten, niet een arme broze vrouw.",,"А люди так и не понимают, что это я обладатель тёмных сил, а не бедные, беззащитные женщины.",,可是人们仍然不能理解持有暗黑力量的人是我，而不是那些手无寸铁的弱女子。
 DIALOG_FAGARAS_INTRO_4,"And it is this very accursed power that's going to save countless human lives. Lives that I previously did not care about.
 ",Ed è proprio grazie a questo maledetto potere che molte vite umane si salveranno. Vite di cui non m'importava nulla prima d'ora.,Y es este mismo poder maldito el que salvará incontables vidas humanas. Vidas que antes no me importaban.,E é esse poder tão maldito que vai salvar inúmeras vidas humanas. Vidas com as quais eu antes não me importava.,Et ce même pouvoir maudit va maintenant sauver d'innombrables vies. Des vies qui ne comptaient pas pour moi auparavant.,En deze heel vervloekte kracht heb die talloze mensenlevens zal redden. Levens die hiervoor niet ertoe deden voor mij.,,"Именно эта проклятая сила спасла бесчисленное множество человеческих жизней.
 Жизни, о которых я раньше и не задумывался.",,而这暗黑力量，未来也会拯救成千上万人类的性命。以前我曾经漠视的人类的性命。
 MEETING_TREVOR_INTRO_1,"Is that...?
-Yes, this holy aura is unmistakable.",Ma è...,¿Será ese…?,"Será que é...?
+Yes, this holy aura is unmistakable.",Ma è...,¿Será ese…?,"Aquele é...?
 Sem dúvida, essa aura sagrada é inconfundível.",,"Is dat...?
 Ja, dit heilige aura is onmiskenbaar.",,"Это ли...?
 Да, эту священную ауру ни с чем не спутать.",,"这难道是...?
@@ -1908,7 +1918,7 @@ Het komt terug en is sterker aan het groeien met een alarmerende snelheid.",,"Н
 它回来了，而且正以惊人的速度增强。"
 MEETING_TREVOR_DIALOGUE_4,"Coming back?! Then my hunch was right...
 Were you able to determine the cause?","Ho ricevuto un incarico.
-Sono alla ricerca di una setta.","Me han encargado con la tarea de rastrear una secta.","Voltando?! Então meu palpite estava certo...
+Sono alla ricerca di una setta.","Me han encargado con la tarea de rastrear una secta.","Voltando?! Então meu palpite estava certo...
 Você conseguiu identificar a causa?",,"Terug aan het komen? Dan klopte mijn aanname...
 Ben je in staat geweest om de oorzaak te veronderstellen?",,"Возвращается?! Значит, интуиция меня не подвела...
 Ты смог установить причину?",,"回来了？看来我的推测是对的...
@@ -1937,7 +1947,7 @@ Vorrei anche il suo parere in questione.","Pero primero, sugiero que volvamos co
 Me gustaría saber de ella también.",Conte-me m-,,Vertel me w-,,Расскажи подробнее о-,,告诉我这——
 MEETING_TREVOR_DIALOGUE_9,Am I interrupting something?,"Capisco, non è molto lontana da qui.
 Andiamo.","Entiendo, ella afortunadamente no está muy lejos de aquí.
-Vamos.",Estou interrompendo alguma coisa?,,"
+Vamos.",Estou interrompendo alguma coisa?,,"
 Ben ik iets aan het onderbreken?",,Я вам не помешал?,,我打扰到你们了吗？
 MEETING_TREVOR_DIALOGUE_10,"I've been waiting for a while, thought you wouldn't come.",,,Já faz um bom tempo que estou esperando. Achei que você não viria.,,"Ik ben al voor een tijdje aan het wachten, dacht dat je niet zou komen.",,"Я уже тебя заждался, думал не придёшь.",,我在这等了很久了，还以为你不会来了呢。
 MEETING_TREVOR_DIALOGUE_11,"It's called being fashionably late, my friend.
@@ -1987,7 +1997,7 @@ Ja, er is een onvoltooide taak.",,"(Проницателен, он словно 
 是的，我还有个任务没完成。"
 MEETING_TREVOR_DIALOGUE_21,"Speaking of business, let's get to it.",,,"Falando nisso, vamos ao que interessa.",,"Sprekend over taken, laten we beginnen.",,"Говоря о делах, давайте перейдём к ним.",,说到正事，咱们直入主题吧。
 MEETING_TREVOR_DIALOGUE_22,"I'm all for it, but it's as if we're in the palm of a hand out here.
-Someone could attack or overhear us at any moment.",,,"Pode contar comigo, mas aqui fora somos um alvo fácil.
+Someone could attack or overhear us at any moment.",,,"Pode contar comigo, mas aqui fora estamos completamente expostos.
 Alguém pode nos atacar ou nos ouvir a qualquer momento.",,"Ik ben er helemaal voor, maar het is dat we volledig in het nadeel hier.
 Iemand zou ons kunnen aanvallen of meeluisteren op elk moment.",,"Я только за, но тут мы как на ладони.
 На нас могут напасть или подслушать в любой момент.",,"我完全赞成，但感觉我们现在就像在别人的掌控之中。
@@ -2006,8 +2016,8 @@ Haar winkel is magisch afwerend tegen ongewilde gasten.",,"Есть, непод�
 她的商店好像有魔法一样，外人基本找不到。"
 MEETING_TREVOR_DIALOGUE_25,"Then it's settled, lead the way.",,,"Então está decidido, mostre o caminho.",,"Dan hebben we een plan, leidt de weg.",,"Тогда решено, веди.",,我明白了，带我们去吧。
 TRIO_FIRST_DIALOGUE_1,Welcome back.,Bentornati.,Bienvenido de vuelta.,Bem vindo de volta.,,Welkom terug.,,С возвращением.,,欢迎回来。
-TRIO_FIRST_DIALOGUE_2,"Is everything ok, Julia?","Tutto bene, Julia?","¿Todo bien, Julia?","Está tudo bem, Julia?",,"Is alles oké, Julia?",,"Всё в порядке, Джулия?",,你还好吧，茱莉亚？
-TRIO_FIRST_DIALOGUE_3,Yes. I have been practicing some magic as of lately.,"Sì, ho fatto un po' di pratica con la magia ultimamente?","Sí. He estado practicando un poco de magia últimamente.","Sim. Estive praticando um pouco de magia, como de costume.",,Ja. Ik ben onlangs magie gaan beoefenen.,,"Не волнуйся, я в норме.
+TRIO_FIRST_DIALOGUE_2,"Is everything ok, Julia?","Tutto bene, Julia?","¿Todo bien, Julia?","Está tudo bem, Julia?",,"Is alles oké, Julia?",,"Всё в порядке, Джулия?",,你还好吧，茱莉亚？
+TRIO_FIRST_DIALOGUE_3,Yes. I have been practicing some magic as of lately.,"Sì, ho fatto un po' di pratica con la magia ultimamente?","Sí. He estado practicando un poco de magia últimamente.",Sim. Estive praticando um pouco de magia ultimamente.,,Ja. Ik ben onlangs magie gaan beoefenen.,,"Не волнуйся, я в норме.
 Компания из книг и магии не даёт мне умереть со скуки.",,我挺好。最近我在练习一些魔法。
 TRIO_FIRST_DIALOGUE_4,"I understand.
 What about the visions?","Capisco.
@@ -2018,8 +2028,8 @@ Hoe zit het met de visioenen?",,"*смешок* Это радует.
 Скажи, что с видениями?",,"这样啊。
 那么那些幻影呢？"
 TRIO_FIRST_DIALOGUE_5,...,...,...,...,,...,,...,,...
-TRIO_FIRST_DIALOGUE_6,We'll talk about that another time.,Ne parleremo un'altra volta.,"Hablaremos de ello en otra ocasión.",Falaremos disso em um outro momento.,,We zullen daar een andere keer over praten.,,Поговорим об этом как-нибудь потом.,,这个我们有时间再聊。
-TRIO_FIRST_DIALOGUE_7,I see...,D'accordo...,"De acuerdo…",Tudo bem...,,Ik begrijp het...,,Понял...,,好吧...
+TRIO_FIRST_DIALOGUE_6,We'll talk about that another time.,Ne parleremo un'altra volta.,"Hablaremos de ello en otra ocasión.",Falaremos disso em um outro momento.,,We zullen daar een andere keer over praten.,,Поговорим об этом как-нибудь потом.,,这个我们有时间再聊。
+TRIO_FIRST_DIALOGUE_7,I see...,D'accordo...,"De acuerdo…",Tudo bem...,,Ik begrijp het...,,Понял...,,好吧...
 TRIO_FIRST_DIALOGUE_8,...,...,...,...,,...,,,,...
 TRIO_FIRST_DIALOGUE_9,"I see that sir Belmont is here too.
 I hope all is well.","Vedo che c'è anche il signor Belmont.
@@ -2036,18 +2046,18 @@ Pode me chamar de Trevor.",,"Je vleit me met je vriendelijkheid, m'vrouw.
 Je kunt me gewoon Trevor noemen.",,,,"哈哈，很荣幸能得到你的赞美，女士。
 请称呼我拉尔夫。"
 TRIO_FIRST_DIALOGUE_11,"As you wish, Trevor.","D'accordo, Trevor.","Como desees, Trevor.","Como quiser, Trevor.",,"Zoals je wenst, Trevor.",,,,好的，拉尔夫先生。
-TRIO_FIRST_DIALOGUE_12,I assume there's a reason why both of you are here.,Immagino siate venuti qui per un motivo.,"Asumo que hay una razón por la que ambos estén aquí.",Deve haver um motivo para que os dois estejam aqui.,,Ik neem aan dat er een reden is dat jullie hier beide zijn.,,,,你们两个来一定是有什么要事相求吧。
-TRIO_FIRST_DIALOGUE_13,"Yes, Belmont had to tell us about this new cult that has arisen.","Sì, Belmont vorrebbe dirci qualcosa riguardo alla fondazione di una nuova setta.","Sí, Belmont tenía que decirnos sobre una nuevo secta que ha surgido.",Sim. O Belmont precisava nos contar sobre esse novo culto que surgiu.,,"Ja, Belmont moest ons over een nieuwe sekte die is ontstaan.",,,,是的，贝尔蒙特要告诉我们有个新兴教会正在这里发展。
-TRIO_FIRST_DIALOGUE_14,A cult...,Una setta...,"Una secta…",Um culto...,,Een sekte...,,,,教会...
+TRIO_FIRST_DIALOGUE_12,I assume there's a reason why both of you are here.,Immagino siate venuti qui per un motivo.,"Asumo que hay una razón por la que ambos estén aquí.",Deve haver um motivo para que os dois estejam aqui.,,Ik neem aan dat er een reden is dat jullie hier beide zijn.,,,,你们两个来一定是有什么要事相求吧。
+TRIO_FIRST_DIALOGUE_13,"Yes, Belmont had to tell us about this new cult that has arisen.","Sì, Belmont vorrebbe dirci qualcosa riguardo alla fondazione di una nuova setta.","Sí, Belmont tenía que decirnos sobre una nuevo secta que ha surgido.",Sim. O Belmont precisava nos contar sobre esse novo culto que surgiu.,,"Ja, Belmont moest ons over een nieuwe sekte die is ontstaan.",,,,是的，贝尔蒙特要告诉我们有个新兴教会正在这里发展。
+TRIO_FIRST_DIALOGUE_14,A cult...,Una setta...,"Una secta…",Um culto...,,Een sekte...,,,,教会...
 TRIO_FIRST_DIALOGUE_15,"That's right.
 I have gathered some information regarding it.","Proprio così.
 Ho un po' di informazioni a riguardo.","Así es.
-He recopilado información al respecto.","Exato.
+He recopilado información al respecto.","Exato.
 Eu consegui algumas informações a respeito.",,"Dat klopt.
 Ik heb wat informatie verzameld erover.",,,,"是的。
 我打听了到关于它的一些信息。"
-TRIO_FIRST_DIALOGUE_16,"It's called Dracula's Grace, and their plan might surprise you.","Si chiama Grazia di Dracula, e vi sorprenderanno le loro intenzioni.","Se llama la Gracia de Drácula, y su plan podría sorprenderte.","Se chamam ""A Bênção de Drácula"" e você ficará surpresa ao saber dos planos deles.",,"Het wordt Dracula's Gratie genoemd, en hun plan kan jullie verassen.",,,,教会的名字是【德古拉的恩典】，不过他们的计划可能让你意外。
-TRIO_FIRST_DIALOGUE_17,They do not intend to resurrect Lord Dracula.,Non vogliono la resurrezione del Conte Dracula.,"No tienen intención de resucitar a Drácula.",Eles não pretendem reviver Lorde Drácula.,,Ze zijn niet van plan om Graaf Dracula te herrijzen.,,,,他们并不打算复活德古拉伯爵。
+TRIO_FIRST_DIALOGUE_16,"It's called Dracula's Grace, and their plan might surprise you.","Si chiama Grazia di Dracula, e vi sorprenderanno le loro intenzioni.","Se llama la Gracia de Drácula, y su plan podría sorprenderte.","Se chamam ""A Bênção de Drácula"" e você ficará surpresa ao saber dos planos deles.",,"Het wordt Dracula's Gratie genoemd, en hun plan kan jullie verassen.",,,,教会的名字是【德古拉的恩典】，不过他们的计划可能让你意外。
+TRIO_FIRST_DIALOGUE_17,They do not intend to resurrect Lord Dracula.,Non vogliono la resurrezione del Conte Dracula.,"No tienen intención de resucitar a Drácula.",Eles não pretendem reviver Lorde Drácula.,,Ze zijn niet van plan om Graaf Dracula te herrijzen.,,,,他们并不打算复活德古拉伯爵。
 TRIO_FIRST_DIALOGUE_18,...,...,...,...,,...,,,,...
 TRIO_FIRST_DIALOGUE_19,"What?
 Then what are they after?","No?
@@ -2056,9 +2066,9 @@ Allora cosa vogliono?","¿Qué?
 Então, o que estão procurando?",,"Wat?
 Wat willen ze dan hebben?",,,,"怎么会？
 那他们的目的是什么呢？"
-TRIO_FIRST_DIALOGUE_20,"From what I know, they want to do the same thing as Lord Dracula: bring an end to mankind.","Da quel che so, vogliono comunque steriminare l'umanità.","Por lo que sé, quieren hacer lo mismo que él: acabar con la humanidad.","Pelo que eu descobri, eles querem o mesmo que Lorde Drácula: pôr um fim à humanidade.",,"Van wat ik weet, willen ze hetzelfde als Graaf Dracula: een einde brengen aan de mensheid.",,,,就我得到的情报来看，他们的目的跟德古拉伯爵是相同的：彻底消灭人类。
+TRIO_FIRST_DIALOGUE_20,"From what I know, they want to do the same thing as Lord Dracula: bring an end to mankind.","Da quel che so, vogliono comunque steriminare l'umanità.","Por lo que sé, quieren hacer lo mismo que él: acabar con la humanidad.","Pelo que eu descobri, eles querem o mesmo que Lorde Drácula: pôr um fim à humanidade.",,"Van wat ik weet, willen ze hetzelfde als Graaf Dracula: een einde brengen aan de mensheid.",,,,就我得到的情报来看，他们的目的跟德古拉伯爵是相同的：彻底消灭人类。
 TRIO_FIRST_DIALOGUE_21,"But with his powers and the curse gone, they don't seem nearly as powerful as Lord Dracula's former army of the night.","Ma senza i poteri di Dracula e senza la maledizione, non sembrano minimamente forti quanto l'esercito del Conte.","Pero sin sus poderes y sin la maldición, no parecen tan poderosos como el viejo ejército de la noche de Drácula.","Porém, com a maldição findada e sem seus poderes, eles não se comparam ao antigo exército da noite de Lorde Drácula.",,"Maar met zijn krachten en de vloek die weg zijn, lijken ze niet even machtig te zijn als Graaf Dracula's voormalige leger van de nacht.",,,,但是德古拉的魔力跟诅咒消失了以后，他们似乎没有德古拉伯爵的夜之军团那么强。
-TRIO_FIRST_DIALOGUE_22,Meaning that we have a chance to stop them.,Quindi li possiamo fermare.,"Lo que significa que tenemos una oportunidad de detenerlos.",Isso significa que temos uma chance de impedi-los.,,Wat betekent dat we een kans hebben om ze te stoppen.,,,,这就是说我们可能有机会阻止他们。
+TRIO_FIRST_DIALOGUE_22,Meaning that we have a chance to stop them.,Quindi li possiamo fermare.,"Lo que significa que tenemos una oportunidad de detenerlos.",Isso significa que temos uma chance de impedi-los.,,Wat betekent dat we een kans hebben om ze te stoppen.,,,,这就是说我们可能有机会阻止他们。
 TRIO_FIRST_DIALOGUE_23,"...You look ghastly, Hector.
 Is something troubling you?","...Hai un aspetto spaventoso, Hector.
 C'è qualcosa che ti turba?","...Te ves fatal, Héctor.
@@ -2069,18 +2079,18 @@ Is er iets wat je bekommerd?",,,,"海克特，你的脸色好差。
 TRIO_FIRST_DIALOGUE_24,Quite so.,Decisamente.,Decididamente.,Exatamente isso.,,Best wel.,,,,大概吧。
 TRIO_FIRST_DIALOGUE_25,"Belmont, you said that this cult doesn't want to resurrect Dracula, but only follow his ambition of destroying humanity?","Belmont, hai detto che questa setta non vuole far risorgere Dracula, ma solo seguire il suo desiderio di sterminio?","Belmont, ¿dijiste que este culto no quiere resucitar a Drácula, sino sólo seguir su ambición de destruir a la humanidad?","Belmont, você disse que esse culto não pretende reviver Drácula, mas apenas seguir seu desejo de destruir a humanidade.",,"Belmont, je zegt dat deze sekte niet Dracula wil laten herrijzen, maar dat hun enige ambitie het vernietigen van de mensheid is?",,,,贝尔蒙特，你说这教会并不想复活德古拉，而只是想实现他消灭人类的野心，这是什么意思？
 TRIO_FIRST_DIALOGUE_26,"Yes, what about it?","Sì, perché?","Sí, ¿por qué?","Sim, e?",,"Ja, wat is daarmee?",,,,就是字面意思，怎么了？
-TRIO_FIRST_DIALOGUE_27,"Before meeting you, I had the luxury of encountering a vampire.","Prima di incontrarti, ho avuto il lusso di imbattermi in una vampira.","Antes de conocerte, tuve el lujo de encontrarme con una vampira.","Antes de achar você, eu tive o luxo de me encontrar com uma vampira.",,"Voordat ik je ontmoette, had ik de geweldige kans om een vampier te ontmoeten.",,,,来你们这之前，我曾经有幸碰见了一个吸血鬼。
+TRIO_FIRST_DIALOGUE_27,"Before meeting you, I had the luxury of encountering a vampire.","Prima di incontrarti, ho avuto il lusso di imbattermi in una vampira.","Antes de conocerte, tuve el lujo de encontrarme con una vampira.","Antes de encontrar você, eu tive o luxo de me encontrar com uma vampira.",,"Voordat ik je ontmoette, had ik de geweldige kans om een vampier te ontmoeten.",,,,来你们这之前，我曾经有幸碰见了一个吸血鬼。
 TRIO_FIRST_DIALOGUE_28,"Her name is Carmilla.
 She said she wants to bring an end to all of us.","Il suo nome è Carmilla.
 Mi ha riferito che vuole porre fine a tutti noi.","Se llama Carmilla.
 Ella me dijo que quiere acabar con todos nosotros.","O nome dela é Carmilla.
-Ela me disse que deseja dar um fim à todos nós.",,"Haar naam was Carmilla.
+Ela me disse que deseja dar um fim a todos nós.",,"Haar naam was Carmilla.
 Ze zei dat ze een einde aan ons allemaal wilde brengen.",,,,"她说她叫卡蜜拉。
 她说她想跟我们做个了断。"
 TRIO_FIRST_DIALOGUE_29,"One of Lord Dracula's subordinates?
 Do you know more about her?","Uno dei comandanti del Conte Dracula?
 Ne sai di più su di lei?","¿Una de las comandantes de Drácula?
-¿Sabes más sobre ella?","Uma subordidada de Lorde Drácula?
+¿Sabes más sobre ella?","Uma subordinada de Lorde Drácula?
 Você sabe mais sobre ela?",,"Een van Graaf Dracula's afgezanten?
 Weet je meer over haar?",,,,"是那个德古拉伯爵的手下吗？
 你还知道她的哪些事？"
@@ -2103,18 +2113,18 @@ Es el poder de un maestro de forja de demonios.","Foi o que eu fiz.
 Este é o poder de um forjador de demônios.",,"Dat heb ik gedaan.
 Het is de kracht van een duivel smederijmeester.",,,,"是的。
 是用了恶魔精炼的力量。"
-TRIO_FIRST_DIALOGUE_38,"I transformed the curse into something else, completely harmless as is.","Ho trasformato la maledizione in qualcosa di innocuo, di per sé.","Transformé la maldición en otra cosa, completamente inofensiva como es.","Eu transformei a maldição em outra coisa, algo inofensivo, do jeito que está.",,"Ik heb de vloek getransformeerd in iet anders, compleet onschadelijk zoals het is.",,,,我把它转换成了一种完全没有危害的物质。
-TRIO_FIRST_DIALOGUE_39,"But into what, exactly?","Ma in che cosa, esattamente?","¿Pero en qué exactamente?","Mas em quê, exatamente?",,"Maar in wat, precies?",,,,那到底转换成什么了呢？
-TRIO_FIRST_DIALOGUE_40,A stone.,Una pietra.,"Una piedra.",Uma pedra.,,Een steen.,,,,一块石头。
-TRIO_FIRST_DIALOGUE_41,A stone?,Una pietra?,"¿Una piedra?",Uma pedra?,,Een steen?,,,,石头？
+TRIO_FIRST_DIALOGUE_38,"I transformed the curse into something else, completely harmless as is.","Ho trasformato la maledizione in qualcosa di innocuo, di per sé.","Transformé la maldición en otra cosa, completamente inofensiva como es.","Eu transformei a maldição em outra coisa, algo inofensivo, do jeito que está.",,"Ik heb de vloek getransformeerd in iet anders, compleet onschadelijk zoals het is.",,,,我把它转换成了一种完全没有危害的物质。
+TRIO_FIRST_DIALOGUE_39,"But into what, exactly?","Ma in che cosa, esattamente?","¿Pero en qué exactamente?","Mas em quê, exatamente?",,"Maar in wat, precies?",,,,那到底转换成什么了呢？
+TRIO_FIRST_DIALOGUE_40,A stone.,Una pietra.,"Una piedra.",Uma pedra.,,Een steen.,,,,一块石头。
+TRIO_FIRST_DIALOGUE_41,A stone?,Una pietra?,"¿Una piedra?",Uma pedra?,,Een steen?,,,,石头？
 TRIO_FIRST_DIALOGUE_42,"Indeed.
 All of the curse's energy was solidified and transformed into a stone.",Proprio così. Tutta l'energia della maledizione è stata solidificata e trasformata in una pietra.,"En efecto.
 Toda la energía de la maldición fue solidificada y transformada en una piedra.","De fato.
 Toda a energia da maldição foi solidificada e transformada em uma pedra.",,"Inderdaad.
 Alle energie van de vloek was vervast en getransformeerd in een steen.",,,,"是的。
 【诅咒】产生的邪恶能量全部固化封存在一块石头里了。"
-TRIO_FIRST_DIALOGUE_43,"And where is that stone, right now?","E dov'è quella pietra, in questo momento?","¿Y dónde está esa piedra ahora?",E onde essa pedra está neste momento?,,"En waar is die steen, op dit ogenblik?",,,,那这块石头现在在哪里？
-TRIO_FIRST_DIALOGUE_44,Julia has it.,Ce l'ha Julia.,"Julia la tiene.",Julia está com ela.,,Julia heeft hem.,,,,在茱莉亚那里。
+TRIO_FIRST_DIALOGUE_43,"And where is that stone, right now?","E dov'è quella pietra, in questo momento?","¿Y dónde está esa piedra ahora?",E onde essa pedra está neste momento?,,"En waar is die steen, op dit ogenblik?",,,,那这块石头现在在哪里？
+TRIO_FIRST_DIALOGUE_44,Julia has it.,Ce l'ha Julia.,"Julia la tiene.",Julia está com ela.,,Julia heeft hem.,,,,在茱莉亚那里。
 TRIO_FIRST_DIALOGUE_45,"Yes, I have it hidden here.
 I'll show you.","Sì, l'ho nascosta qui.
 Te la mostro.","Sí, la tengo escondida aquí.
@@ -2124,11 +2134,11 @@ Ik zal het je laten zien.",,,,"是的，我保管着呢。
 我可以拿给你看看。"
 TRIO_FIRST_DIALOGUE_46,This feeling... are you sure this is harmless?,Questa sensazione... sei sicuro che sia innocua?,Esta sensación… ¿estás seguro de que es inofensiva?,Essa sensação... você tem certeza que é seguro?,,Dit gevoel... ben je zeker dat dit onschadelijk is?,,,,这种不安的感觉...你确定它真是完全无害的吗？
 TRIO_FIRST_DIALOGUE_47,"This stone essentially acts as a seal. I cannot completely delete something from existence, only transform it.","Questa pietra agisce essenzialmente come sigillo. Non posso cancellare dall'esistenza qualcosa, ma posso trasformarla.","Esta piedra actúa esencialmente como un sello.
-No puedo eliminar algo completamente de la existencia, solo transformarlo.","Esta pedra basicamente aje como um selo. Eu não consigo simplesmente apagar algo da existência, apenas transformá-lo.",,"Deze steen werkt in essentie als een zegel. Ik kan het niet compleet van zijn bestaan wissen, alleen het transformeren.",,,,这石头只是起到了封印的作用。我没法彻底抹除它的存在，只是将其转化了。
+No puedo eliminar algo completamente de la existencia, solo transformarlo.","Esta pedra basicamente age como um selo. Eu não consigo simplesmente apagar algo da existência, apenas transformá-lo.",,"Deze steen werkt in essentie als een zegel. Ik kan het niet compleet van zijn bestaan wissen, alleen het transformeren.",,,,这石头只是起到了封印的作用。我没法彻底抹除它的存在，只是将其转化了。
 TRIO_FIRST_DIALOGUE_48,I understand.,Capisco.,Entiendo.,Entendo.,,Ik snap het.,,,,我明白了。
 TRIO_FIRST_DIALOGUE_49,But allow me to question you this.,Ma fammi fare una domanda.,Pero permítame preguntarle esto.,Mas permita-me fazer-lhe esta pergunta.,,Maar laat me je deze vraag stellen.,,,,不过我还有个问题。
 TRIO_FIRST_DIALOGUE_50,What happens if I destroy the stone?,Cosa succederebbe se distruggessi la pietra?,¿Qué pasaría si destruyo la piedra?,O que acontece se eu destruir esta pedra?,,Wat gebeurt er als je de steen verwoest?,,,,如果我毁掉这石头的话会发生什么？
-TRIO_FIRST_DIALOGUE_51,"The curse would be unleashed upon this land, again.",La maledizione verrebbe rilasciata di nuovo.,La maldición se desataría nuevamente sobre esta tierra.,A maldição seria liberada novamente sobre a terra.,,"Dan zou de vloek weer over dit land ontketend worden, opnieuw",,,,【诅咒】会重新降临这片土地。
+TRIO_FIRST_DIALOGUE_51,"The curse would be unleashed upon this land, again.",La maledizione verrebbe rilasciata di nuovo.,La maldición se desataría nuevamente sobre esta tierra.,A maldição seria liberada novamente sobre esta terra.,,"Dan zou de vloek weer over dit land ontketend worden, opnieuw",,,,【诅咒】会重新降临这片土地。
 TRIO_FIRST_DIALOGUE_52,...!,...!,¡…!,...!,,...!,,,,...！
 TRIO_FIRST_DIALOGUE_53,...,...,...,...,,...,,,,...
 TRIO_FIRST_DIALOGUE_54,"Even if in our hands, such power will eventually be released.","Anche se è nelle nostre mani, prima o poi questo potere si scatenerà.","Incluso si está en nuestras manos, ese poder eventualmente será liberado.","Mesmo que esteja em nossas mãos, esse poder acabará sendo liberado.",,"Zelf in onze handen, zal zo'n kracht uiteindelijk ontketend worden.",,,,即使这力量在我们手中，它最终也会被释放...
@@ -2146,8 +2156,8 @@ De steen kan nooit gewist worden van zijn bestaan.",,,,"没办法。现在是死
 完全没有方法把这石头的存在彻底除掉。"
 TRIO_FIRST_DIALOGUE_60,I see...,Ho capito...,Ya veo…,Sei...,,Ik begrijp het...,,,,这样啊...
 TRIO_FIRST_DIALOGUE_61,"If Dracula's Grace wants to destroy mankind, they will need this.","Se la Grazia di Dracula vuole sterminare gli esseri umani, vorranno sicuramente questa pietra.","Si la Gracia de Drácula quiere destruir a la humanidad, necesitarán esta piedra.","Se a Bênção de Drácula quer destruir a humanidade, eles vão precisar disso.",,"Als Dracula's Gratie de mensheid wilt veroesten, zullen ze dit nodig hebben.",,,,如果【德古拉的恩典】希望毁灭人类，他们可能需要这个东西。
-TRIO_FIRST_DIALOGUE_62,Have you considered the possibility that they know about this stone in particular?,Hai considerato la possibilità che loro sappiano esattamente di questo oggetto?,"¿Haz considerado la posibilidad de que conozcan sobre esta piedra en particular?",Você já considerou a possibilidade de eles saberem especificamente sobre essa pedra?,,Heb je al de mogelijkheid nagegaan dat ze over exact deze steen zouden weten?,,,,你有没有想过他们可能知道这块石头的情况？
-TRIO_FIRST_DIALOGUE_63,"Unfortunately, we had to find out the hard way.",La risposta a questa domanda l'abbiamo dovuta scoprire nel peggiore dei modi.,"Desafortunadamente, tuvimos que descubrirlo por las malas.","Infelizmente, tivemos que descobrir isso do modo mais difícil.",,"Helaas, hadden we het de moeilijke manier moeten leren.",,,,很不凑巧，我们可能得采取最困难的方法了。
+TRIO_FIRST_DIALOGUE_62,Have you considered the possibility that they know about this stone in particular?,Hai considerato la possibilità che loro sappiano esattamente di questo oggetto?,"¿Haz considerado la posibilidad de que conozcan sobre esta piedra en particular?",Você já considerou a possibilidade de eles saberem especificamente sobre essa pedra?,,Heb je al de mogelijkheid nagegaan dat ze over exact deze steen zouden weten?,,,,你有没有想过他们可能知道这块石头的情况？
+TRIO_FIRST_DIALOGUE_63,"Unfortunately, we had to find out the hard way.",La risposta a questa domanda l'abbiamo dovuta scoprire nel peggiore dei modi.,"Desafortunadamente, tuvimos que descubrirlo por las malas.","Infelizmente, tivemos que descobrir isso do modo mais difícil.",,"Helaas, hadden we het de moeilijke manier moeten leren.",,,,很不凑巧，我们可能得采取最困难的方法了。
 TRIO_FIRST_DIALOGUE_64,"We had to abandon our previous home, to settle here.
 We were being hunted.","Abbiamo dovuto abbandonare la nostra vecchia casa, per stabilirci qui.
 Continuavamo ad essere perseguitati.","Tuvimos que abandonar nuestro hogar anterior para establecernos aquí.
@@ -2161,11 +2171,11 @@ TRIO_FIRST_DIALOGUE_67,"Come to think of it, I am sure they will know about our 
 TRIO_FIRST_DIALOGUE_68,...,...,...,...,,...,,,,...
 TRIO_FIRST_DIALOGUE_69,...,...,...,...,,...,,,,...
 TRIO_FIRST_DIALOGUE_70,...,...,...,...,,...,,,,...
-TRIO_FIRST_DIALOGUE_71,"So it seems our goals align again, Hector.","Quindi i nostri obiettivi si intersecano nuovamente, Hector.","Parece que nuestros objetivos se alinean de nuevo, Héctor.","Parece que nossos objetivos estão de acordo, Hector.",,"Dus het ziet ernaar uit dat onze doelen samenkomen, Hector.",,,,看来我们的目的再次一致了，海克特。
+TRIO_FIRST_DIALOGUE_71,"So it seems our goals align again, Hector.","Quindi i nostri obiettivi si intersecano nuovamente, Hector.","Parece que nuestros objetivos se alinean de nuevo, Héctor.","Parece que nossos objetivos estão de acordo novamente, Hector.",,"Dus het ziet ernaar uit dat onze doelen samenkomen, Hector.",,,,看来我们的目的再次一致了，海克特。
 TRIO_FIRST_DIALOGUE_72,"What do you mean, Belmont?","Cosa intendi dire, Belmont?","¿Qué quieres decir, Belmont?","O que quer dizer, Belmont?",,"Wat bedoel je precies, Belmont?",,,,贝尔蒙特，你的意思是？
 TRIO_FIRST_DIALOGUE_73,I mean that this stone is exactly what we need to accomplish this task.,Intendo dire che questa pietra è esattamente ciò che ci serve.,Quiero decir que esta piedra es exactamente lo que necesitamos para realizar esta tarea.,Quero dizer que esta pedra é exatamente o que precisamos para cumprir essa tarefa.,,Ik bedoel dat die steen precies is wat ik nodig heb om mijn taak te voltooien.,,,,我的意思是，这石头正是我们完成这个目标所需要的。
 TRIO_FIRST_DIALOGUE_74,How so?,In che modo?,¿Cómo?,Como assim?,,Hoe dan?,,,,该怎么做呢？
-TRIO_FIRST_DIALOGUE_75,"Since they will be searching for this, we can lure them here and strike them down.","Siccome la staranno sicuramente cercando, potremmo attirarli qui e sconfiggerli.","Como definitivamente la estarán buscando, podemos atraerlos aquí y derrotarlos.","Já que eles estarão procurando por isso, nós podemos atraí-los para cá e atacá-los.",,"Omdat ze hiervoor zullen zoeken, kunnen we hun lokken naar hier en ze neerslaan.",,,,既然他们想要这石头的话，我们可以用它做诱饵，把他们引过来逐一击破。
+TRIO_FIRST_DIALOGUE_75,"Since they will be searching for this, we can lure them here and strike them down.","Siccome la staranno sicuramente cercando, potremmo attirarli qui e sconfiggerli.","Como definitivamente la estarán buscando, podemos atraerlos aquí y derrotarlos.","Já que eles estarão procurando por isso, nós podemos atraí-los para cá e eliminá-los.",,"Omdat ze hiervoor zullen zoeken, kunnen we hun lokken naar hier en ze neerslaan.",,,,既然他们想要这石头的话，我们可以用它做诱饵，把他们引过来逐一击破。
 TRIO_FIRST_DIALOGUE_76,What?,Cosa?,¿Qué?,O quê?,,Wat?,,,,啊？？
 TRIO_FIRST_DIALOGUE_77,I cannot afford Julia to be in danger.,Non posso permettere di mettere in pericolo Julia.,No puedo permitir que Julia corra peligro.,Não colocarei Julia em perigo.,,Ik kan niet Julia in gevaar brengen.,,,,我不能让茱莉亚冒这么大的风险。
 TRIO_FIRST_DIALOGUE_78,"I have already suffered a great tragedy once the same way.
@@ -2175,7 +2185,7 @@ Mi rifiuto di correre il rischio che riaccada!","Ya sufrí una gran tragedia de 
 Eu me recuso a passar por tudo isso novamente!",,"Ik heb al een grote tragedie op dezelfde manier ervaren.
 Ik weiger door al dat opnieuw heen te gaan!",,,,"我已经遭遇过一次像这样的悲剧了。
 我不能让同样的事情重演！"
-TRIO_FIRST_DIALOGUE_79,Then what do you propose we do?,Allora che cosa proponi di fare?,"Entonces ¿qué propones que hagamos?",Então o que você propõe?,,Dan wat stel jij voor dat we doen?,,,,那你该怎么做呢？
+TRIO_FIRST_DIALOGUE_79,Then what do you propose we do?,Allora che cosa proponi di fare?,"Entonces ¿qué propones que hagamos?",Então o que você propõe?,,Dan wat stel jij voor dat we doen?,,,,那你该怎么做呢？
 TRIO_FIRST_DIALOGUE_80,...,...,...,...,,...,,,,...
 TRIO_FIRST_DIALOGUE_81,"We can lure them elsewhere.
 But in doing so, we have to know more about the enemy first.","Potremmo attirarli da un'altra parte.
@@ -2191,7 +2201,7 @@ Lo que quieres hacer es buscar pistas.","Certo.
 Você quer coletar mais pistas primeiro.",,"Ik begrijp het.
 Meer aanwijzingen verzamelen is alles wat je kan doen.",,,,"这样啊。
 你可能要去收集更多情报了。"
-TRIO_FIRST_DIALOGUE_83,"What do you think about that, Julia?","Cosa ne pensi, Julia?","¿Qué opinas de eso, Julia?","O que você acha disso, Julia?",,"Wat denk je daarvan, Julia?",,,,茱莉亚，你怎么看？
+TRIO_FIRST_DIALOGUE_83,"What do you think about that, Julia?","Cosa ne pensi, Julia?","¿Qué opinas de eso, Julia?","O que você acha disso, Julia?",,"Wat denk je daarvan, Julia?",,,,茱莉亚，你怎么看？
 TRIO_FIRST_DIALOGUE_84,"You should be careful, Trevor.
 This recklessness of yours has almost cost you your life.","Dovresti fare attenzione, Trevor.
 Questo tuo modo frettoloso di fare le cose ti è quasi costato la vita.","Deberías tener cuidado, Trevor.
@@ -2207,7 +2217,7 @@ TRIO_FIRST_DIALOGUE_89,"Speaking with a couple of villagers and using my envisio
 TRIO_FIRST_DIALOGUE_90,"I don't exactly know where, but to the north from here, after the temple.","Non so esattamente dove, ma a nord da qui, dopo il tempio.","No sé exactamente dónde, pero al norte de aquí, después del templo.","Não sei exatamente onde, mas fica ao norte daqui, após o templo.",,"Ik weet niet exact waar, maar noord vanuit hier, achter de tempel.",,,,我并不清楚它具体在哪里，但是大概在这里往北走，有一座神庙的后面。
 TRIO_FIRST_DIALOGUE_91,"And to the east, there will be a reunion. Many candles, torches and lamps vanquishing the darkness of an infested manor.","Mentre ad est si terrà un convento.
 Tante candele, torce e lampioni che scacciano le tenebre di una villa infestata.","Y al este, habrá un convento.
-Numerosas velas, antorchas y farolas disipan la oscuridad de una mansión embrujada.","E ao leste, haverá um reencontro. Muitas velas, tochas e lâmpadas dissipando a escuridão de uma mansão infestada.",,"En naar het oosten, daar zal een reunie zijn. Veel kaarsen, fakkels en lampen die de duisternis van het gekwelde landuis overwinnen.",,,,另外在东边，会有一场聚会。无数的蜡烛、火炬和油灯会驱散被妖魔侵扰的庄园的黑暗。
+Numerosas velas, antorchas y farolas disipan la oscuridad de una mansión embrujada.","E ao leste, haverá uma reunião. Muitas velas, tochas e lâmpadas dissipando a escuridão de uma mansão infestada.",,"En naar het oosten, daar zal een reunie zijn. Veel kaarsen, fakkels en lampen die de duisternis van het gekwelde landuis overwinnen.",,,,另外在东边，会有一场聚会。无数的蜡烛、火炬和油灯会驱散被妖魔侵扰的庄园的黑暗。
 TRIO_FIRST_DIALOGUE_92,"I understand.
 Sounds like we have to split up.","D'accordo.
 Credo che dovremo dividerci.","De acuerdo.
@@ -2220,7 +2230,7 @@ TRIO_FIRST_DIALOGUE_94,Then it is settled.,Allora è deciso.,Entonces está deci
 TRIO_FIRST_DIALOGUE_95,"I will depart immediately.
 May good fortune bless your journey, Hector.","Parto subito.
 Che la buona sorte sia dalla tua parte, Hector.","Partiré inmediatamente.
-Que la buena fortuna bendiga tu jornada, Héctor.","Partirei imediatamente.
+Que la buena fortuna bendiga tu jornada, Héctor.","Partirei imediatamente.
 Que a boa sorte abençoe sua jornada, Hector.",,"Ik zal meteen vertrekken.
 Moge goed lot je reis zegenen, Hector",,,,"我先走一步。
 祝你一路顺风，海克特。"
@@ -2234,7 +2244,7 @@ FOUNTAIN_MONOLOGUE_1,"What a beautiful fountain...
 I wish Julia were here to gaze our eyes upon this beauty.","Che splendida fontana...
 Quanto vorrei che Julia fosse qui con me ad ammirarla.","Que fuente tan espléndida…
 Cómo me gustaría que Julia estuviera aquí conmigo para admirarla.","Que fonte mais bela...
-Gostaria que Julia estivesse aqui para apreciarmos esta beleza.",,"Wat een prachtige fontein...
+Queria que Julia estivesse aqui para apreciarmos esta beleza.",,"Wat een prachtige fontein...
 Ik wens dat Julia hier was om haar ogen op deze pracht te richten.",,"Какой красивый фонтан...
 Вот бы Джулия была здесь и мы могли полюбоваться этой красотой.",,"好美的喷泉...
 如果茱莉亚也能看到这美景就好了。"
@@ -2242,10 +2252,11 @@ FOUNTAIN_MONOLOGUE_2,"Although it seems like it's missing some pieces.
 I wonder where I can find them...","Però pare che siano venuti a mancare alcuni pezzi da inserire.
 Forse li posso trovare da qualche parte...","Pero parece que le faltan algunas piezas.
 Quizás pueda encontrarlas en algún sitio...","Mas parece que faltam algumas peças.
-Talvez eu consiga achá-las em algum lugar...",,"Hoewel het lijkt dat er stukjes missen.
+Me pergunto onde posso encontrá-las...",,"Hoewel het lijkt dat er stukjes missen.
 Ik vraag me af waar ik ze kan vinden...",,"Кажется, в нём не хватает некоторых фрагментов.
 Интересно, где я могу их найти?..",,"不过好像它上面缺少了什么东西。
 我不太清楚在哪里能找到它们..."
+,,,,PT-BR revised 2026-12-16,,,,,,
 TUTORIAL_BOX_CONTINUE,[right]Press [[Cross]] to continue.[/right],[right]Premi [[Cross]] per continuare.[/right],[right]Presiona [[Cross]] para continuar.[/right],[right]Pressione [[Cross]] para continuar.[/right],[right]Appuyez sur [[Cross]] pour continuer.[/right],[right]Druk [[Cross]] om verder te gaan.[/right],,[right]Нажмите [[Cross]] чтобы продолжить.[/right],,
 GUARDING,GUARDING,PARARE,GUARDIA,DEFESA,PARER,VERDEDIGEND,,БЛОКИРОВАНИЕ,,防御
 GUARDING_DESC,"By holding [[R1]] down, Hector can block incoming attacks, negating most, if not
@@ -2264,7 +2275,7 @@ la mayoría, si no todo el daño.
 
 Si el daño base del ataque bloqueado es alto, se recibirá un poco de daño por astillado.
 Héctor solo puede bloquear un par de golpes a la vez, después de lo cual su guardia se
-romperá, dejándolo vulnerable.","Ao segurar [[R1]], Hector pode bloquear ataques recebidos,
+romperá, dejándolo vulnerable.","Ao segurar [[R1]], Hector pode bloquear ataques,
 anulando a maior parte, se não todo o dano.
 
 Se o dano base do ataque bloqueado for alto, algum dano residual
@@ -2395,7 +2406,7 @@ infligiendo daño mayor.
 
 Esquiva este tipo de ataque para evitar recibir daño.","Quando um inimigo brilha em vermelho, o ataque que ele vai
 desferir quebrará instantaneamente a guarda de Hector, causando
-dano aumentado.
+dano extra.
 
 Desvie desse tipo de ataque para não sofrer dano.","Quand un ennemi brille en rouge, leur attaque va instantanément briser la garde d'Hector, infligeant plus de dégats.
 
@@ -2481,12 +2492,12 @@ seguirão Hector ao longo de sua jornada.
 
 Eles podem ajudar em batalha com habilidades ofensivas ou
 de suporte e também podem ajudar Hector a
-desvendar alguns caminhos ou tesouros escondidos.
+abrir alguns caminhos ou tesouros escondidos.
 
 Assim como Hector, eles podem ganhar EXP e subir de nível
-para se tornarem mais fortes enquanto estiverem ativos.
+para se tornarem mais fortes enquanto estiverem em campo.
 
-Ao pressionar [[Triangle]] eles usarão suas habilidades especiais.","Les Démons Innocents sont des créatures loyales qui suivent Hector le long de son périple.
+Ao pressionar [[Triangle]], eles usarão suas habilidades especiais.","Les Démons Innocents sont des créatures loyales qui suivent Hector le long de son périple.
 
 Ils peuvent aider en combat via des talents offensifs ou de soutien, et peuvent pointer Hector vers des chemins secrets ou des trésors cachés.
 
@@ -2640,7 +2651,7 @@ especiales, también al desbloquear otra acción.
 
 Revisa la descripción del orbe en la sección de habilidades para más
 información sobre lo que es mejorado.","Orbes são objetos especiais que aprimoram o poder das relíquias de Hector
-sem a necessidade de equipá-las, portanto, coletar uma delas automaticamente
+sem a necessidade de equipá-los, portanto, coletar um deles automaticamente
 aumentará os poderes da respectiva relíquia.
 
 As relíquias são melhoradas aumentando a eficácia de seus movimentos especiais,
@@ -2752,7 +2763,7 @@ intercambiar rápidamente al elegirlas en el inventario de armas mientras
 mueves la palanca derecha en la dirección en la quieras equipar la arma.
 
 Mueve la palanca derecha en la misma dirección de nuevo para sobrescribir
-o remover la arma en esa posición.","No menu Equipar, você pode selecionar as armas para as quais deseja alternar rapidamente escolhendo-as no inventário de Armas e movendo o analógico direito na direção em que deseja equipá-las.
+o remover la arma en esa posición.","No menu Equipar, você pode selecionar as armas entre as quais deseja alternar rapidamente escolhendo-as no inventário de Armas e movendo o analógico direito na direção em que deseja equipá-las.
 
 Mova novamente o analógico direito na mesma direção para substituir ou remover a arma naquela posição.",,"Terwijl je in het uitrusting menu bent, je kan wapens die je wilt selecteren om snel 
 wisselen door ze te kiezen in de Wapens inventaris, 
@@ -2800,7 +2811,7 @@ Tijd stopt terwijl het Wiel opgeroepen is.",,"Зажав кнопку [[L2]], п
 在此之后，松开 [[L2]] 键，选择的武器会被快速装备。
 
 在武器快速切换的转轮图标显示时，游戏的全局时间会停止。"
-RECOVERING_FROM_HARD_LANDING,RECOVERING FROM HARD LANDING,RIPRENDERSI DA DANNI A MEZZ'ARIA,RECUPERACIÓN DE ATERRIZAJE DURO,RECUPERANDO-SE DE UMA ATERRISSAGEM PESADA,,HERSTELLEN VAN EEN HARDE VAL,,ВОССТАНОВЛЕНИЕ ПРИ ЖЁСТКОМ ПРИЗЕМЛЕНИИ,,高处着地后的受身
+RECOVERING_FROM_HARD_LANDING,RECOVERING FROM HARD LANDING,RIPRENDERSI DA DANNI A MEZZ'ARIA,RECUPERACIÓN DE ATERRIZAJE DURO,RECUPERANDO-SE DE UMA QUEDA BRUSCA,,HERSTELLEN VAN EEN HARDE VAL,,ВОССТАНОВЛЕНИЕ ПРИ ЖЁСТКОМ ПРИЗЕМЛЕНИИ,,高处着地后的受身
 RECOVERING_FROM_HARD_LANDING_DESC,"You can quickly recovery from knockdown damage by
 pressing [[L1]] while hard landing.
 
@@ -2813,10 +2824,11 @@ invincibile per un frangente di tempo.","Puedes rápidamente recuperarte golpes 
 presionar [[L1]] durante un aterrizaje duro.
 
 Al hacer esto Héctor esquivará y permanecerá
-invencible por un momento.","Você pode se recuperar rapidamente do dano de queda
-pressionando [[L1]] durante uma aterrissagem pesada.
-Isso fará com que Hector recue e permaneça
-invencível por um curto período de tempo.",,"Je kunt snel herstellen van neerhaal schade door
+invencible por un momento.","Você pode se recuperar rapidamente de um golpe que o derrube
+pressionando [[L1]] durante uma queda brusca.
+
+Ao fazer isso, Hector executará um recuo rápido e
+permanecerá invencível por um curto período de tempo.",,"Je kunt snel herstellen van neerhaal schade door
 [[L1]] te drukken tijdens een harde val.
 
 Als je dat doet zal Hector achteruitschuiven en blijft
@@ -2856,7 +2868,7 @@ causa que todos sus ataques normales inflijan daño de fuego,
 al costo de 3 PM por golpe.
 [color=#ff8080]Esta técnica no funcionará en armas que ya tienen un atributo elemental.[/color]","Este orbe aumenta a força do Laurel de Agni.
 
-As chamas produzidas têm sua vida útil estendida em 100% e o
+As chamas produzidas têm sua duração estendida em 100% e
 o dano aumentado em 10 pontos.
 
 Ao ativar a relíquia, Hector pode usar a [color=yellow]Afinidade com Chamas[/color], que
@@ -2887,3 +2899,4 @@ eigenschap hebben.[/color]",,"Данная сфера увеличивает с�
 
 激活这种魔导器后, 海克特可以拥有 [color=yellow]火系亲和力[/color], 每次攻击消耗3魔力并使得所有攻击都附有火焰属性。
 [color=#ff8080]如果你目前装备的武器自带一种元素属性，则这项技能不会生效。[/color]"
+,,,,PT-BR revised 2026-12-16,,,,,,
