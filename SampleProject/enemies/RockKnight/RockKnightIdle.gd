@@ -12,6 +12,7 @@ func exit():
 	pass
 
 func Update(delta: float):
+	can_turnaround_with_scale()
 	if can_act and player.activated_AI:
 		Transitioned.emit(self, "walking")
 		
