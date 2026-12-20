@@ -229,7 +229,7 @@ func getInventory(type: PickUp.ItemType) -> Array[Dictionary]:
 func _input(event: InputEvent) -> void:
 	const ACTIONS: Array[String] = ["ui_right", "ui_left", "ui_up", "ui_down"]
 	for action in ACTIONS:
-		if event.is_action(action):
+		if event.is_action_pressed(action):
 			if cur_button_held != action:
 				cur_button_held_for = 0
 			cur_button_held = action
