@@ -721,6 +721,11 @@ func forceTurn(new_direction: int) -> void:
 	elif direction == -1:
 		sprite.flip_h = true
 		sprite.hector_hands.flip_h = true
+		
+func forceRun(new_direction: int, duration: float) -> void:
+	HectorRun.forced_run_direction = new_direction
+	HectorRun.force_run_for_seconds = duration
+	transitionToState("run")
 
 func shakeCamera(strength: float = Global.camera.DEFAULT_RANDOM_STRENGTH) -> void:
 	Global.camera.apply_shake(strength)

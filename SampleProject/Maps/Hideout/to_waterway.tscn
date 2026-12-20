@@ -6,6 +6,8 @@
 [ext_resource type="PackedScene" uid="uid://cow3qaei4a10n" path="res://SampleProject/extra_scenes/stage_elements/change_area_trigger.tscn" id="4_dtxwf"]
 [ext_resource type="PackedScene" uid="uid://bajf1t4a5sd2h" path="res://SampleProject/Objects/monastery_entrance.tscn" id="5_peqfr"]
 [ext_resource type="Texture2D" uid="uid://cm67rjq4or1c8" path="res://assets/sprites/Tiles/mountain.png" id="6_rixe3"]
+[ext_resource type="PackedScene" uid="uid://df43umeqy115k" path="res://SampleProject/extra_scenes/stage_elements/dialogue_box_trigger.tscn" id="7_ga4t8"]
+[ext_resource type="Script" uid="uid://w0w8u3cte7vc" path="res://SampleProject/Scripts/Event/before_waterway_event.gd" id="8_dtxwf"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1uv3y"]
 resource_name = "Woods"
@@ -1731,3 +1733,9 @@ scale = Vector2(1.24, 1.24)
 modulate = Color(0.765231, 0.702341, 0.977022, 1)
 tile_map_data = PackedByteArray("AAAAAAAAAAADAD8AADAAAAEAAAADAD4AADAAAAIAAAADAD0AADAAAAMAAAACAD4AADAAAAQAAAADAD8AADAAAAUAAAADAD4AADAAAAYAAAADAD0AADAAAAcAAAACAD4AABAAAAgAAAAAAD4AADAAAAkAAAAAAD0AADA=")
 tile_set = SubResource("TileSet_dtxwf")
+
+[node name="DialogueBoxTrigger" parent="." unique_id=1680409146 instance=ExtResource("7_ga4t8")]
+position = Vector2(480, 8)
+script = ExtResource("8_dtxwf")
+flag_id = 10
+repeat_if_unchecked_dialogue_id = 8
