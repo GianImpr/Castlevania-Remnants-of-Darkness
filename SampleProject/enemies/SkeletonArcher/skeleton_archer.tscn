@@ -223,7 +223,7 @@ script = ExtResource("6_0rk3e")
 sound_effects = Array[ExtResource("7_kht5t")]([SubResource("Resource_p31th"), SubResource("Resource_pnoqs"), SubResource("Resource_1rnnx")])
 metadata/_custom_type_script = "uid://c8movixc3pc7b"
 
-[node name="SkeletonArcher" type="CharacterBody2D" unique_id=551919217 node_paths=PackedStringArray("vision", "sprite", "hitbox", "stats", "damage_popup", "iframe_timer", "hitbox_iframe")]
+[node name="SkeletonArcher" type="CharacterBody2D" unique_id=551919217 node_paths=PackedStringArray("vision", "sprite", "hitbox", "stats", "damage_popup", "iframe_timer", "hitbox_iframe", "visibility_notifier")]
 scale = Vector2(2, 2)
 collision_layer = 4
 script = ExtResource("1_qwjf7")
@@ -235,6 +235,7 @@ stats = NodePath("EnemyStats")
 damage_popup = NodePath("DamagePopup")
 iframe_timer = NodePath("Iframe")
 hitbox_iframe = NodePath("HitboxArea")
+visibility_notifier = NodePath("VisibleOnScreenNotifier2D")
 metadata/_custom_type_script = "uid://jpd31rlnmjom"
 
 [node name="EnemyStats" type="Node" parent="." unique_id=717925095]
@@ -334,3 +335,6 @@ damage_node = ExtResource("19_yqert")
 metadata/_custom_type_script = "uid://d0ffw2f0aswn"
 
 [node name="Iframe" type="Timer" parent="." unique_id=2095775296]
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=890268894]
+rect = Rect2(-10, -17.5, 20, 49)
