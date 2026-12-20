@@ -123,11 +123,11 @@ func equipItem(slot: String, item: Variant, compendium: Variant, inventory: Vari
 	var current_slot: int = stats.equipment[slot]
 	if slot == stats.EQUIPMENT_SLOTS.WEAPON:
 		updateProperties(item)
+		updateWeaponSprite(item)
 	elif slot == stats.EQUIPMENT_SLOTS.RELIC:
 		turnOffRelic()
 	updateNewStats(item, getEquipFromCompendium(stats.equipment[slot]-1, compendium), ["STR", "CON", "INT", "RES", "SYN", "LCK", "ATK", "DEF"])
 	updateStats(["ATK", "DEF", "STR", "CON", "INT", "RES", "SYN", "LCK"], labels.SubStatValues)
-	updateWeaponSprite(item)
 	if item == null:
 		if current_slot > 0:
 			player.addItem(current_slot, inventory)
