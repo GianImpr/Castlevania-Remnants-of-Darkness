@@ -7,6 +7,7 @@ class_name Water
 @export var collision: CollisionShape2D
 @export var water_sprite: Sprite2D
 @export var apply_extra_gravity: bool
+@export var detection: Area2D
 @export var drowning_detection: Area2D
 @export var allow_drowning: bool = false
 
@@ -17,13 +18,13 @@ const SMALL_SPLASH_TIME_INTERVAL: float = 0.12
 const VELOCITY_FOR_BIG_SPLASH: float = 500
 const SPLASH_SPAWN_OFFSET: float = 30
 const SPLASH_SIZE: float = 60
+const ACTIVATE_WATER_COLLISION_AFTER_SECONDS: float = 0.1
 
 func _ready() -> void:
 	excluded_bodies.clear()
 	track_bodies.clear()
 	drowning_detection.position.y /= drowning_detection.global_scale.y
-	if allow_drowning:
-		drowning_detection.set_deferred("monitoring", true)
+	get_tree().create_timer(ACTIVATE_WATER_COLLISION_AFTER_SECONDS, false).timeout.connect(activateCollision)
 
 func _process(delta: float) -> void:
 	for body: CharacterBody2D in track_bodies:
@@ -108,3 +109,7 @@ func _on_drowning_entered(body: Node2D) -> void:
 	
 func _on_drowning_exited(body: Node2D) -> void:
 	body.stopDrowning()
+
+func activateCollision() -> void:
+	drowning_detection.set_deferred("monitoring",  allow_drowning)
+	detection.set_deferred("monitoring", true)
