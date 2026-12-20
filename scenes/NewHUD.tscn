@@ -20,15 +20,16 @@
 [ext_resource type="Texture2D" uid="uid://cee1lifjtuv01" path="res://assets/sprites/HUD/Numbers/5.png" id="16_pivd7"]
 [ext_resource type="Texture2D" uid="uid://d3gn4yx3xx5wp" path="res://assets/sprites/HUD/Numbers/0.png" id="17_xgc1p"]
 [ext_resource type="Texture2D" uid="uid://daodjdlqn0p18" path="res://assets/sprites/HUD/Numbers/Of.png" id="18_frmgq"]
-[ext_resource type="Texture2D" uid="uid://c0v7wyhaqckvw" path="res://assets/sprites/HUD/InGameHUD/BossBodyBar.png" id="19_hlm7p"]
 [ext_resource type="Texture2D" uid="uid://crpj6jji4wng1" path="res://assets/sprites/HUD/InGameHUD/New/Numbers/5.png" id="19_tnaqy"]
 [ext_resource type="Script" uid="uid://dqt500baarbqv" path="res://SampleProject/Scripts/System/BossBar.gd" id="20_oxp7a"]
 [ext_resource type="Texture2D" uid="uid://dl2nna3olk4uc" path="res://assets/sprites/HUD/InGameHUD/New/Numbers/0.png" id="20_ulm54"]
 [ext_resource type="Texture2D" uid="uid://eqrphxjgkwgm" path="res://assets/sprites/HUD/InGameHUD/BossDamage.png" id="21_ludcq"]
 [ext_resource type="Texture2D" uid="uid://dxvme5jenvhxc" path="res://assets/sprites/HUD/InGameHUD/BossBar1.png" id="22_805sf"]
 [ext_resource type="Texture2D" uid="uid://bb6kgjvn6w2gp" path="res://assets/sprites/HUD/InGameHUD/BossBar2.png" id="23_kgt85"]
+[ext_resource type="Texture2D" uid="uid://dtybm83nnq1rc" path="res://assets/sprites/HUD/InGameHUD/miniboss_HUD_body.png" id="23_oxp7a"]
 [ext_resource type="Texture2D" uid="uid://dd52qcdtnoxpb" path="res://assets/sprites/HUD/InGameHUD/boss_HUD_body.png" id="28_xgc1p"]
 [ext_resource type="Texture2D" uid="uid://bfin6nu0lo4p5" path="res://assets/sprites/HUD/InGameHUD/boss_HUD_divisions.png" id="29_frmgq"]
+[ext_resource type="Texture2D" uid="uid://dg5da0e7vnqsh" path="res://assets/sprites/HUD/InGameHUD/miniboss_HUD_divisions.png" id="29_ludcq"]
 [ext_resource type="FontFile" uid="uid://cm6bf6lrkmmyh" path="res://assets/sprites/Font/McMillenBold.ttf" id="29_xgi8v"]
 [ext_resource type="FontFile" uid="uid://bkqeydh4cq86s" path="res://assets/sprites/Font/McMillen.ttf" id="30_3c8kx"]
 [ext_resource type="Texture2D" uid="uid://ch028hrysokkd" path="res://assets/sprites/HUD/Gold/GoldLow.png" id="30_xgc1p"]
@@ -282,7 +283,491 @@ _data = {
 &"level_up": SubResource("Animation_mtov5")
 }
 
+[sub_resource type="Theme" id="Theme_tw6rl"]
+default_font = ExtResource("30_3c8kx")
+
 [sub_resource type="Animation" id="Animation_uaod1"]
+resource_name = "RESET"
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("LeftBar/YellowBar:value")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [500.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("LeftBar/BlueBar:value")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [340.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(155, 450)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("..:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("LeftBar/DamageYellow:value")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [500.0]
+}
+
+[sub_resource type="Animation" id="Animation_7hxd4"]
+resource_name = "initialize"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("LeftBar/YellowBar:value")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 500.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("LeftBar/BlueBar:value")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1, 2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 0.0, 500.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(155, 450)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("..:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("LeftBar/DamageYellow:value")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [0.0, 500.0]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("LeftBar/BlueBar:value")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("LeftBar/DamageBlue:value")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 1, 2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 0.0, 500.0]
+}
+
+[sub_resource type="Animation" id="Animation_s2yj0"]
+resource_name = "shake"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0333333, 0.0666667, 0.1, 0.133333, 0.166667, 0.2, 0.233333, 0.266667, 0.3, 0.333333, 0.366667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(155, 450), Vector2(155, 455), Vector2(155, 445), Vector2(155, 454), Vector2(155, 446), Vector2(155, 453), Vector2(155, 447), Vector2(155, 452), Vector2(155, 448), Vector2(155, 451), Vector2(155, 449), Vector2(155, 450)]
+}
+
+[sub_resource type="Animation" id="Animation_k32vc"]
+resource_name = "vanish"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(155, 450), Vector2(155, 460)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("..:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_oxp7a"]
+_data = {
+&"RESET": SubResource("Animation_uaod1"),
+&"initialize": SubResource("Animation_7hxd4"),
+&"shake": SubResource("Animation_s2yj0"),
+&"vanish": SubResource("Animation_k32vc")
+}
+
+[sub_resource type="Animation" id="Animation_6x20f"]
+resource_name = "RESET"
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("RightBar/YellowBar:value")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [500.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("RightBar/BlueBar:value")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [340.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(155, 450)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("..:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("LeftBar/DamageYellow:value")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [500.0]
+}
+
+[sub_resource type="Animation" id="Animation_fpel4"]
+resource_name = "initialize"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("RightBar/YellowBar:value")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 500.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("RightBar/BlueBar:value")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1, 2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 0.0, 500.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(155, 450)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("..:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("RightBar/DamageYellow:value")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [0.0, 500.0]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("RightBar/BlueBar:value")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("RightBar/DamageBlue:value")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 1, 2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 0.0, 500.0]
+}
+
+[sub_resource type="Animation" id="Animation_tqid7"]
+resource_name = "shake"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0333333, 0.0666667, 0.1, 0.133333, 0.166667, 0.2, 0.233333, 0.266667, 0.3, 0.333333, 0.366667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(155, 450), Vector2(155, 455), Vector2(155, 445), Vector2(155, 454), Vector2(155, 446), Vector2(155, 453), Vector2(155, 447), Vector2(155, 452), Vector2(155, 448), Vector2(155, 451), Vector2(155, 449), Vector2(155, 450)]
+}
+
+[sub_resource type="Animation" id="Animation_hhlh7"]
+resource_name = "vanish"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(155, 450), Vector2(155, 460)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("..:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_d8sfw"]
+_data = {
+&"RESET": SubResource("Animation_6x20f"),
+&"initialize": SubResource("Animation_fpel4"),
+&"shake": SubResource("Animation_tqid7"),
+&"vanish": SubResource("Animation_hhlh7")
+}
+
+[sub_resource type="Animation" id="Animation_805sf"]
+resource_name = "RESET"
 length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -356,20 +841,8 @@ tracks/5/keys = {
 "update": 0,
 "values": [500.0]
 }
-tracks/6/type = "value"
-tracks/6/imported = false
-tracks/6/enabled = true
-tracks/6/path = NodePath("DamageBlue:value")
-tracks/6/interp = 1
-tracks/6/loop_wrap = true
-tracks/6/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [500.0]
-}
 
-[sub_resource type="Animation" id="Animation_7hxd4"]
+[sub_resource type="Animation" id="Animation_kgt85"]
 resource_name = "initialize"
 length = 2.0
 tracks/0/type = "value"
@@ -463,13 +936,13 @@ tracks/7/path = NodePath("DamageBlue:value")
 tracks/7/interp = 1
 tracks/7/loop_wrap = true
 tracks/7/keys = {
-"times": PackedFloat32Array(0, 2),
-"transitions": PackedFloat32Array(1, 1),
-"update": 1,
-"values": [0.0, 500.0]
+"times": PackedFloat32Array(0, 1, 2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 0.0, 500.0]
 }
 
-[sub_resource type="Animation" id="Animation_s2yj0"]
+[sub_resource type="Animation" id="Animation_5rra8"]
 resource_name = "shake"
 length = 0.4
 tracks/0/type = "value"
@@ -485,7 +958,7 @@ tracks/0/keys = {
 "values": [Vector2(155, 450), Vector2(155, 455), Vector2(155, 445), Vector2(155, 454), Vector2(155, 446), Vector2(155, 453), Vector2(155, 447), Vector2(155, 452), Vector2(155, 448), Vector2(155, 451), Vector2(155, 449), Vector2(155, 450)]
 }
 
-[sub_resource type="Animation" id="Animation_k32vc"]
+[sub_resource type="Animation" id="Animation_225ch"]
 resource_name = "vanish"
 length = 0.2
 tracks/0/type = "value"
@@ -525,16 +998,13 @@ tracks/2/keys = {
 "values": [true, false]
 }
 
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_q6yu7"]
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_5rra8"]
 _data = {
-&"RESET": SubResource("Animation_uaod1"),
-&"initialize": SubResource("Animation_7hxd4"),
-&"shake": SubResource("Animation_s2yj0"),
-&"vanish": SubResource("Animation_k32vc")
+&"RESET": SubResource("Animation_805sf"),
+&"initialize": SubResource("Animation_kgt85"),
+&"shake": SubResource("Animation_5rra8"),
+&"vanish": SubResource("Animation_225ch")
 }
-
-[sub_resource type="Theme" id="Theme_tw6rl"]
-default_font = ExtResource("30_3c8kx")
 
 [sub_resource type="Animation" id="Animation_hlm7p"]
 length = 0.001
@@ -994,72 +1464,185 @@ custom_minimum_size = Vector2(5, 8)
 layout_mode = 2
 texture = ExtResource("20_ulm54")
 
-[node name="BossBar" type="TextureRect" parent="." unique_id=1355017553 node_paths=PackedStringArray("animation", "yellow_bar", "blue_bar", "yellow_damage", "blue_damage", "damage_display_duration", "label", "orb_animation")]
+[node name="DoubleBossBar" type="Control" parent="." unique_id=122633557]
+visible = false
+anchors_preset = 0
+offset_left = -66.0
+offset_top = -41.0
+offset_right = -66.0
+offset_bottom = -33.0
+
+[node name="Body" type="TextureRect" parent="DoubleBossBar" unique_id=1355017553]
 layout_mode = 1
 offset_left = 155.0
 offset_top = 450.0
-offset_right = 350.00006
-offset_bottom = 453.0
-scale = Vector2(2.8, 2.8)
+offset_right = 513.0
+offset_bottom = 488.0
+scale = Vector2(1.8, 1.8)
 pivot_offset = Vector2(-11, 0)
-texture = ExtResource("19_hlm7p")
+texture = ExtResource("23_oxp7a")
+
+[node name="LeftBar" type="Control" parent="DoubleBossBar/Body" unique_id=1983612362 node_paths=PackedStringArray("animation", "yellow_bar", "blue_bar", "yellow_damage", "blue_damage", "damage_display_duration", "label", "twin_boss_bar")]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
 script = ExtResource("20_oxp7a")
 animation = NodePath("AnimationPlayer")
-yellow_bar = NodePath("BossBar1")
-blue_bar = NodePath("BossBar2")
+yellow_bar = NodePath("YellowBar")
+blue_bar = NodePath("BlueBar")
 yellow_damage = NodePath("DamageYellow")
 blue_damage = NodePath("DamageBlue")
 damage_display_duration = NodePath("Damage_display")
-label = NodePath("../Control/BossBar2/BossName")
-orb_animation = NodePath("../Control/BossBar2/OrbAnimation")
+label = NodePath("BossName")
+twin_boss_bar = NodePath("../RightBar")
 
-[node name="DamageYellow" type="TextureProgressBar" parent="BossBar" unique_id=838716842]
+[node name="DamageYellow" type="TextureProgressBar" parent="DoubleBossBar/Body/LeftBar" unique_id=838716842]
 layout_mode = 0
-offset_left = 4.0
-offset_right = 193.0
-offset_bottom = 3.0
+offset_left = 12.0
+offset_top = 15.999985
+offset_right = 158.0
+offset_bottom = 21.999985
 max_value = 500.0
 value = 500.0
+fill_mode = 1
 nine_patch_stretch = true
 texture_progress = ExtResource("21_ludcq")
 
-[node name="BossBar1" type="TextureProgressBar" parent="BossBar" unique_id=567700123]
+[node name="YellowBar" type="TextureProgressBar" parent="DoubleBossBar/Body/LeftBar" unique_id=1773405525]
 layout_mode = 0
-offset_left = 4.0
-offset_right = 193.0
-offset_bottom = 3.0
+offset_left = 12.0
+offset_top = 15.999985
+offset_right = 158.0
+offset_bottom = 21.999985
+max_value = 500.0
+value = 500.0
+fill_mode = 1
+nine_patch_stretch = true
+texture_progress = ExtResource("22_805sf")
+
+[node name="DamageBlue" type="TextureProgressBar" parent="DoubleBossBar/Body/LeftBar" unique_id=1737043466]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 15.999985
+offset_right = 158.0
+offset_bottom = 21.999985
+max_value = 500.0
+fill_mode = 1
+nine_patch_stretch = true
+texture_progress = ExtResource("21_ludcq")
+
+[node name="BlueBar" type="TextureProgressBar" parent="DoubleBossBar/Body/LeftBar" unique_id=606093960]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 15.999985
+offset_right = 158.0
+offset_bottom = 21.999985
+max_value = 500.0
+value = 340.0
+fill_mode = 1
+nine_patch_stretch = true
+texture_progress = ExtResource("23_kgt85")
+
+[node name="BossName" type="Label" parent="DoubleBossBar/Body/LeftBar" unique_id=1490893018]
+layout_mode = 0
+offset_left = -34.333347
+offset_top = 23.888885
+offset_right = 165.66667
+offset_bottom = 46.888885
+theme = SubResource("Theme_tw6rl")
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+horizontal_alignment = 2
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="DoubleBossBar/Body/LeftBar" unique_id=728341335]
+root_node = NodePath("../..")
+libraries/ = SubResource("AnimationLibrary_oxp7a")
+
+[node name="Damage_display" type="Timer" parent="DoubleBossBar/Body/LeftBar" unique_id=400472714]
+one_shot = true
+
+[node name="RightBar" type="Control" parent="DoubleBossBar/Body" unique_id=86198305 node_paths=PackedStringArray("animation", "yellow_bar", "blue_bar", "yellow_damage", "blue_damage", "damage_display_duration", "label", "twin_boss_bar")]
+anchors_preset = 0
+offset_left = 155.0
+offset_top = 450.0
+offset_right = 195.0
+offset_bottom = 490.0
+script = ExtResource("20_oxp7a")
+animation = NodePath("AnimationPlayer")
+yellow_bar = NodePath("YellowBar")
+blue_bar = NodePath("BlueBar")
+yellow_damage = NodePath("DamageYellow")
+blue_damage = NodePath("DamageBlue")
+damage_display_duration = NodePath("Damage_display")
+label = NodePath("BossName")
+twin_boss_bar = NodePath("../LeftBar")
+
+[node name="DamageYellow" type="TextureProgressBar" parent="DoubleBossBar/Body/RightBar" unique_id=1050244328]
+layout_mode = 0
+offset_left = 45.00003
+offset_top = -433.8889
+offset_right = 191.00003
+offset_bottom = -427.8889
+max_value = 500.0
+nine_patch_stretch = true
+texture_progress = ExtResource("21_ludcq")
+
+[node name="YellowBar" type="TextureProgressBar" parent="DoubleBossBar/Body/RightBar" unique_id=318425923]
+layout_mode = 0
+offset_left = 45.00003
+offset_top = -433.8889
+offset_right = 191.00003
+offset_bottom = -427.8889
 max_value = 500.0
 value = 500.0
 nine_patch_stretch = true
 texture_progress = ExtResource("22_805sf")
 
-[node name="DamageBlue" type="TextureProgressBar" parent="BossBar" unique_id=606971157]
+[node name="DamageBlue" type="TextureProgressBar" parent="DoubleBossBar/Body/RightBar" unique_id=1306071851]
 layout_mode = 0
-offset_left = 4.0
-offset_right = 193.0
-offset_bottom = 3.0
+offset_left = 45.111115
+offset_top = -433.88892
+offset_right = 191.11111
+offset_bottom = -427.88892
 max_value = 500.0
-value = 500.0
 nine_patch_stretch = true
 texture_progress = ExtResource("21_ludcq")
 
-[node name="BossBar2" type="TextureProgressBar" parent="BossBar" unique_id=320241400]
+[node name="BlueBar" type="TextureProgressBar" parent="DoubleBossBar/Body/RightBar" unique_id=1735442398]
 layout_mode = 0
-offset_left = 4.0
-offset_right = 193.0
-offset_bottom = 3.0
+offset_left = 45.00003
+offset_top = -433.8889
+offset_right = 191.00003
+offset_bottom = -427.8889
 max_value = 500.0
 value = 340.0
 nine_patch_stretch = true
 texture_progress = ExtResource("23_kgt85")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="BossBar" unique_id=728341335]
-libraries/ = SubResource("AnimationLibrary_q6yu7")
+[node name="BossName" type="Label" parent="DoubleBossBar/Body/RightBar" unique_id=678628505]
+layout_mode = 0
+offset_left = 37.88887
+offset_top = -425.5556
+offset_right = 237.88893
+offset_bottom = -402.5556
+theme = SubResource("Theme_tw6rl")
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
 
-[node name="Damage_display" type="Timer" parent="BossBar" unique_id=400472714]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="DoubleBossBar/Body/RightBar" unique_id=984827938]
+root_node = NodePath("../..")
+libraries/ = SubResource("AnimationLibrary_d8sfw")
+
+[node name="Damage_display" type="Timer" parent="DoubleBossBar/Body/RightBar" unique_id=1218214270]
 one_shot = true
 
-[node name="Control" type="Control" parent="." unique_id=1550731539]
+[node name="Dividers" type="TextureRect" parent="DoubleBossBar/Body" unique_id=28005580]
+layout_mode = 0
+offset_right = 358.0
+offset_bottom = 38.0
+texture = ExtResource("29_ludcq")
+
+[node name="SingleBossBar" type="Control" parent="." unique_id=1550731539]
 top_level = true
 anchors_preset = 0
 offset_left = -13.0
@@ -1067,7 +1650,7 @@ offset_top = -32.0
 offset_right = 27.0
 offset_bottom = 8.0
 
-[node name="BossBar2" type="TextureRect" parent="Control" unique_id=1377359772 node_paths=PackedStringArray("animation", "yellow_bar", "blue_bar", "yellow_damage", "blue_damage", "damage_display_duration", "label", "orb_animation")]
+[node name="Body" type="TextureRect" parent="SingleBossBar" unique_id=1377359772 node_paths=PackedStringArray("animation", "yellow_bar", "blue_bar", "yellow_damage", "blue_damage", "damage_display_duration", "label", "orb_animation", "twin_left_bar", "twin_right_bar")]
 layout_mode = 1
 offset_left = 155.0
 offset_top = 450.0
@@ -1084,8 +1667,11 @@ blue_damage = NodePath("DamageBlue")
 damage_display_duration = NodePath("Damage_display")
 label = NodePath("BossName")
 orb_animation = NodePath("OrbAnimation")
+twin_left_bar = NodePath("../../DoubleBossBar/Body/LeftBar")
+twin_right_bar = NodePath("../../DoubleBossBar/Body/RightBar")
+is_single_bar = true
 
-[node name="DamageYellow" type="TextureProgressBar" parent="Control/BossBar2" unique_id=643677277]
+[node name="DamageYellow" type="TextureProgressBar" parent="SingleBossBar/Body" unique_id=643677277]
 layout_mode = 0
 offset_left = 12.0
 offset_top = 14.0
@@ -1097,7 +1683,7 @@ fill_mode = 1
 nine_patch_stretch = true
 texture_progress = ExtResource("21_ludcq")
 
-[node name="YellowBar" type="TextureProgressBar" parent="Control/BossBar2" unique_id=1121535237]
+[node name="YellowBar" type="TextureProgressBar" parent="SingleBossBar/Body" unique_id=1121535237]
 layout_mode = 0
 offset_left = 12.0
 offset_top = 14.0
@@ -1109,7 +1695,7 @@ fill_mode = 1
 nine_patch_stretch = true
 texture_progress = ExtResource("22_805sf")
 
-[node name="DamageBlue" type="TextureProgressBar" parent="Control/BossBar2" unique_id=1854766262]
+[node name="DamageBlue" type="TextureProgressBar" parent="SingleBossBar/Body" unique_id=1854766262]
 layout_mode = 0
 offset_left = 12.0
 offset_top = 14.0
@@ -1121,7 +1707,7 @@ fill_mode = 1
 nine_patch_stretch = true
 texture_progress = ExtResource("21_ludcq")
 
-[node name="BlueBar" type="TextureProgressBar" parent="Control/BossBar2" unique_id=1546101014]
+[node name="BlueBar" type="TextureProgressBar" parent="SingleBossBar/Body" unique_id=1546101014]
 layout_mode = 0
 offset_left = 12.0
 offset_top = 14.0
@@ -1133,19 +1719,19 @@ fill_mode = 1
 nine_patch_stretch = true
 texture_progress = ExtResource("23_kgt85")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Control/BossBar2" unique_id=246214852]
-libraries/ = SubResource("AnimationLibrary_q6yu7")
+[node name="AnimationPlayer" type="AnimationPlayer" parent="SingleBossBar/Body" unique_id=815346359]
+libraries/ = SubResource("AnimationLibrary_5rra8")
 
-[node name="Damage_display" type="Timer" parent="Control/BossBar2" unique_id=34029390]
+[node name="Damage_display" type="Timer" parent="SingleBossBar/Body" unique_id=34029390]
 one_shot = true
 
-[node name="BarSeparator" type="TextureRect" parent="Control/BossBar2" unique_id=1902650957]
+[node name="BarSeparator" type="TextureRect" parent="SingleBossBar/Body" unique_id=1902650957]
 layout_mode = 0
 offset_right = 346.0
 offset_bottom = 34.0
 texture = ExtResource("29_frmgq")
 
-[node name="BossName" type="Label" parent="Control/BossBar2" unique_id=1689206938]
+[node name="BossName" type="Label" parent="SingleBossBar/Body" unique_id=1689206938]
 layout_mode = 0
 offset_left = 108.8889
 offset_top = 20.0
@@ -1156,10 +1742,10 @@ theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 4
 horizontal_alignment = 2
 
-[node name="OrbAnimation" type="AnimationPlayer" parent="Control/BossBar2" unique_id=1858707104]
+[node name="OrbAnimation" type="AnimationPlayer" parent="SingleBossBar/Body" unique_id=1858707104]
 libraries/ = SubResource("AnimationLibrary_ludcq")
 
-[node name="Orb" type="TextureRect" parent="Control/BossBar2" unique_id=1958368625]
+[node name="Orb" type="TextureRect" parent="SingleBossBar/Body" unique_id=1958368625]
 layout_mode = 0
 offset_left = 321.6667
 offset_top = 6.1111116
@@ -1255,5 +1841,6 @@ scale = Vector2(2, 2)
 texture = ExtResource("31_frmgq")
 stretch_mode = 3
 
-[connection signal="timeout" from="BossBar/Damage_display" to="BossBar" method="_on_damage_display_timeout"]
-[connection signal="timeout" from="Control/BossBar2/Damage_display" to="Control/BossBar2" method="_on_damage_display_timeout"]
+[connection signal="timeout" from="DoubleBossBar/Body/LeftBar/Damage_display" to="DoubleBossBar/Body/LeftBar" method="_on_damage_display_timeout"]
+[connection signal="timeout" from="DoubleBossBar/Body/RightBar/Damage_display" to="DoubleBossBar/Body/RightBar" method="_on_damage_display_timeout"]
+[connection signal="timeout" from="SingleBossBar/Body/Damage_display" to="SingleBossBar/Body" method="_on_damage_display_timeout"]

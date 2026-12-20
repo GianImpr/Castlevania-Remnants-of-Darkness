@@ -1,10 +1,14 @@
-extends TextureRect
+extends Control
 class_name BossBar
 @export var animation: AnimationPlayer
 var enemy: Enemy:
 	set(value):
 		enemy = value
-		prepareBar(enemy)
+		await get_tree().create_timer(0.01).timeout
+		if is_single_bar and twin_right_bar.enemy != null:
+			twin_left_bar.enemy = value
+		else:
+			prepareBar(enemy)
 		
 @export var yellow_bar: TextureProgressBar
 @export var blue_bar: TextureProgressBar
@@ -13,37 +17,45 @@ var enemy: Enemy:
 @export var damage_display_duration: Timer
 @export var label: Label
 @export var orb_animation: AnimationPlayer
+@export var twin_boss_bar: BossBar
+@export var twin_left_bar: BossBar
+@export var twin_right_bar: BossBar
+@export var is_single_bar: bool
 var displayed_HP: int = 0
 var displayed_MHP: int = 1
 var damage_deplete_tween: Tween
 
 func _ready():
-	visible = false
-	Global.boss_bar = self
+	if is_single_bar:
+		visible = false
+		Global.boss_bar = self
 	
 func prepareBar(body: Enemy):
 	displayed_HP = body.stats.HP
 	displayed_MHP = body.stats.HP
 	label.text = body.stats.enemy_name
 	animation.play("initialize")
-	orb_animation.play("pulse_slow")
+	if orb_animation != null:
+		orb_animation.play("pulse_slow")
 	
 func _process(delta: float) -> void:
-	if enemy == null and visible:
+	if enemy == null and ((visible and is_single_bar) or (not is_single_bar and twin_boss_bar.enemy == null and get_parent().get_parent().visible)):
 		animation.play("vanish")
 		await animation.animation_finished
-		orb_animation.stop()
+		if orb_animation != null:
+			orb_animation.stop()
 	if enemy == null:
 		return
 	if displayed_HP > enemy.stats.HP:
 		displayed_HP = enemy.stats.HP
 		if animation.current_animation == "initialize":
+			await get_tree().create_timer(0.1).timeout
 			yellow_damage.value = 500
 			blue_damage.value = 500
 		animation.play("shake")
 		damage_display_duration.start()
 		updateBar()
-		if enemy.stats.HP <= displayed_MHP/2:
+		if enemy.stats.HP <= displayed_MHP/2 and orb_animation != null:
 			orb_animation.play("pulse_fast")
 		
 func updateBar():

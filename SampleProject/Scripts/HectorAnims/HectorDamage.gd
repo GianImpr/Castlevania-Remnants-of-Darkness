@@ -21,7 +21,7 @@ func Update(delta: float):
 	pass
 	
 func Physics_Update(delta: float):
-	if not animation.is_playing():
+	if not animation.is_playing() or animation.current_animation == "idle":
 		Transitioned.emit(self, "idle")
 		player.is_hurt = false
 	

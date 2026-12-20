@@ -16,7 +16,7 @@ func enter():
 	remove_momentum()
 	
 func exit():
-	pass
+	spinning_spear.visible = false
 
 func Update(delta: float):
 	pass

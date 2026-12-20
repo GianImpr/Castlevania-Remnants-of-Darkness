@@ -106,7 +106,10 @@ func _on_area_2d_area_entered(area: Area2D) -> void:
 	if type == ItemType.ITEM:
 		sound.play_sound_effect_from_library("item")
 		item_type = ItemBox.Type.BLUE
-		Global.item_box.addEntry(item_name, item_type, item_icon)
+		if (item_entry as Item).type == Item.Type.COLLECTIBLE or (item_entry as Item).type == Item.Type.RARE:
+			Global.full_item_box.activate((item_type as FullItemBox.Type), item_name, item_description, item_icon)
+		else:
+			Global.item_box.addEntry(item_name, item_type, item_icon)
 	elif type == ItemType.SKILL or type == ItemType.ARTIFACT or type == ItemType.RELIC:
 		if type == ItemType.SKILL:
 			item_type = ItemBox.Type.ORANGE

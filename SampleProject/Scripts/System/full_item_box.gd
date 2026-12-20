@@ -52,7 +52,7 @@ func _setBoxColor(type: Type) -> void:
 
 func _setBoxText(item_name: String, item_description: String) -> void:
 	label.text = item_name
-	description.text = item_description
+	description.new_text = item_description
 	
 func _setBoxIcon(item_icon: Texture2D) -> void:
 	icon.texture = item_icon

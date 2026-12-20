@@ -124,8 +124,8 @@ func _spawnEnemy():
 		enemy_node.process_mode = Node.PROCESS_MODE_INHERIT
 		if enemy_node.boss and Global.HUD.boss_bar.enemy == null:
 			Global.HUD.boss_bar.enemy = enemy_node
-		elif enemy_node.boss and Global.HUD.boss_bar_2.enemy == null:
-			Global.HUD.boss_bar_2.enemy = enemy_node
+		elif enemy_node.boss and Global.HUD.boss_bar.twin_right_bar.enemy == null:
+			Global.HUD.boss_bar.twin_right_bar.enemy = enemy_node
 
 func deleteIfNoRespawn():
 	if not respawn:

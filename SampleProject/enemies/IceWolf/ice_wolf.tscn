@@ -31,6 +31,7 @@
 [ext_resource type="PackedScene" uid="uid://bwxpjqoms6wep" path="res://SampleProject/enemies/IceWolf/ice_wolf_dead.tscn" id="29_pwn5w"]
 [ext_resource type="AudioStream" uid="uid://ykbxupe7sfkc" path="res://assets/sounds/Enemies/RockKnight/RockKnightBodyPartExploding.ogg" id="30_gdm3s"]
 [ext_resource type="Texture2D" uid="uid://c3h6ipibtk2sk" path="res://assets/sprites/Effects/Agony.png" id="31_f6i7g"]
+[ext_resource type="Texture2D" uid="uid://d023thxmvubm1" path="res://assets/sprites/Enemies/IceWolf/Icicle_Tackle.png" id="32_xy6lo"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xdyqg"]
 size = Vector2(244.25, 51.75)
@@ -190,6 +191,18 @@ tracks/10/keys = {
 "update": 1,
 "values": [false]
 }
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Icicle:modulate")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 0)]
+}
 
 [sub_resource type="Animation" id="Animation_e6vqe"]
 resource_name = "charge"
@@ -246,6 +259,18 @@ tracks/2/keys = {
 "transitions": PackedFloat32Array(1, 1),
 "update": 1,
 "values": [true, false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Icicle:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.35, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0.76, 0.76, 0.76, 0.24313726), Color(0.76, 0.76, 0.76, 0.24313726), Color(0, 0, 0, 0)]
 }
 
 [sub_resource type="Animation" id="Animation_nwlxc"]
@@ -1097,3 +1122,8 @@ region_rect = Rect2(0, 0, 40, 50)
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Agony/TextureRect/Agony" unique_id=1292974483]
 libraries/ = SubResource("AnimationLibrary_tc1a8")
 autoplay = &"agony"
+
+[node name="Icicle" type="Sprite2D" parent="." unique_id=394461911]
+modulate = Color(0, 0, 0, 0)
+position = Vector2(5, -8)
+texture = ExtResource("32_xy6lo")
