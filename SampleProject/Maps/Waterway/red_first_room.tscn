@@ -11,6 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://drs0b6varamj6" path="res://SampleProject/enemies/FrozenShade/frozen_shade.tscn" id="7_sakvb"]
 [ext_resource type="PackedScene" uid="uid://fj3r8us6fctg" path="res://SampleProject/extra_scenes/stage_elements/waterfall_less_thin.tscn" id="8_5neqo"]
 [ext_resource type="PackedScene" uid="uid://cafkf0jti8wad" path="res://SampleProject/enemies/Merman/merman.tscn" id="8_dvhrb"]
+[ext_resource type="PackedScene" uid="uid://cow3qaei4a10n" path="res://SampleProject/extra_scenes/stage_elements/change_area_trigger.tscn" id="12_sakvb"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_he8rb"]
 texture = ExtResource("3_3st6p")
@@ -1116,5 +1117,11 @@ play_animation = false
 respawn = true
 respawn_cooldown = 0.4
 max_at_once = 5
+
+[node name="TutorialScreenTrigger" parent="." unique_id=836693443 instance=ExtResource("12_sakvb")]
+position = Vector2(-7, -13)
+collision_mask = 0
+new_room_path = "Waterway/temple_center.tscn"
+new_initial_position = Vector2(923, 328)
 
 [editable path="ResizableWater"]

@@ -1303,10 +1303,11 @@ spritesheet = ExtResource("13_xntj6")
 aura_sheet = ExtResource("14_qh7d6")
 aura_color = Color(0.16602775, 0.5041362, 0.99999994, 1)
 
-[node name="TutorialScreenTrigger" parent="." unique_id=836693443 instance=ExtResource("15_gctl2")]
+[node name="RedTransition" parent="." unique_id=836693443 instance=ExtResource("15_gctl2")]
 position = Vector2(960, 29)
 collision_mask = 0
 new_room_path = "Waterway/red_first_room.tscn"
+new_initial_position = Vector2(24, 314)
 
 [editable path="YellowDoor"]
 [editable path="GreenDoor"]
