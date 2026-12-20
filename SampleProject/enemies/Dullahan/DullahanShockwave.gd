@@ -16,6 +16,7 @@ func enter():
 	var red_spark = red_spark_scene.instantiate()
 	player.add_child(red_spark)
 	
+	
 func Update(delta: float):
 	if not animation.is_playing():
 		Transitioned.emit(self, "idle")
@@ -45,4 +46,4 @@ func modulateRoomColor() -> void:
 	
 func resetModulateRoomColor() -> void:
 	var tween = get_tree().create_tween()
-	tween.tween_property(get_tree().current_scene, "modulate", Color(1, 1, 1), 0.3)
+	tween.tween_property(get_tree().current_scene, "modulate", Color.WHITE, 0.3)

@@ -83,16 +83,16 @@ func _on_head_area_entered(area: Area2D) -> void:
 	hit_target(1, body, head_hitbox, 0, false, Global.Attribute.CURSE, 1, false)
 
 func _on_detect_anti_air_area_entered(area: Area2D) -> void:
-	if stats.HP <= 0 or (state_machine.current_state is not DullahanNeedles \
-		and state_machine.current_state is not DullahanLaser \
-		and (state_machine.current_state is not DullahanThrust and Global.game.difficulty == Global.game.Difficulty.CRAZY)):
-			return
-	laser_effect.emitting = false
-	vertical_thrust_hitbox.get_child(0).set_deferred("disabled", true)
-	shockwave_hitbox.get_child(0).set_deferred("disabled", true)
-	laser_hitbox.get_child(0).set_deferred("disabled", true)
-	thrust_hitbox.get_child(0).set_deferred("disabled", true)
-	state_machine.current_state.Transitioned.emit(state_machine.current_state, "anti_air_head")
+	if stats.HP > 0 and (state_machine.current_state is DullahanNeedles \
+		or state_machine.current_state is DullahanLaser \
+		or (state_machine.current_state is DullahanThrust
+		and Global.game.difficulty == Global.game.Difficulty.CRAZY)):
+			laser_effect.emitting = false
+			vertical_thrust_hitbox.get_child(0).set_deferred("disabled", true)
+			shockwave_hitbox.get_child(0).set_deferred("disabled", true)
+			laser_hitbox.get_child(0).set_deferred("disabled", true)
+			thrust_hitbox.get_child(0).set_deferred("disabled", true)
+			state_machine.current_state.Transitioned.emit(state_machine.current_state, "anti_air_head")
 
 func spawnSpikes() -> void:
 	var spike = spike_scene.instantiate()

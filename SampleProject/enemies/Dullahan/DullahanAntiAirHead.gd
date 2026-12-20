@@ -6,7 +6,7 @@ var phase: int
 
 func enter():
 	player.velocity.x = 0
-	animation.stop()
+	animation.call_deferred("stop")
 	phase = 0
 	
 func exit():
