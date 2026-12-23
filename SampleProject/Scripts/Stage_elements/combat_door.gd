@@ -52,6 +52,7 @@ func _on_animation_delay_timeout() -> void:
 		animation.play("open_boss")
 	else:
 		animation.play("open")
+	SavingScreen.deleteBattleCheckpoint()
 	await animation.animation_finished
 	get_parent().queue_free()
 
